@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261128-netanyahu-offers-eisenkot-first-rotation",
+  "status": "draft",
+  "created_at": "2026-11-28T18:52:00Z",
+  "category": "World",
+  "headline": "Netanyahu offers to let Eisenkot serve first as PM in a rotation deal",
+  "headline_es": "Netanyahu ofrece que Eisenkot sea primer ministro primero en una rotación",
+  "caption_en": "Israeli Prime Minister Benjamin Netanyahu said on Saturday he would let Gadi Eisenkot serve first as prime minister in a rotating unity government, with Netanyahu as alternate at the start of the term. Opposition leader Yair Lapid dismissed the offer as a con. Eisenkot, tasked with forming the next government, faces a December 6 deadline.",
+  "caption_es": "El primer ministro israelí, Benjamin Netanyahu, dijo el sábado que permitiría a Gadi Eisenkot ser primero jefe de gobierno en un gobierno de unidad con rotación, quedando Netanyahu como suplente al inicio del mandato. El líder opositor Yair Lapid calificó la oferta de engaño. Eisenkot, encargado de formar el próximo gobierno, tiene plazo hasta el 6 de diciembre.",
+  "source_urls": [
+    "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+    "https://www.ynetnews.com/article/hkohjtd1me",
+    "https://www.newarab.com/news/netanyahu-offers-rotate-israeli-premiership-eisenkot"
+  ],
+  "source_names": ["Euronews", "Ynet", "The New Arab"],
+  "hashtags": ["#MATRIX24", "#Israel", "#Política", "#MedioOriente"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Netanyahu propuso un gobierno de unidad en el que Eisenkot gobernaría primero. Lapid lo llamó un engaño; el plazo para formar gobierno vence el 6 de diciembre.",
+  "summary_en": "Netanyahu proposed a unity government with Eisenkot as PM first. Lapid called it a con; the deadline to form a government is December 6.",
+  "highlight_es": "Eisenkot",
+  "highlight_en": "Eisenkot",
+  "visual_label": "Rotación",
+  "image_prompt": "Empty parliament chamber with rows of seats and two chairs facing each other at a negotiating table in the foreground, dim evening light, symbolic political tension, wide cinematic view, no text, no flags, no people",
+  "map": {
+    "focus": ["Israel"],
+    "marker": {"lat": 31.778, "lon": 35.205, "label": "Jerusalén"},
+    "labels": {"Israel": "Israel"}
+  }
+}

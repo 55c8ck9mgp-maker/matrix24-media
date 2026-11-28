@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261128-taiwan-local-elections-kmt-dpp-split",
+  "status": "draft",
+  "created_at": "2026-11-28T18:52:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Taiwan local elections: KMT keeps Taipei as ruling DPP flips Taichung",
+  "headline_es": "Elecciones locales en Taiwán: el KMT retiene Taipéi y el DPP gana Taichung",
+  "caption_en": "Taiwan held local elections on Saturday. Opposition Kuomintang mayor Chiang Wan-an won a second term in Taipei with about 53% of the vote, and the party also held New Taipei and Taoyuan. The ruling Democratic Progressive Party kept Tainan and Kaohsiung and took Taichung and Hsinchu County from the opposition.",
+  "caption_es": "Taiwán celebró elecciones locales el sábado. El alcalde opositor del Kuomintang, Chiang Wan-an, ganó un segundo mandato en Taipéi con cerca del 53% de los votos, y el partido también retuvo Nuevo Taipéi y Taoyuan. El gobernante Partido Democrático Progresista conservó Tainan y Kaohsiung y le arrebató Taichung y el condado de Hsinchu a la oposición.",
+  "source_urls": [
+    "https://focustaiwan.tw/politics/202611285002",
+    "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008868125"
+  ],
+  "source_names": ["Focus Taiwan (CNA)", "TaiwanPlus", "SBS"],
+  "hashtags": ["#MATRIX24", "#Taiwan", "#Elecciones", "#Asia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El KMT retuvo Taipéi, Nuevo Taipéi y Taoyuan; el DPP conservó Tainan y Kaohsiung y ganó Taichung y Hsinchu.",
+  "summary_en": "The KMT held Taipei, New Taipei and Taoyuan; the DPP kept Tainan and Kaohsiung and flipped Taichung and Hsinchu County.",
+  "highlight_es": "Taipéi",
+  "highlight_en": "Taipei",
+  "visual_label": "Taiwán vota",
+  "image_prompt": "Ballot box on a table in a quiet polling station with paper ballots, city skyline of Taipei-style high-rises visible through a window at dusk, soft warm light, wide cinematic view, no text, no flags, no people's faces",
+  "map": {
+    "focus": ["Taiwan"],
+    "marker": {"lat": 25.033, "lon": 121.565, "label": "Taipéi"},
+    "labels": {"Taiwan": "Taiwán"}
+  }
+}
