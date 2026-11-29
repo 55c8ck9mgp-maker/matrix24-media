@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-29T06:51:33Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261129-iran-says-us-drone-hit-fishing-boat-in-hormuz",
+  "category": "Security / Geopolitics",
+  "headline": "Iran says a US drone struck a fishing boat in the Strait of Hormuz; owner missing",
+  "headline_es": "Irán dice que un dron de EE. UU. atacó un barco pesquero en Ormuz; el dueño está desaparecido",
+  "caption_en": "Iran's army said on Sunday that a US drone struck a fishing boat carrying three people off Sirik County, on Iran's southern coast in the Strait of Hormuz. Two people were found and taken to hospital, and rescuers are searching for the boat's owner. There was no immediate US response to the claim, which comes amid a standoff between Tehran and Washington over the strait.",
+  "caption_es": "El ejército de Irán afirmó el domingo que un dron estadounidense atacó un barco pesquero con tres personas a bordo frente al condado de Sirik, en la costa sur iraní del estrecho de Ormuz. Dos personas fueron halladas y trasladadas al hospital, y los rescatistas buscan al dueño de la embarcación. No hubo respuesta inmediata de EE. UU. a la denuncia, que llega en medio de un pulso entre Teherán y Washington por el estrecho.",
+  "source_urls": [
+    "https://www.aa.com.tr/en/middle-east/iran-says-us-drone-hit-fishing-boat-one-missing/4141756",
+    "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452"
+  ],
+  "source_names": [
+    "Anadolu Agency",
+    "Arab News (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Irán",
+    "#Ormuz",
+    "#Hormuz"
+  ],
+  "summary_es": "Según el ejército iraní, dos de los tres tripulantes fueron rescatados frente a Sirik; continúa la búsqueda del propietario.",
+  "summary_en": "According to Iran's army, two of the three people aboard were rescued off Sirik; the search for the owner continues.",
+  "highlight_es": "barco pesquero",
+  "highlight_en": "fishing boat",
+  "visual_label": "Ormuz",
+  "image_prompt": "Small wooden fishing boat on calm turquoise water near a rocky arid coastline, a distant grey drone silhouette in a hazy sky, wide cinematic view",
+  "map": {
+    "focus": ["Iran"],
+    "marker": {"lat": 26.52, "lon": 57.1, "label": "Sirik"},
+    "labels": {"Iran": "Irán"}
+  }
+}
