@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261129-idf-chief-orders-suspension-over-settler-violence",
+  "status": "draft",
+  "created_at": "2026-11-29T18:51:27Z",
+  "category": "Security / Geopolitics",
+  "headline": "Israel's army chief orders soldiers tied to settler violence suspended and disarmed",
+  "headline_es": "El jefe del ejército israelí ordena suspender y desarmar a soldados ligados a ataques de colonos",
+  "caption_en": "Israeli military chief Eyal Zamir said settler violence in the occupied West Bank shows signs of a breakdown in state governance. He ordered that any soldier involved be suspended from combat duty and have their weapon confiscated pending an inquiry, warned they could face prosecution, and said immediate discharge will be considered. The move follows the demolition of a Palestinian home in the village of Jalud by extremists.",
+  "caption_es": "El jefe del ejército israelí, Eyal Zamir, afirmó que la violencia de colonos en la Cisjordania ocupada muestra rasgos de una pérdida de gobernanza del Estado. Ordenó que todo soldado implicado sea apartado de funciones de combate y se le retire el arma mientras se investiga, advirtió que podrían ser procesados y dijo que se considerará su baja inmediata. La medida llega tras la demolición de una vivienda palestina en la aldea de Jalud por extremistas.",
+  "source_urls": [
+    "https://www.timesofisrael.com/liveblog_entry/idf-chief-settler-attacks-point-to-breakdown-in-state-governance-involved-soldiers-to-be-discharged/",
+    "https://www.jpost.com/israel-news/defense-news/article-916511"
+  ],
+  "source_names": ["The Times of Israel", "The Jerusalem Post"],
+  "hashtags": ["#MATRIX24", "#Israel", "#WestBank", "#Cisjordania"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Zamir ordenó suspender de combate y desarmar a soldados implicados en ataques de colonos, y advirtió que podrían ser procesados o dados de baja.",
+  "summary_en": "Zamir ordered soldiers involved in settler attacks suspended from combat and disarmed, warning of prosecution or discharge.",
+  "highlight_es": "suspender y desarmar",
+  "highlight_en": "suspended and disarmed",
+  "visual_label": "Cisjordania",
+  "image_prompt": "Rocky hillside village in the West Bank at dusk, olive trees and a damaged stone house with rubble in the foreground, an empty military watchtower on a distant ridge, muted cinematic tones, wide view, no people",
+  "map": {"focus": ["Israel", "Palestine"], "marker": {"lat": 32.04, "lon": 35.33, "label": "Jalud"}, "labels": {"Israel": "Israel", "Palestine": "Palestina"}}
+}

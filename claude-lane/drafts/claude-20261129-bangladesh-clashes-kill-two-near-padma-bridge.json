@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261129-bangladesh-clashes-kill-two-near-padma-bridge",
+  "status": "draft",
+  "created_at": "2026-11-29T18:51:27Z",
+  "category": "World",
+  "headline": "Clashes between rival parties kill two in Bangladesh as Hasina plans her return",
+  "headline_es": "Enfrentamientos entre partidos rivales dejan dos muertos en Bangladés ante el regreso de Hasina",
+  "caption_en": "Two people were killed on Sunday in clashes between supporters of the ruling BNP and of Sheikh Hasina's banned Awami League in Shariatpur district, near the Padma Bridge south of Dhaka. The violence came as the Awami League staged a lockdown protest against what it calls political retribution. Hasina, who fled to India in 2024 and was sentenced to death in absentia, has said she wants to return home.",
+  "caption_es": "Dos personas murieron el domingo en enfrentamientos entre simpatizantes del gobernante BNP y de la Liga Awami de Sheikh Hasina, cuya actividad está prohibida, en el distrito de Shariatpur, cerca del puente Padma, al sur de Daca. La violencia coincidió con un cierre convocado por la Liga Awami contra lo que llama represalias políticas. Hasina, que huyó a India en 2024 y fue condenada a muerte en ausencia, ha dicho que quiere regresar al país.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan",
+    "https://bdnews24.com/bangladesh/5gu43p9ip6"
+  ],
+  "source_names": ["Al Jazeera", "bdnews24.com"],
+  "hashtags": ["#MATRIX24", "#Bangladesh", "#Bangladés", "#Hasina"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Simpatizantes del BNP y de la prohibida Liga Awami chocaron cerca del puente Padma durante un cierre convocado por el partido de Hasina.",
+  "summary_en": "BNP and banned Awami League supporters clashed near the Padma Bridge during a lockdown called by Hasina's party.",
+  "highlight_es": "dos muertos",
+  "highlight_en": "kill two",
+  "visual_label": "Puente Padma",
+  "image_prompt": "Long multi-span road bridge over a wide river in Bangladesh at dawn, an empty highway toll plaza with scattered roadblock debris and a burned-out motorcycle frame, light haze, wide cinematic view, no people",
+  "map": {"focus": ["Bangladesh"], "marker": {"lat": 23.42, "lon": 90.27, "label": "Shariatpur"}, "labels": {"Bangladesh": "Bangladés"}}
+}
