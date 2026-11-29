@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-29T00:55:21Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261129-magnitude-5-quake-shakes-los-angeles",
+  "category": "Science",
+  "headline": "Magnitude 5.0 earthquake off Manhattan Beach shakes Los Angeles",
+  "headline_es": "Un sismo de magnitud 5,0 frente a Manhattan Beach sacude Los Ángeles",
+  "caption_en": "A magnitude 5.0 earthquake struck just off Manhattan Beach in Los Angeles County at 9:30 a.m. Saturday, the US Geological Survey said, followed by several aftershocks. Shaking was felt across the area, including at LAX, but officials reported no major damage and no tsunami threat.",
+  "caption_es": "Un sismo de magnitud 5,0 se registró frente a la costa de Manhattan Beach, en el condado de Los Ángeles, a las 9:30 de la mañana del sábado, según el Servicio Geológico de EE. UU., seguido de varias réplicas. El temblor se sintió en toda la zona, incluido el aeropuerto LAX, pero las autoridades no reportaron daños graves ni amenaza de tsunami.",
+  "source_urls": [
+    "https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger",
+    "https://mynewsla.com/crime/2026/11/28/strong-earthquake-shakes-los-angeles-no-reports-of-major-damage-2/"
+  ],
+  "source_names": [
+    "FOX Weather",
+    "MyNewsLA / City News Service"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Sismo",
+    "#LosAngeles",
+    "#Earthquake"
+  ],
+  "summary_es": "El epicentro estuvo a pocos kilómetros de la costa; los bomberos revisaron la ciudad y no hallaron daños importantes.",
+  "summary_en": "The epicenter was a few miles offshore; firefighters surveyed the city and found no significant damage.",
+  "highlight_es": "sismo de magnitud 5,0",
+  "highlight_en": "Magnitude 5.0 earthquake",
+  "visual_label": "Sismo 5,0",
+  "image_prompt": "Seismograph needle drawing sharp zigzag lines on paper, with a soft-focus coastal city skyline and pier at dawn in the background, calm ocean, wide cinematic view",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 33.88, "lon": -118.47, "label": "Manhattan Beach"},
+    "labels": {"United States of America": "Estados Unidos"}
+  }
+}

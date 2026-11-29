@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-29T00:55:21Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261129-un-tribunal-rejects-argentina-falklands-oil-bid",
+  "category": "Colombia / Latin America",
+  "headline": "Sea law tribunal rejects Argentina's bid to halt oil drilling off the Falklands",
+  "headline_es": "Tribunal del mar rechaza el pedido de Argentina de frenar el petróleo en Malvinas",
+  "caption_en": "The International Tribunal for the Law of the Sea in Hamburg voted 18-3 on Saturday to reject Argentina's request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas). The judges found the dispute could not be settled without ruling on sovereignty. The UK says drilling will not start before March 2027, and Argentina plans to pursue a separate arbitration.",
+  "caption_es": "El Tribunal Internacional del Derecho del Mar, con sede en Hamburgo, votó 18 a 3 el sábado para rechazar el pedido de Argentina de detener el proyecto petrolero Sea Lion, al norte de las islas Malvinas (Falklands). Los jueces concluyeron que la disputa no puede resolverse sin pronunciarse sobre la soberanía. El Reino Unido afirma que la perforación no comenzará antes de marzo de 2027, y Argentina prevé seguir con un arbitraje aparte.",
+  "source_urls": [
+    "https://news.un.org/en/story/2026/11/1168895",
+    "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184"
+  ],
+  "source_names": [
+    "UN News",
+    "Associated Press"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Malvinas",
+    "#Argentina",
+    "#Petróleo"
+  ],
+  "summary_es": "Por 18 votos a 3, el tribunal de la ONU con sede en Hamburgo se declaró sin competencia porque el caso exige decidir sobre la soberanía.",
+  "summary_en": "By 18 votes to 3, the Hamburg-based tribunal found it lacked jurisdiction because the case would require ruling on sovereignty.",
+  "highlight_es": "rechaza",
+  "highlight_en": "rejects",
+  "visual_label": "Sea Lion",
+  "image_prompt": "Offshore oil drilling platform on a cold grey South Atlantic sea, rolling waves, low clouds, seabirds in the distance, wide cinematic view",
+  "map": {
+    "focus": ["Argentina", "Falkland Is."],
+    "marker": {"lat": -49.6, "lon": -59.5, "label": "Sea Lion"},
+    "labels": {"Argentina": "Argentina", "Falkland Is.": "Islas Malvinas"}
+  }
+}
