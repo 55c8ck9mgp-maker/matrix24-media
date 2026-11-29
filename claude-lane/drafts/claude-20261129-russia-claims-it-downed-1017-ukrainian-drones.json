@@ -1,0 +1,52 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-29T12:52:05Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261129-russia-claims-it-downed-1017-ukrainian-drones",
+  "category": "Security / Geopolitics",
+  "headline": "Russia says it shot down 1,017 Ukrainian drones overnight, including over Moscow region",
+  "headline_es": "Rusia dice haber derribado 1.017 drones ucranianos en una noche, incluso cerca de Moscú",
+  "caption_en": "Russia's Defence Ministry said on Sunday its air defences downed 1,017 Ukrainian drones overnight over multiple regions, including the Moscow region. The figure could not be independently verified, and Ukraine did not immediately comment on the attacks.",
+  "caption_es": "El Ministerio de Defensa de Rusia afirmó este domingo que sus defensas antiaéreas derribaron 1.017 drones ucranianos durante la noche sobre varias regiones, incluida la de Moscú. La cifra no pudo verificarse de forma independiente y Ucrania no comentó de inmediato los ataques.",
+  "source_urls": [
+    "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+    "https://www.trtworld.com/article/ca785ca32981",
+    "https://aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "TRT World",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Rusia",
+    "#Ucrania",
+    "#Drones"
+  ],
+  "summary_es": "Moscú atribuye el ataque masivo a Ucrania. La cifra no fue verificada de forma independiente.",
+  "summary_en": "Moscow reported a massive overnight drone attack by Ukraine. The figure has not been independently verified.",
+  "highlight_es": "1.017 drones",
+  "highlight_en": "1,017 Ukrainian drones",
+  "visual_label": "Drones",
+  "image_prompt": "Swarm of small fixed-wing drones silhouetted against a dark night sky over a snowy forest, faint searchlight beams on the horizon, wide cinematic view, no text",
+  "map": {
+    "focus": [
+      "Russia",
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 55.75,
+      "lon": 37.62,
+      "label": "Moscú"
+    },
+    "labels": {
+      "Russia": "Rusia",
+      "Ukraine": "Ucrania"
+    }
+  }
+}

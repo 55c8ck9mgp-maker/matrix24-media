@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-29T12:52:05Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261129-spain-votes-in-snap-general-election",
+  "category": "World",
+  "headline": "Spain votes in a snap general election as the far right eyes a role in government",
+  "headline_es": "España vota en elecciones anticipadas con la ultraderecha cerca del poder",
+  "caption_en": "Spaniards voted on Sunday in a snap general election called by Socialist Prime Minister Pedro Sánchez after parliament rejected his housing measures. Most polls favour Alberto Núñez Feijóo's conservative PP, which would likely need the far-right Vox to reach the 176 seats required for a majority in the 350-seat chamber. Polls close at 8 p.m. (19:00 GMT), with first results expected about an hour later.",
+  "caption_es": "Los españoles votaron este domingo en unas elecciones generales anticipadas, convocadas por el presidente socialista Pedro Sánchez después de que el Parlamento rechazara sus medidas de vivienda. La mayoría de las encuestas favorecen al conservador PP de Alberto Núñez Feijóo, que probablemente necesitaría a la ultraderechista Vox para alcanzar los 176 escaños de la mayoría en una cámara de 350. Los colegios cierran a las 20:00 (19:00 GMT) y los primeros resultados se esperan una hora después.",
+  "source_urls": [
+    "https://www.yahoo.com/news/articles/spain-heads-polls-far-sight-000504281.html",
+    "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century"
+  ],
+  "source_names": [
+    "Reuters",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#España",
+    "#Elecciones",
+    "#Spain"
+  ],
+  "summary_es": "El PP parte como favorito, pero necesitaría a Vox para gobernar. Sánchez asegura que puede retener el poder con los partidos de izquierda.",
+  "summary_en": "The PP leads the polls but would likely need Vox to govern. Sánchez says he can hold power with smaller left-wing parties.",
+  "highlight_es": "España vota",
+  "highlight_en": "Spain votes",
+  "visual_label": "Elecciones",
+  "image_prompt": "Wooden ballot box on a table in a sunlit school polling station, stacks of blank paper ballots and voting booths with curtains, warm morning light, no people, no text",
+  "map": {
+    "focus": [
+      "Spain"
+    ],
+    "marker": {
+      "lat": 40.42,
+      "lon": -3.7,
+      "label": "Madrid"
+    },
+    "labels": {
+      "Spain": "España"
+    }
+  }
+}

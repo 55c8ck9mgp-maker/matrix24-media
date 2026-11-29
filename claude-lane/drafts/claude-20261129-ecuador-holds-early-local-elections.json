@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-29T12:52:05Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261129-ecuador-holds-early-local-elections",
+  "category": "Colombia / Latin America",
+  "headline": "Ecuador holds local elections moved forward because of El Niño risks",
+  "headline_es": "Ecuador celebra elecciones seccionales adelantadas por el riesgo de El Niño",
+  "caption_en": "Ecuadorians voted on Sunday to elect 5,749 local authorities, including 23 prefects, 222 mayors and more than 1,300 councillors, plus seven members of the citizen participation council (CPCCS). The vote was moved up from February 2027 after a risk agency warned of heavy rain linked to El Niño. Polling stations are open from 07:00 to 17:00 local time.",
+  "caption_es": "Los ecuatorianos votaron este domingo para elegir 5.749 autoridades locales, entre ellas 23 prefectos, 222 alcaldes y más de 1.300 concejales, además de siete miembros del Consejo de Participación Ciudadana (CPCCS). Los comicios se adelantaron desde febrero de 2027 tras una advertencia de la Secretaría de Gestión de Riesgos sobre lluvias intensas ligadas a El Niño. Los recintos abren de 07:00 a 17:00, hora local.",
+  "source_urls": [
+    "https://www.elcomercio.com/elecciones/ecuador-inaugura-elecciones-seccionales-2026-millones-votantes-convocados/",
+    "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/claves-elecciones-seccionales-ecuador-29noviembre2026-138207/"
+  ],
+  "source_names": [
+    "El Comercio",
+    "Primicias"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ecuador",
+    "#Elecciones2026",
+    "#ElNiño"
+  ],
+  "summary_es": "Se eligen prefectos, alcaldes, concejales y vocales parroquiales. La fecha se adelantó de febrero de 2027 por el riesgo de inundaciones.",
+  "summary_en": "Voters choose prefects, mayors, councillors and parish officials. The date was moved up from February 2027 over flood risks.",
+  "highlight_es": "elecciones seccionales",
+  "highlight_en": "local elections",
+  "visual_label": "Seccionales",
+  "image_prompt": "Polling station in a school courtyard in a green Andean town, ballot boxes on tables under a covered patio, rain clouds over mountains in the background, no people, no text",
+  "map": {
+    "focus": [
+      "Ecuador"
+    ],
+    "marker": {
+      "lat": -0.18,
+      "lon": -78.47,
+      "label": "Quito"
+    },
+    "labels": {
+      "Ecuador": "Ecuador"
+    }
+  }
+}
