@@ -1,0 +1,76 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261130-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-11-30T01:15:33.504Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-11-30",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-11-30",
+  "caption_es": "Resumen del día:\n1️⃣ El jefe del ejército israelí ordena suspender y desarmar a soldados ligados a ataques de colonos\n2️⃣ Conservadores y ultraderecha ganan las elecciones en España y Sánchez reconoce la derrota\n3️⃣ Ecuador celebra elecciones seccionales adelantadas por el riesgo de El Niño\n4️⃣ Rusia dice haber derribado 1.017 drones ucranianos en una noche, incluso cerca de Moscú",
+  "caption_en": "Today's summary:\n1️⃣ Israel's army chief orders soldiers tied to settler violence suspended and disarmed\n2️⃣ Conservatives and far right win Spain's election as Sánchez concedes defeat\n3️⃣ Ecuador holds local elections moved forward because of El Niño risks\n4️⃣ Russia says it shot down 1,017 Ukrainian drones overnight, including over Moscow region",
+  "source_urls": [
+    "https://www.timesofisrael.com/liveblog_entry/idf-chief-settler-attacks-point-to-breakdown-in-state-governance-involved-soldiers-to-be-discharged/",
+    "https://www.jpost.com/israel-news/defense-news/article-916511",
+    "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+    "https://www.yahoo.com/news/politics/articles/nchez-concedes-defeat-spain-poised-000330432.html",
+    "https://www.elcomercio.com/elecciones/ecuador-inaugura-elecciones-seccionales-2026-millones-votantes-convocados/",
+    "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/claves-elecciones-seccionales-ecuador-29noviembre2026-138207/",
+    "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+    "https://www.trtworld.com/article/ca785ca32981",
+    "https://aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+  ],
+  "source_names": [
+    "The Times of Israel",
+    "The Jerusalem Post",
+    "Associated Press (PBS NewsHour)",
+    "dpa (Yahoo News)",
+    "El Comercio",
+    "Primicias",
+    "The Kyiv Independent",
+    "TRT World",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Israel",
+    "#WestBank",
+    "#Cisjordania",
+    "#España",
+    "#Spain",
+    "#Elecciones",
+    "#Feijóo",
+    "#Ecuador",
+    "#Elecciones2026",
+    "#ElNiño",
+    "#Rusia",
+    "#Ucrania"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261130-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261130-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261129-idf-chief-orders-suspension-over-settler-violence",
+      "claude-20261130-right-wing-bloc-wins-spain-election",
+      "claude-20261129-ecuador-holds-early-local-elections",
+      "claude-20261129-russia-claims-it-downed-1017-ukrainian-drones"
+    ],
+    "total_seconds": 67
+  },
+  "publish_attempt_id": "51bffa58-9768-4166-bdd8-09d0e9e09f25",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-11-30T01:16:25.959Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-11-30T01:16:25.959Z",
+      "event": "reserved",
+      "publish_attempt_id": "51bffa58-9768-4166-bdd8-09d0e9e09f25"
+    }
+  ],
+  "reserved_at": "2026-11-30T01:16:25.959Z"
+}
