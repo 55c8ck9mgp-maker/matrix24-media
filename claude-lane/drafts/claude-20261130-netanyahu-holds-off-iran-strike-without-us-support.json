@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261130-netanyahu-holds-off-iran-strike-without-us-support",
+  "status": "draft",
+  "created_at": "2026-11-30T18:52:59Z",
+  "category": "Security / Geopolitics",
+  "headline": "Trump says Israel should not strike Iran until a new Israeli government is formed",
+  "headline_es": "Trump dice que Israel no debe atacar Irán hasta que se forme un nuevo gobierno israelí",
+  "caption_en": "US President Donald Trump told Axios that Israel should not launch a strike on Iran before a new Israeli government is in place, and said he had not given Netanyahu a green light. Officials from two Middle Eastern countries told AP that Netanyahu sought US permission for a strike this week and that Washington discouraged it.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, dijo a Axios que Israel no debe lanzar un ataque contra Irán antes de que haya un nuevo gobierno israelí, y afirmó que no ha dado luz verde a Netanyahu. Funcionarios de dos países de Oriente Medio dijeron a AP que Netanyahu pidió permiso a EE. UU. para un ataque esta semana y que Washington lo desaconsejó.",
+  "source_urls": [
+    "https://www.ksat.com/news/world/2026/11/30/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say/",
+    "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/"
+  ],
+  "source_names": ["AP (KSAT)", "The Times of Israel"],
+  "hashtags": ["#MATRIX24", "#Israel", "#Irán", "#Iran", "#EEUU"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según funcionarios regionales, Netanyahu buscó el aval de Washington para atacar esta semana. Trump dice que primero debe formarse un nuevo gobierno en Israel.",
+  "summary_en": "Regional officials say Netanyahu sought Washington's backing for a strike this week. Trump says a new Israeli government must be formed first.",
+  "highlight_es": "atacar Irán",
+  "highlight_en": "strike Iran",
+  "visual_label": "Israel-Irán",
+  "image_prompt": "Fighter jets parked on an empty desert airbase runway at dusk, hangars in the background, tense quiet atmosphere, wide cinematic view",
+  "map": {"focus": ["Israel", "Iran"], "labels": {"Israel": "Israel", "Iran": "Irán"}}
+}
