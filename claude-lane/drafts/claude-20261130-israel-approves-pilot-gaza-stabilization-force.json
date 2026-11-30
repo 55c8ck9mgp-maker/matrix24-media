@@ -1,0 +1,53 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261130-israel-approves-pilot-gaza-stabilization-force",
+  "status": "draft",
+  "created_at": "2026-11-30T00:50:35Z",
+  "category": "Security / Geopolitics",
+  "headline": "Israel approves pilot entry of international stabilization force into Gaza",
+  "headline_es": "Israel aprueba la entrada piloto de una fuerza internacional de estabilización en Gaza",
+  "caption_en": "Israel's cabinet on Sunday authorized an initial pilot deployment of the International Stabilization Force into Gaza, with a single stated mission: disarming Hamas. The force is part of the US-brokered ceasefire framework. Israel's government says no reconstruction in Gaza will begin before Hamas is disarmed.",
+  "caption_es": "El gabinete de Israel autorizó el domingo un despliegue piloto inicial de la Fuerza Internacional de Estabilización en Gaza, con una única misión declarada: desarmar a Hamás. La fuerza forma parte del marco del alto el fuego mediado por Estados Unidos. El Gobierno israelí afirma que no comenzará ninguna reconstrucción en Gaza antes del desarme de Hamás.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+    "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/",
+    "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "The Times of Israel",
+    "AFP (Arab News)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Gaza",
+    "#Israel",
+    "#ISF",
+    "#MedioOriente"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El gabinete israelí autorizó un primer despliegue piloto de la fuerza internacional en Gaza con una sola misión: desarmar a Hamás.",
+  "summary_en": "Israel's cabinet cleared a first pilot deployment of the international force in Gaza with one mission: disarming Hamas.",
+  "highlight_es": "fuerza internacional",
+  "highlight_en": "stabilization force",
+  "visual_label": "ISF Gaza",
+  "image_prompt": "Convoy of unmarked white armored vehicles on a dusty coastal road at dawn, damaged concrete buildings in the distance, Mediterranean sea on the horizon, muted tones, wide cinematic view",
+  "map": {
+    "focus": [
+      "Israel",
+      "Palestine"
+    ],
+    "marker": {
+      "lat": 31.5,
+      "lon": 34.47,
+      "label": "Gaza"
+    },
+    "labels": {
+      "Israel": "Israel",
+      "Palestine": "Palestina"
+    }
+  }
+}
