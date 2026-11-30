@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-30T06:51:50Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261130-shenzhou-23-returns-pakistans-first-astronaut",
+  "category": "Science",
+  "headline": "China's Shenzhou-23 capsule lands carrying Pakistan's first astronaut",
+  "headline_es": "La cápsula china Shenzhou-23 aterriza con el primer astronauta de Pakistán",
+  "caption_en": "China's Shenzhou-23 return capsule landed at the Dongfeng site in Inner Mongolia on Monday, bringing back Pakistan's first astronaut, Muhammad Zeeshan Ali, from the Tiangong space station. Ali had launched to the orbiting station last week, on Wednesday, November 25.",
+  "caption_es": "La cápsula de retorno china Shenzhou-23 aterrizó el lunes en el sitio de Dongfeng, en Mongolia Interior, trayendo de vuelta desde la estación espacial Tiangong al primer astronauta de Pakistán, Muhammad Zeeshan Ali. Ali había despegado rumbo a la estación orbital la semana pasada, el miércoles 25 de noviembre.",
+  "source_urls": [
+    "https://www.dawn.com/news/2048098/pakistans-zeeshan-ali-returns-to-earth-after-historic-trip-to-chinas-space-station",
+    "https://www.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"
+  ],
+  "source_names": [
+    "Dawn / Reuters",
+    "Anadolu Agency"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Espacio",
+    "#Pakistan",
+    "#China",
+    "#Shenzhou23"
+  ],
+  "summary_es": "Ali es el primer astronauta de Pakistán; la cápsula descendió en Mongolia Interior, en el norte de China.",
+  "summary_en": "Ali is Pakistan's first astronaut; the capsule came down in Inner Mongolia, northern China.",
+  "highlight_es": "primer astronauta de Pakistán",
+  "highlight_en": "Pakistan's first astronaut",
+  "visual_label": "Shenzhou-23",
+  "image_prompt": "Space capsule descending under a large orange-and-white parachute over a vast flat desert at dawn, recovery vehicles waiting in the distance, wide cinematic view",
+  "map": {
+    "focus": [
+      "China",
+      "Pakistan"
+    ],
+    "marker": {
+      "lat": 41,
+      "lon": 100.3,
+      "label": "Dongfeng"
+    },
+    "labels": {
+      "China": "China",
+      "Pakistan": "Pakistán"
+    }
+  }
+}

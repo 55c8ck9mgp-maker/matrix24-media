@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-11-30T06:51:50Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261130-magnitude-7-4-quake-hits-aleutian-islands",
+  "category": "Science",
+  "headline": "Magnitude 7.4 earthquake strikes off Alaska's Aleutian Islands, prompting tsunami alert",
+  "headline_es": "Un sismo de magnitud 7,4 sacude las islas Aleutianas de Alaska y activa alerta de tsunami",
+  "caption_en": "A magnitude 7.4 earthquake struck in open water off Alaska's western Aleutian Islands on Sunday evening local time, about 183 miles (295 km) from Attu Station at a depth of about 10 km, according to the US Geological Survey. A tsunami warning was issued for the Aleutians from Samalga Pass to Attu, and there were no immediate reports of damage or injuries.",
+  "caption_es": "Un sismo de magnitud 7,4 se registró en aguas abiertas frente a las islas Aleutianas occidentales de Alaska el domingo por la noche, hora local, a unos 295 km de Attu Station y a unos 10 km de profundidad, según el Servicio Geológico de EE. UU. Se emitió una alerta de tsunami para las Aleutianas desde Samalga Pass hasta Attu, y no hubo reportes inmediatos de daños ni heridos.",
+  "source_urls": [
+    "https://www.yahoo.com/news/weather-news/articles/7-4-m-earthquake-strikes-050103074.html",
+    "https://www.yahoo.com/news/weather-news/articles/magnitude-7-4-earthquake-off-050328530.html",
+    "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581"
+  ],
+  "source_names": [
+    "UPI",
+    "dpa",
+    "Newsweek"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Sismo",
+    "#Alaska",
+    "#Tsunami",
+    "#Earthquake"
+  ],
+  "summary_es": "El epicentro estuvo en el Pacífico Norte, cerca del mar de Bering; a los habitantes de la costa se les pidió buscar terreno alto.",
+  "summary_en": "The epicenter was in the North Pacific near the Bering Sea; coastal residents were told to move to higher ground.",
+  "highlight_es": "magnitud 7,4",
+  "highlight_en": "Magnitude 7.4 earthquake",
+  "visual_label": "Sismo 7,4",
+  "image_prompt": "Remote rugged volcanic island chain in a cold grey northern sea, rough waves breaking on rocky shore, seismograph trace overlay feel, overcast sky, wide cinematic view",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 52,
+      "lon": 177.5,
+      "label": "Islas Aleutianas"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  }
+}
