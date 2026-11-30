@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261130-iran-rial-hits-record-low",
+  "status": "draft",
+  "created_at": "2026-11-30T12:51:14Z",
+  "category": "Economy",
+  "headline": "Iran's rial plunges past 3 million per dollar, a record low",
+  "headline_es": "El rial iraní se desploma a más de 3 millones por dólar, mínimo histórico",
+  "caption_en": "Iran's currency traded around 3 million rials per US dollar on the open market on Monday, a record low, according to the monitor Bonbast. Annual inflation reached 88.7% in October, official figures show, as a US naval blockade of Iranian ports and sanctions squeeze the economy. US Treasury Secretary Scott Bessent said on X that ordinary Iranians are left with worthless currency.",
+  "caption_es": "La moneda de Irán cotizó el lunes en torno a 3 millones de riales por dólar en el mercado libre, un mínimo histórico, según el monitor Bonbast. La inflación anual llegó al 88,7% en octubre, según cifras oficiales, mientras el bloqueo naval de EE. UU. a los puertos iraníes y las sanciones asfixian la economía. El secretario del Tesoro de EE. UU., Scott Bessent, dijo en X que los iraníes de a pie se quedan con una moneda sin valor.",
+  "source_urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/",
+    "https://www.euronews.com/2026/11/30/us-treasury-secretary-likens-irans-record-low-rial-to-weimar-germanys-hyperinflation"
+  ],
+  "source_names": ["The National", "Euronews"],
+  "hashtags": ["#MATRIX24", "#Irán", "#Iran", "#Economía", "#Rial"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El rial supera los 3 millones por dólar. La inflación anual fue del 88,7% en octubre, con el bloqueo naval de EE. UU. y las sanciones.",
+  "summary_en": "The rial passes 3 million per dollar. Annual inflation hit 88.7% in October under a US naval blockade and sanctions.",
+  "highlight_es": "mínimo histórico",
+  "highlight_en": "record low",
+  "visual_label": "Rial",
+  "image_prompt": "Stacks of generic paper banknotes bundled with rubber bands on a market stall counter, a digital exchange-rate board glowing red and blurred in the background, gloomy light, close cinematic view, no readable text",
+  "map": {"focus": ["Iran"], "marker": {"lat": 35.6892, "lon": 51.389, "label": "Teherán"}, "labels": {"Iran": "Irán"}}
+}

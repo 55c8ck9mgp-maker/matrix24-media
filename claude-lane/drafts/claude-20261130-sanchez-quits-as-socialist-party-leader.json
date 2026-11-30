@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261130-sanchez-quits-as-socialist-party-leader",
+  "status": "draft",
+  "created_at": "2026-11-30T12:51:14Z",
+  "category": "World",
+  "headline": "Spain's Pedro Sánchez quits as Socialist Party leader after election defeat",
+  "headline_es": "Pedro Sánchez dimite como líder del Partido Socialista tras la derrota electoral",
+  "caption_en": "Spain's caretaker Prime Minister Pedro Sánchez stepped down on Monday as leader of the Socialist Party (PSOE), a day after losing Sunday's snap general election. The decision followed a morning meeting with party leaders, ending his time at the head of the party he has led into government since 2018.",
+  "caption_es": "El presidente del Gobierno en funciones de España, Pedro Sánchez, dejó el lunes el liderazgo del Partido Socialista (PSOE), un día después de perder las elecciones generales anticipadas del domingo. La decisión llegó tras una reunión matutina con la dirección del partido y cierra su etapa al frente de la formación con la que gobierna desde 2018.",
+  "source_urls": [
+    "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+    "https://theprint.in/world/spains-sanchez-quits-as-socialist-partys-leader-after-electoral-defeat-el-pais-reports/3113168/"
+  ],
+  "source_names": ["Euronews", "Reuters (ThePrint)"],
+  "hashtags": ["#MATRIX24", "#España", "#Spain", "#PSOE", "#PedroSánchez"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Un día después de perder las elecciones, Sánchez deja la secretaría general del PSOE tras reunirse con la dirección del partido.",
+  "summary_en": "A day after losing the election, Sánchez steps down as PSOE secretary-general following a meeting with party leaders.",
+  "highlight_es": "dimite",
+  "highlight_en": "quits",
+  "visual_label": "PSOE",
+  "image_prompt": "Empty wooden lectern with a microphone in a dim conference hall, red curtains and rows of empty chairs, a single spotlight, quiet aftermath mood, wide cinematic view",
+  "map": {"focus": ["Spain"], "marker": {"lat": 40.4168, "lon": -3.7038, "label": "Madrid"}, "labels": {"Spain": "España"}}
+}

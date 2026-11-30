@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261130-chile-arrests-14-french-runners-at-geoglyph",
+  "status": "draft",
+  "created_at": "2026-11-30T12:51:14Z",
+  "category": "Colombia / Latin America",
+  "headline": "Chile arrests 14 French runners over suspected damage to the Tarapacá Giant geoglyph",
+  "headline_es": "Chile detiene a 14 corredores franceses por posible daño al Gigante de Tarapacá",
+  "caption_en": "Chilean police arrested 14 French runners suspected of entering and damaging the protected archaeological site of the Tarapacá Giant, an ancient human-shaped geoglyph in northern Chile. Investigators are working to determine whether the figure, a national monument, was harmed.",
+  "caption_es": "La policía chilena detuvo a 14 corredores franceses sospechosos de ingresar y dañar el sitio arqueológico protegido del Gigante de Tarapacá, un antiguo geoglifo de figura humana en el norte de Chile. Los investigadores trabajan para determinar si la figura, declarada monumento nacional, sufrió daños.",
+  "source_urls": [
+    "https://www.euronews.com/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph",
+    "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/29/detienen-a-los-14-deportistas-franceses-acusados-de-ingresar-y-danar-el-gigante-de-tarapaca.shtml"
+  ],
+  "source_names": ["Euronews", "BioBioChile"],
+  "hashtags": ["#MATRIX24", "#Chile", "#Patrimonio", "#Arqueología", "#Atacama"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Los 14 deportistas franceses son sospechosos de entrar y dañar el sitio del antiguo geoglifo, protegido como monumento nacional.",
+  "summary_en": "The 14 French athletes are suspected of entering and damaging the site of the ancient geoglyph, a protected national monument.",
+  "highlight_es": "Gigante de Tarapacá",
+  "highlight_en": "Tarapacá Giant",
+  "visual_label": "Geoglifo",
+  "image_prompt": "Vast arid desert hillside under a clear blue sky, faint ancient stone-line patterns on the slope, empty dirt track in the foreground, golden afternoon light, wide cinematic view",
+  "map": {"focus": ["Chile"], "marker": {"lat": -19.949, "lon": -69.634, "label": "Cerro Unita"}, "labels": {"Chile": "Chile"}}
+}
