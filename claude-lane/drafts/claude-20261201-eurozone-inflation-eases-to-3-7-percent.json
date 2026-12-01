@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-eurozone-inflation-eases-to-3-7-percent",
+  "status": "draft",
+  "created_at": "2026-12-01T12:52:00Z",
+  "category": "Economy",
+  "headline": "Eurozone inflation eases to 3.7% in November from a three-year high",
+  "headline_es": "La inflación de la eurozona baja al 3,7% en noviembre desde su máximo en tres años",
+  "caption_en": "Annual inflation in the euro area slowed to 3.7% in November from 4.0% in October, according to Eurostat's flash estimate. Core inflation eased to 2.4%, and energy prices rose 18.1% year on year, down from 21% the month before. Markets still expect the European Central Bank to raise interest rates again at its December meeting.",
+  "caption_es": "La inflación anual de la zona euro se moderó al 3,7% en noviembre desde el 4,0% de octubre, según la estimación preliminar de Eurostat. La inflación subyacente bajó al 2,4% y los precios de la energía subieron un 18,1% interanual, frente al 21% del mes anterior. Los mercados siguen esperando que el Banco Central Europeo vuelva a subir los tipos de interés en su reunión de diciembre.",
+  "source_urls": [
+    "https://en.oninvest.com/article/inflation-in-the-eurozone-has-slowed-after-hitting-a-three-year-high-what-can-we-expect-from-the-ecb",
+    "https://en.sedaily.com/world/2026/12/01/euro-zone-inflation-slows-to-37-percent-in-november-first"
+  ],
+  "source_names": ["Oninvest", "Seoul Economic Daily"],
+  "hashtags": ["#MATRIX24", "#Eurozona", "#Inflación", "#BCE", "#Economy"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La inflación de la eurozona bajó al 3,7% en noviembre desde el 4,0%. La subyacente cayó al 2,4%, pero se espera otra subida de tipos del BCE en diciembre.",
+  "summary_en": "Euro area inflation fell to 3.7% in November from 4.0%. Core eased to 2.4%, but markets still expect another ECB rate hike in December.",
+  "highlight_es": "inflación de la eurozona",
+  "highlight_en": "Eurozone inflation",
+  "visual_label": "Eurozona",
+  "image_prompt": "Modern central bank tower among glass office buildings in a European city at dusk, river in the foreground, subtle upward and downward arrows in the clouds, wide cinematic view"
+}

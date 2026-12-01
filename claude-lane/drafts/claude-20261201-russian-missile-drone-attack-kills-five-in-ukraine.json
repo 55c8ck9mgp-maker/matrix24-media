@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-russian-missile-drone-attack-kills-five-in-ukraine",
+  "status": "draft",
+  "created_at": "2026-12-01T12:52:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian missile and drone attack on Kyiv and other Ukrainian cities kills five",
+  "headline_es": "Ataque ruso con misiles y drones contra Kiev y otras ciudades de Ucrania deja cinco muertos",
+  "caption_en": "Russia launched ballistic missiles and drones at Kyiv and other Ukrainian cities on Tuesday, killing at least five people and wounding dozens, Ukrainian officials said. The strikes came shortly after President Volodymyr Zelenskyy warned of a possible missile attack and urged people to heed alerts. Kyiv authorities temporarily closed the city's bridges, and a residential building was damaged.",
+  "caption_es": "Rusia lanzó misiles balísticos y drones contra Kiev y otras ciudades ucranianas el martes, matando al menos a cinco personas y dejando decenas de heridos, según autoridades ucranianas. Los ataques llegaron poco después de que el presidente Volodímir Zelenski advirtiera de un posible ataque con misiles y pidiera atender las alertas. Las autoridades de Kiev cerraron temporalmente los puentes de la ciudad y un edificio residencial resultó dañado.",
+  "source_urls": [
+    "https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html",
+    "https://www.abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482"
+  ],
+  "source_names": ["Radio Free Europe/Radio Liberty", "ABC News (Australia)"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Kiev", "#Rusia", "#Ukraine"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Al menos cinco muertos y decenas de heridos tras un ataque ruso con misiles balísticos y drones contra Kiev y otras ciudades. Los puentes de Kiev se cerraron temporalmente.",
+  "summary_en": "At least five killed and dozens wounded as Russian ballistic missiles and drones hit Kyiv and other cities. Kyiv's bridges were temporarily closed.",
+  "highlight_es": "cinco muertos",
+  "highlight_en": "kills five",
+  "visual_label": "Kiev",
+  "image_prompt": "City skyline along a wide river at dawn, empty bridges spanning the water, air defense searchlights in a hazy grey sky, wide cinematic view",
+  "map": {"focus": ["Ukraine"], "marker": {"lat": 50.45, "lon": 30.52, "label": "Kiev"}, "labels": {"Ukraine": "Ucrania"}}
+}
