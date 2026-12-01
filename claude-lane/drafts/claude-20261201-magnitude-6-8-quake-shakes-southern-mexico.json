@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-magnitude-6-8-quake-shakes-southern-mexico",
+  "status": "draft",
+  "created_at": "2026-12-01T00:50:34Z",
+  "category": "Colombia / Latin America",
+  "headline": "Magnitude 6.8 earthquake shakes southern Mexico and sets off alarms in Mexico City",
+  "headline_es": "Un sismo de magnitud 6,8 sacude el sur de México y activa la alerta en Ciudad de México",
+  "caption_en": "A magnitude 6.8 earthquake struck Mexico's southern state of Chiapas at 7:36 a.m. local time on Monday, about 5 miles southwest of Julián Grajales at a depth of roughly 70 miles, according to the US Geological Survey. The quake triggered the seismic alarm in Mexico City, and President Claudia Sheinbaum said there were no immediate reports of deaths or damage in Chiapas or the capital.",
+  "caption_es": "Un sismo de magnitud 6,8 sacudió el estado de Chiapas, en el sur de México, a las 7:36 hora local del lunes, a unos 8 km al suroeste de Julián Grajales y a unos 112 km de profundidad, según el Servicio Geológico de EE. UU. El temblor activó la alerta sísmica en Ciudad de México, y la presidenta Claudia Sheinbaum dijo que no había reportes inmediatos de muertos ni daños en Chiapas ni en la capital.",
+  "source_urls": [
+    "https://wpde.com/news/nation-world/magnitude-6-point-8-earthquake-shakes-southern-mexico-triggers-alarm-in-mexico-city-president-claudia-sheinbaum-us-geological-survey-chiapas-seismic-activity",
+    "https://www.yahoo.com/news/world/article/68-magnitude-earthquake-rocks-mexico-following-tremors-and-aftershocks-in-los-angeles-alaska-143045669.html"
+  ],
+  "source_names": ["The National News Desk (WPDE)", "Yahoo News"],
+  "hashtags": ["#MATRIX24", "#Sismo", "#Mexico", "#Chiapas", "#Earthquake"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El gobernador de Chiapas dijo que siguen las inspecciones y pidió calma; el sismo llega tras temblores recientes en California y Alaska.",
+  "summary_en": "Chiapas' governor said inspections were ongoing and urged calm; the quake follows recent tremors in California and Alaska.",
+  "highlight_es": "magnitud 6,8",
+  "highlight_en": "Magnitude 6.8 earthquake",
+  "visual_label": "Sismo 6,8",
+  "image_prompt": "Green mountainous tropical landscape at dawn with small town rooftops in a valley, seismograph trace overlay feel, soft morning mist, wide cinematic view",
+  "map": {
+    "focus": ["Mexico"],
+    "marker": {"lat": 16.17, "lon": -92.85, "label": "Chiapas"},
+    "labels": {"Mexico": "México"}
+  }
+}
