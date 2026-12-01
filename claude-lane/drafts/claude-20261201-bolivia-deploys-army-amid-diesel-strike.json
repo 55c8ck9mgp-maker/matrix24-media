@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-bolivia-deploys-army-amid-diesel-strike",
+  "status": "draft",
+  "created_at": "2026-12-01T18:50:55Z",
+  "category": "Colombia / Latin America",
+  "headline": "Bolivia deploys its army nationwide as transport unions strike over diesel prices",
+  "headline_es": "Bolivia despliega al ejército en todo el país ante el paro del transporte por el diésel",
+  "caption_en": "Bolivian transport unions began an indefinite nationwide strike after the diesel price climbed to 20.57 bolivianos per litre following cuts to the fuel subsidy under President Rodrigo Paz. The government deployed the armed forces across the country in what the Defence Ministry called a preventive move to protect strategic infrastructure and essential services, as La Paz and El Alto were left with little transport.",
+  "caption_es": "Los sindicatos del transporte de Bolivia iniciaron un paro nacional indefinido después de que el precio del diésel subiera a 20,57 bolivianos por litro tras el recorte del subsidio al combustible bajo el presidente Rodrigo Paz. El Gobierno desplegó a las Fuerzas Armadas en todo el país en lo que el Ministerio de Defensa llamó una medida preventiva para proteger infraestructura estratégica y servicios esenciales, mientras La Paz y El Alto quedaron con poco transporte.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike",
+    "https://www.infobae.com/america/america-latina/2026/12/01/huelga-nacional-y-bloqueos-en-bolivia-el-gobierno-desplego-al-ejercito-para-proteger-servicios-esenciales/"
+  ],
+  "source_names": ["Al Jazeera (AP/Reuters)", "Infobae"],
+  "hashtags": ["#MATRIX24", "#Bolivia", "#Diésel", "#Paro", "#LatAm"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El paro dejó a La Paz y El Alto casi sin transporte público; el Gobierno desplegó militares y policías para resguardar servicios esenciales.",
+  "summary_en": "The strike left La Paz and El Alto with little public transport; troops and police were deployed to guard essential services.",
+  "highlight_es": "ejército",
+  "highlight_en": "deploys its army",
+  "visual_label": "Diésel",
+  "image_prompt": "Empty highway in the high Andes with parked buses and trucks lined up along the shoulder, snow-capped mountains behind, overcast sky, wide cinematic view",
+  "map": {
+    "focus": ["Bolivia"],
+    "marker": {"lat": -16.5, "lon": -68.15, "label": "La Paz"},
+    "labels": {"Bolivia": "Bolivia"}
+  }
+}

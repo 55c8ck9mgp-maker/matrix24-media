@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-settlers-set-fire-to-west-bank-churches",
+  "status": "draft",
+  "created_at": "2026-12-01T18:50:55Z",
+  "category": "Security / Geopolitics",
+  "headline": "Israeli settlers set fire to churches in two West Bank villages near Ramallah",
+  "headline_es": "Colonos israelíes incendian iglesias en dos aldeas de Cisjordania cerca de Ramala",
+  "caption_en": "Attackers set fire overnight to the Melkite Greek Catholic church in Taybeh and targeted the Latin parish church in nearby Aboud, where the priest's car was also set alight, leaving Hebrew graffiti behind. Israel's military said the suspects fled before soldiers arrived. Foreign Minister Gideon Saar pledged one million shekels for restoration, and US Ambassador Mike Huckabee called those responsible Israeli terrorists.",
+  "caption_es": "Atacantes incendiaron durante la noche la iglesia greco-católica melquita de Taybeh y atacaron la iglesia parroquial latina de la cercana Aboud, donde también quemaron el auto del sacerdote, y dejaron pintadas en hebreo. El ejército israelí dijo que los sospechosos huyeron antes de la llegada de los soldados. El canciller Gideon Saar prometió un millón de séqueles para la restauración, y el embajador de EE. UU., Mike Huckabee, calificó a los responsables de terroristas israelíes.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know",
+    "https://www.jta.org/2026/12/01/israel/israeli-settlers-set-fire-to-two-churches-near-ramallah-in-the-west-bank"
+  ],
+  "source_names": ["Al Jazeera", "Jewish Telegraphic Agency"],
+  "hashtags": ["#MATRIX24", "#Cisjordania", "#WestBank", "#Iglesias", "#Israel"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Los ataques nocturnos dañaron templos cristianos en Taybeh y Aboud; el Gobierno israelí prometió fondos para repararlos.",
+  "summary_en": "The overnight attacks damaged Christian churches in Taybeh and Aboud; Israel's government pledged funds to repair them.",
+  "highlight_es": "incendian iglesias",
+  "highlight_en": "set fire to churches",
+  "visual_label": "Taybeh",
+  "image_prompt": "Old stone church with a bell tower on a rocky hillside among olive trees at dawn, faint smoke drifting in the sky, quiet empty village street, wide cinematic view",
+  "map": {
+    "focus": ["Palestine", "Israel"],
+    "marker": {"lat": 31.954, "lon": 35.300, "label": "Taybeh"},
+    "labels": {"Palestine": "Palestina", "Israel": "Israel"}
+  }
+}
