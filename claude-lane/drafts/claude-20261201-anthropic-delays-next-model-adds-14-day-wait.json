@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-anthropic-delays-next-model-adds-14-day-wait",
+  "status": "draft",
+  "created_at": "2026-12-01T06:52:00Z",
+  "category": "Technology",
+  "headline": "Anthropic delays its next AI model and sets a 14-day wait before AI helps build successors",
+  "headline_es": "Anthropic retrasa su próximo modelo de IA y fija una espera de 14 días antes de que ayude a crear otro",
+  "caption_en": "Anthropic CEO Dario Amodei said in an essay on Monday that pre-training of the company's next AI model is delayed by at least six weeks, from November to January, to strengthen security. Anthropic will also wait 14 days before using any new frontier model to help build its successor, and Amodei urged an industry-wide wait of 60 to 90 days. The company said no incident forced the pause and that it fixed more than 18,000 internal security issues.",
+  "caption_es": "El director ejecutivo de Anthropic, Dario Amodei, dijo en un ensayo el lunes que el preentrenamiento del próximo modelo de IA de la empresa se retrasa al menos seis semanas, de noviembre a enero, para reforzar la seguridad. Anthropic también esperará 14 días antes de usar cualquier nuevo modelo de frontera para ayudar a crear su sucesor, y Amodei pidió una espera de 60 a 90 días para toda la industria. La empresa dijo que ningún incidente forzó la pausa y que corrigió más de 18.000 fallos de seguridad internos.",
+  "source_urls": [
+    "https://www.investing.com/news/stock-market-news/anthropic-to-adopt-waiting-period-before-using-frontier-ai-to-improve-future-ai-models-5056133",
+    "https://www.techtimes.com/articles/331878/20261201/anthropic-delays-ai-model-six-weeks-asks-congress-mandate-60-90-day-self-improvement-pause.htm"
+  ],
+  "source_names": ["Reuters (via Investing.com)", "Tech Times"],
+  "hashtags": ["#MATRIX24", "#Anthropic", "#InteligenciaArtificial", "#AI", "#Tecnología"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Anthropic aplaza a enero el preentrenamiento de su próximo modelo y esperará 14 días antes de que una nueva IA ayude a construir a su sucesora. Amodei pide 60 a 90 días para todo el sector.",
+  "summary_en": "Anthropic pushes pre-training of its next model to January and will wait 14 days before a new AI helps build its successor. Amodei urges a 60-to-90-day industry-wide wait.",
+  "highlight_es": "espera de 14 días",
+  "highlight_en": "14-day wait",
+  "visual_label": "IA",
+  "image_prompt": "Rows of glowing server racks in a dim data center, a large hourglass standing in the aisle with sand flowing, cool blue and amber light, wide cinematic view"
+}

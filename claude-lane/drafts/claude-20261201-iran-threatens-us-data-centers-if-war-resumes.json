@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261201-iran-threatens-us-data-centers-if-war-resumes",
+  "status": "draft",
+  "created_at": "2026-12-01T06:52:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran threatens to target US companies' data centers in the Middle East if war resumes",
+  "headline_es": "Irán amenaza con atacar centros de datos de empresas de EE.UU. en Oriente Medio si se reanuda la guerra",
+  "caption_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told CNN that Tehran would target data centers that US companies are building in the region for artificial intelligence if Washington restarts the war. He warned this would cause the \"greatest economic crisis of the century\", worse than the 1929 crash. It is unclear where the data centers he referred to are located.",
+  "caption_es": "Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, dijo a CNN que Teherán atacaría los centros de datos que empresas estadounidenses construyen en la región para la inteligencia artificial si Washington reanuda la guerra. Advirtió que eso provocaría la \"mayor crisis económica del siglo\", peor que el crac de 1929. No está claro dónde se encuentran los centros de datos a los que se refirió.",
+  "source_urls": [
+    "https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-target-us-data-centers-across-the-middle-east-if-attacked/",
+    "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+  ],
+  "source_names": ["The Times of Israel", "CBS News"],
+  "hashtags": ["#MATRIX24", "#Irán", "#EstadosUnidos", "#OrienteMedio", "#Iran"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El jefe de seguridad de Irán, Mohsen Rezaei, advirtió que atacarían centros de datos de IA de empresas de EE.UU. en la región si Washington reanuda la guerra.",
+  "summary_en": "Iran's security chief Mohsen Rezaei warned Tehran would hit US companies' AI data centers in the region if Washington restarts the war.",
+  "highlight_es": "centros de datos",
+  "highlight_en": "data centers",
+  "visual_label": "Golfo",
+  "image_prompt": "Large modern data center complex in a desert landscape at dusk, cooling towers and power lines, distant calm sea, wide cinematic view",
+  "map": {"focus": ["Iran"], "labels": {"Iran": "Irán"}}
+}
