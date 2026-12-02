@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T06:51:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-kim-and-xi-hold-beijing-summit",
+  "category": "Security / Geopolitics",
+  "headline": "Kim Jong Un and Xi Jinping pledge closer ties at Beijing summit",
+  "headline_es": "Kim Jong Un y Xi Jinping prometen lazos más estrechos en cumbre en Pekín",
+  "caption_en": "North Korean leader Kim Jong Un held about two hours of talks with Chinese President Xi Jinping in Beijing on Tuesday, during the first state visit to China by a North Korean leader in more than four decades. Kim said strengthening relations with China is a top foreign-policy priority, and Xi pledged steady support. State media readouts of the talks did not mention North Korea’s nuclear program.",
+  "caption_es": "El líder norcoreano Kim Jong Un mantuvo unas dos horas de conversaciones con el presidente chino Xi Jinping en Pekín el martes, durante la primera visita de Estado a China de un líder norcoreano en más de cuatro décadas. Kim afirmó que fortalecer las relaciones con China es una prioridad de su política exterior y Xi prometió un apoyo firme. Los resúmenes de los medios estatales no mencionaron el programa nuclear de Corea del Norte.",
+  "summary_es": "En la primera visita de Estado de un líder norcoreano en más de 40 años, Kim y Xi prometieron reforzar sus lazos. No se mencionó el programa nuclear.",
+  "summary_en": "On the first state visit by a North Korean leader in over 40 years, Kim and Xi pledged stronger ties. The nuclear program went unmentioned.",
+  "highlight_en": "Beijing summit",
+  "highlight_es": "cumbre en Pekín",
+  "visual_label": "Pekín",
+  "image_prompt": "Grand ceremonial hall with red carpet, tall columns and two empty chairs facing each other beside a low table, a special train arriving at a station platform seen through tall windows, wide cinematic view",
+  "map": {
+    "focus": [
+      "China",
+      "North Korea"
+    ],
+    "marker": {
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "label": "Pekín"
+    },
+    "labels": {
+      "China": "China",
+      "North Korea": "Corea del Norte"
+    }
+  },
+  "source_urls": [
+    "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna"
+  ],
+  "source_names": [
+    "ABC News (Australia)",
+    "The Korea Times (Yonhap)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#NorthKorea",
+    "#China",
+    "#CoreaDelNorte",
+    "#Geopolítica"
+  ]
+}

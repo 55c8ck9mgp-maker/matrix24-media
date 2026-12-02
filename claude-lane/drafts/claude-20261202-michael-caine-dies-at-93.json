@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T06:51:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-michael-caine-dies-at-93",
+  "category": "World",
+  "headline": "Two-time Oscar winner Michael Caine dies at 93",
+  "headline_es": "Muere a los 93 años Michael Caine, ganador de dos premios Óscar",
+  "caption_en": "British actor Sir Michael Caine, who won two Academy Awards, has died at age 93, his family said in a statement. The family said he died peacefully at home, surrounded by his loved ones, including his wife Shakira.",
+  "caption_es": "El actor británico Sir Michael Caine, ganador de dos premios de la Academia, murió a los 93 años, informó su familia en un comunicado. La familia indicó que falleció en paz en su casa, rodeado de sus seres queridos, entre ellos su esposa Shakira.",
+  "summary_es": "El actor británico, ganador de dos premios Óscar, murió en paz en su casa, según un comunicado de su familia.",
+  "summary_en": "The British actor, a two-time Oscar winner, died peacefully at home, his family said in a statement.",
+  "highlight_en": "Michael Caine",
+  "highlight_es": "Michael Caine",
+  "visual_label": "Cine",
+  "image_prompt": "Vintage cinema theater with rows of empty red velvet seats facing a softly glowing blank screen, a golden film reel and old projector in the foreground, warm nostalgic light, wide cinematic view",
+  "map": {
+    "focus": [
+      "United Kingdom"
+    ],
+    "marker": {
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "label": "Londres"
+    },
+    "labels": {
+      "United Kingdom": "Reino Unido"
+    }
+  },
+  "source_urls": [
+    "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
+    "https://www.koreatimes.co.kr/world/20261202/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-dies-at-93"
+  ],
+  "source_names": [
+    "RTÉ",
+    "The Korea Times (AP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#MichaelCaine",
+    "#Cine",
+    "#Film"
+  ]
+}

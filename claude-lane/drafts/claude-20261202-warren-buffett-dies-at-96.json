@@ -1,0 +1,44 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T06:51:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-warren-buffett-dies-at-96",
+  "category": "Economy",
+  "headline": "Warren Buffett, the investor who built Berkshire Hathaway, dies at 96",
+  "headline_es": "Muere a los 96 años Warren Buffett, el inversor que construyó Berkshire Hathaway",
+  "caption_en": "Warren Buffett, the billionaire investor who built Berkshire Hathaway, died peacefully on Tuesday at age 96, the company announced. He stepped down as Berkshire chairman in September and was succeeded by his son Howard, while Greg Abel serves as chief executive. Abel and other business leaders paid tribute to him.",
+  "caption_es": "Warren Buffett, el inversor multimillonario que construyó Berkshire Hathaway, murió en paz el martes a los 96 años, según anunció la empresa. En septiembre había dejado la presidencia de Berkshire, en la que lo sucedió su hijo Howard, mientras que Greg Abel ocupa el cargo de director ejecutivo. Abel y otros líderes empresariales le rindieron homenaje.",
+  "summary_es": "Berkshire Hathaway anunció que Buffett murió en paz el martes. Había dejado la presidencia de la empresa en septiembre.",
+  "summary_en": "Berkshire Hathaway said Buffett died peacefully on Tuesday. He had stepped down as the company chairman in September.",
+  "highlight_en": "Warren Buffett",
+  "highlight_es": "Warren Buffett",
+  "visual_label": "Berkshire",
+  "image_prompt": "Quiet stock exchange trading floor at dusk with screens dimmed, a single empty leather office chair beside a desk stacked with annual reports and newspapers, warm somber light, wide cinematic view",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+    "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+  ],
+  "source_names": [
+    "ABC News",
+    "Fox Business"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#WarrenBuffett",
+    "#Berkshire",
+    "#Economía",
+    "#Economy"
+  ]
+}

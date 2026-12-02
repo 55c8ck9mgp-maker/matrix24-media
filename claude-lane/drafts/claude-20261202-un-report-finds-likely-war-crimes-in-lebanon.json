@@ -1,0 +1,46 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T06:51:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-un-report-finds-likely-war-crimes-in-lebanon",
+  "category": "Security / Geopolitics",
+  "headline": "UN report finds grounds to believe Israel committed war crimes in Lebanon",
+  "headline_es": "Informe de la ONU ve motivos para creer que Israel cometió crímenes de guerra en Líbano",
+  "caption_en": "A report by the UN human rights office says there are reasonable grounds to believe Israel committed war crimes and crimes against humanity during the war in Lebanon that began in March, including the forcible transfer of hundreds of thousands of civilians. It also finds Hezbollah attacks on northern Israel may amount to war crimes. Nearly 300,000 people remain displaced in Lebanon.",
+  "caption_es": "Un informe de la oficina de derechos humanos de la ONU afirma que hay motivos razonables para creer que Israel cometió crímenes de guerra y de lesa humanidad durante la guerra en Líbano iniciada en marzo, incluido el traslado forzoso de cientos de miles de civiles. También concluye que ataques de Hezbolá contra el norte de Israel pueden constituir crímenes de guerra. Casi 300.000 personas siguen desplazadas en Líbano.",
+  "summary_es": "La oficina de derechos humanos de la ONU señala posibles crímenes de guerra y de lesa humanidad de Israel en Líbano, y posibles crímenes de guerra de Hezbolá.",
+  "summary_en": "The UN human rights office points to possible Israeli war crimes and crimes against humanity in Lebanon, and possible Hezbollah war crimes.",
+  "highlight_en": "war crimes",
+  "highlight_es": "crímenes de guerra",
+  "visual_label": "Líbano",
+  "image_prompt": "Empty conference room at a UN-style palace in Geneva with a long curved table, microphones and a thick bound report resting on it, rolling green hills of southern Lebanon visible in a framed photograph on the wall, wide cinematic view",
+  "map": {
+    "focus": [
+      "Lebanon",
+      "Israel"
+    ],
+    "labels": {
+      "Lebanon": "Líbano",
+      "Israel": "Israel"
+    }
+  },
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/un-says-it-has-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon",
+    "https://www.hrw.org/news/2026/12/02/lebanon-un-finds-serious-crimes-during-hostilities"
+  ],
+  "source_names": [
+    "PBS NewsHour (AP)",
+    "Human Rights Watch"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Lebanon",
+    "#Líbano",
+    "#ONU",
+    "#Israel"
+  ]
+}
