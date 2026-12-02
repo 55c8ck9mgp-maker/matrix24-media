@@ -1,0 +1,46 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T12:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-trump-says-turkey-to-get-f35s",
+  "category": "Security / Geopolitics",
+  "headline": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
+  "headline_es": "Trump dice que Turquía recibirá cazas F-35 tras aceptar renunciar a los S-400 rusos",
+  "caption_en": "US President Donald Trump said in the Oval Office on Tuesday that Turkey has agreed to get rid of its Russian-made S-400 air defense systems, clearing the way for Ankara to buy American F-35 fighter jets. Turkey was removed from the F-35 program in 2019 over the S-400 purchase. The announcement followed talks at the Pentagon between Turkish Defense Minister Yasar Guler and US Defense Secretary Pete Hegseth.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, dijo el martes en el Despacho Oval que Turquía aceptó deshacerse de sus sistemas de defensa aérea rusos S-400, lo que abre el camino para que Ankara compre cazas estadounidenses F-35. Turquía fue excluida del programa F-35 en 2019 por la compra de los S-400. El anuncio se produjo tras conversaciones en el Pentágono entre el ministro de Defensa turco, Yasar Guler, y el secretario de Defensa de EE. UU., Pete Hegseth.",
+  "summary_es": "Turquía, excluida del programa F-35 en 2019 por comprar los S-400 a Rusia, aceptó deshacerse de ellos, según Trump, para poder adquirir los cazas.",
+  "summary_en": "Turkey, expelled from the F-35 program in 2019 for buying Russia's S-400, has agreed to get rid of them so it can buy the jets, Trump said.",
+  "highlight_en": "F-35 jets",
+  "highlight_es": "cazas F-35",
+  "visual_label": "F-35",
+  "image_prompt": "Sleek stealth fighter jet parked on a sunlit military airfield runway, a mobile air defense missile launcher truck in the distance, clear sky, wide cinematic view, no markings",
+  "map": {
+    "focus": [
+      "Turkey",
+      "United States of America"
+    ],
+    "labels": {
+      "Turkey": "Turquía",
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.thenationalnews.com/news/us/2026/12/01/trump-turkey-f-35-russia/",
+    "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/"
+  ],
+  "source_names": [
+    "The National",
+    "Air & Space Forces Magazine"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Turquía",
+    "#F35",
+    "#Defensa",
+    "#Geopolítica"
+  ]
+}

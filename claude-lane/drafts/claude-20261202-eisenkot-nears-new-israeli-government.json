@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T12:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-eisenkot-nears-new-israeli-government",
+  "category": "World",
+  "headline": "Eisenkot nears forming a new Israeli government that would unseat Netanyahu",
+  "headline_es": "Eisenkot, cerca de formar un nuevo gobierno en Israel que desbancaría a Netanyahu",
+  "caption_en": "Israeli opposition leader Gadi Eisenkot signed a coalition agreement with Naftali Bennett's party on Tuesday and said the opposition bloc is ready for the next stage, putting him on the verge of forming a government that would end Benjamin Netanyahu's tenure. Eisenkot faces a December 6 deadline, which can be extended by two weeks. His bloc does not hold a majority on its own in the 120-seat Knesset.",
+  "caption_es": "El líder opositor israelí Gadi Eisenkot firmó el martes un acuerdo de coalición con el partido de Naftali Bennett y afirmó que el bloque opositor está listo para la siguiente etapa, lo que lo deja a punto de formar un gobierno que pondría fin al mandato de Benjamín Netanyahu. Eisenkot tiene como plazo el 6 de diciembre, prorrogable por dos semanas. Su bloque no tiene mayoría propia en la Knéset de 120 escaños.",
+  "summary_es": "Tras firmar un pacto con el partido de Bennett, Eisenkot está a punto de formar gobierno. Su plazo vence el 6 de diciembre, prorrogable dos semanas.",
+  "summary_en": "After signing a pact with Bennett's party, Eisenkot is close to forming a government. His deadline is December 6, extendable by two weeks.",
+  "highlight_en": "new Israeli government",
+  "highlight_es": "nuevo gobierno",
+  "visual_label": "Knéset",
+  "image_prompt": "Modern parliament building with a wide stone facade at dusk, empty plenary hall seats seen through large windows, a signed document and pen on a polished table in the foreground, wide cinematic view",
+  "map": {
+    "focus": [
+      "Israel"
+    ],
+    "marker": {
+      "lat": 31.7767,
+      "lon": 35.2053,
+      "label": "Jerusalén"
+    },
+    "labels": {
+      "Israel": "Israel"
+    }
+  },
+  "source_urls": [
+    "https://www.jta.org/2026/12/01/israel/eisenkot-and-bennett-reach-coalition-agreement-paving-way-for-minority-government",
+    "https://www.yahoo.com/news/politics/articles/israeli-opposition-leader-verge-forming-082420155.html"
+  ],
+  "source_names": [
+    "Jewish Telegraphic Agency",
+    "Associated Press"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Israel",
+    "#Eisenkot",
+    "#Netanyahu",
+    "#Política"
+  ]
+}
