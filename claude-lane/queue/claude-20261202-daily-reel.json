@@ -1,0 +1,73 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261202-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-02T12:25:11.426Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-02",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-02",
+  "caption_es": "Resumen del día:\n1️⃣ Ataque ruso con misiles y drones contra Kiev y otras ciudades de Ucrania deja cinco muertos\n2️⃣ Kim Jong Un y Xi Jinping prometen lazos más estrechos en cumbre en Pekín\n3️⃣ Informe de la ONU ve motivos para creer que Israel cometió crímenes de guerra en Líbano\n4️⃣ Bolivia despliega al ejército en todo el país ante el paro del transporte por el diésel",
+  "caption_en": "Today's summary:\n1️⃣ Russian missile and drone attack on Kyiv and other Ukrainian cities kills five\n2️⃣ Kim Jong Un and Xi Jinping pledge closer ties at Beijing summit\n3️⃣ UN report finds grounds to believe Israel committed war crimes in Lebanon\n4️⃣ Bolivia deploys its army nationwide as transport unions strike over diesel prices",
+  "source_urls": [
+    "https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html",
+    "https://www.abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482",
+    "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna",
+    "https://www.pbs.org/newshour/world/un-says-it-has-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon",
+    "https://www.hrw.org/news/2026/12/02/lebanon-un-finds-serious-crimes-during-hostilities",
+    "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike",
+    "https://www.infobae.com/america/america-latina/2026/12/01/huelga-nacional-y-bloqueos-en-bolivia-el-gobierno-desplego-al-ejercito-para-proteger-servicios-esenciales/"
+  ],
+  "source_names": [
+    "Radio Free Europe/Radio Liberty",
+    "ABC News (Australia)",
+    "The Korea Times (Yonhap)",
+    "PBS NewsHour (AP)",
+    "Human Rights Watch",
+    "Al Jazeera (AP/Reuters)",
+    "Infobae"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Ucrania",
+    "#Kiev",
+    "#Rusia",
+    "#Ukraine",
+    "#NorthKorea",
+    "#China",
+    "#CoreaDelNorte",
+    "#Geopolítica",
+    "#Lebanon",
+    "#Líbano",
+    "#ONU",
+    "#Israel"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261202-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261202-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261201-russian-missile-drone-attack-kills-five-in-ukraine",
+      "claude-20261202-kim-and-xi-hold-beijing-summit",
+      "claude-20261202-un-report-finds-likely-war-crimes-in-lebanon",
+      "claude-20261201-bolivia-deploys-army-amid-diesel-strike"
+    ],
+    "total_seconds": 67
+  },
+  "publish_attempt_id": "c7dd68c6-5639-4045-877d-1972656d8bf5",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-02T12:26:01.036Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-02T12:26:01.036Z",
+      "event": "reserved",
+      "publish_attempt_id": "c7dd68c6-5639-4045-877d-1972656d8bf5"
+    }
+  ],
+  "reserved_at": "2026-12-02T12:26:01.036Z"
+}
