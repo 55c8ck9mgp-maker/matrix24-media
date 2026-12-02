@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T18:51:04Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-russian-strike-on-kharkiv-bus-station-kills-six",
+  "category": "Security / Geopolitics",
+  "headline": "Russian strike on a Kharkiv bus station kills at least six people",
+  "headline_es": "Ataque ruso contra una estación de autobuses en Járkov deja al menos seis muertos",
+  "caption_en": "A Russian strike hit a bus station in the Ukrainian city of Kharkiv on Wednesday morning, killing at least six people and wounding several others, according to Kharkiv Mayor Ihor Terekhov and other Ukrainian officials. The attack came a day after a Russian missile and drone assault on Kyiv killed at least five people.",
+  "caption_es": "Un ataque ruso alcanzó el miércoles por la mañana una estación de autobuses en la ciudad ucraniana de Járkov y mató al menos a seis personas e hirió a varias más, según el alcalde de Járkov, Ihor Terekhov, y otras autoridades ucranianas. El ataque se produjo un día después de que un bombardeo ruso con misiles y drones contra Kiev dejara al menos cinco muertos.",
+  "summary_es": "El alcalde Ihor Terekhov informó de al menos seis muertos y varios heridos en el ataque contra la estación de autobuses de Járkov.",
+  "summary_en": "Mayor Ihor Terekhov reported at least six dead and several wounded in the strike on the Kharkiv bus station.",
+  "highlight_en": "Kharkiv bus station",
+  "highlight_es": "Járkov",
+  "visual_label": "Járkov",
+  "image_prompt": "Empty city bus terminal on a cold winter morning, parked buses under a grey sky, frost on the pavement, distant apartment blocks, wide cinematic view, no people, no text",
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 49.99,
+      "lon": 36.23,
+      "label": "Járkov"
+    },
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+    "https://abcnews.com/International/russian-drone-strike-bus-station-ukraine-kills-mayor/story?id=138591460",
+    "https://www.euronews.com/2026/12/02/russian-strike-on-bus-station-in-ukraines-kharkiv-kills-at-least-six-mayor-says"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "ABC News",
+    "Euronews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ukraine",
+    "#Ucrania",
+    "#Kharkiv"
+  ]
+}

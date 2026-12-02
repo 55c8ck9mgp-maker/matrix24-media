@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T18:51:04Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-saudi-arabia-and-qatar-sign-defence-pact",
+  "category": "Security / Geopolitics",
+  "headline": "Saudi Arabia and Qatar sign a defence cooperation agreement in Riyadh",
+  "headline_es": "Arabia Saudita y Catar firman un acuerdo de cooperación en defensa en Riad",
+  "caption_en": "Saudi Defence Minister Prince Khalid bin Salman and Qatar's defence minister Sheikh Saoud bin Abdulrahman Al Thani signed a defence cooperation agreement during a meeting in Riyadh. Both sides stressed coordination and joint action for regional security and stability. Qatar's armed forces chief of staff, Lt Gen Jassim bin Mohammed Al Mannai, attended the talks.",
+  "caption_es": "El ministro de Defensa saudí, el príncipe Khalid bin Salman, y el ministro de Defensa de Catar, el jeque Saoud bin Abdulrahman Al Thani, firmaron un acuerdo de cooperación en defensa durante una reunión en Riad. Ambas partes subrayaron la coordinación y la acción conjunta para la seguridad y la estabilidad regional. El jefe del Estado Mayor de las fuerzas armadas cataríes, el teniente general Jassim bin Mohammed Al Mannai, asistió a las conversaciones.",
+  "summary_es": "Los ministros de Defensa de ambos países firmaron el pacto en Riad y destacaron la coordinación para la seguridad regional.",
+  "summary_en": "The two countries' defence ministers signed the pact in Riyadh, stressing coordination for regional security.",
+  "highlight_en": "defence cooperation",
+  "highlight_es": "cooperación en defensa",
+  "visual_label": "Golfo",
+  "image_prompt": "Two fountain pens resting on a signed document on a polished wooden table in a grand reception hall, desert city skyline visible through tall windows, warm light, wide cinematic view, no text or emblems",
+  "map": {
+    "focus": [
+      "Saudi Arabia",
+      "Qatar"
+    ],
+    "marker": {
+      "lat": 24.71,
+      "lon": 46.68,
+      "label": "Riad"
+    },
+    "labels": {
+      "Saudi Arabia": "Arabia Saudita",
+      "Qatar": "Catar"
+    }
+  },
+  "source_urls": [
+    "https://www.tbsnews.net/world/saudi-arabia-qatar-sign-defence-pact-amid-rising-regional-tensions-1620651",
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-qatar-sign-defence-cooperation-agreement-1.500768360"
+  ],
+  "source_names": [
+    "The Business Standard",
+    "Gulf News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#SaudiArabia",
+    "#Qatar",
+    "#Catar",
+    "#Defensa"
+  ]
+}

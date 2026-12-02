@@ -1,0 +1,46 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T18:51:04Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-uae-quits-sudan-quad-mediation-group",
+  "category": "Security / Geopolitics",
+  "headline": "UAE quits the Quad group seeking to end Sudan's war, citing lack of consensus",
+  "headline_es": "EAU abandona el Quad que busca poner fin a la guerra en Sudán por falta de consenso",
+  "caption_en": "The United Arab Emirates said on Wednesday it is withdrawing with immediate effect from the Quad, the group of countries leading diplomatic efforts to end the war between Sudan's army and the paramilitary Rapid Support Forces. The UAE foreign ministry said its vision for peace in Sudan did not achieve consensus within the group. Talks on a ceasefire have largely stalled.",
+  "caption_es": "Emiratos Árabes Unidos anunció el miércoles que se retira con efecto inmediato del Quad, el grupo de países que lidera los esfuerzos diplomáticos para terminar la guerra entre el ejército de Sudán y las paramilitares Fuerzas de Apoyo Rápido. La cancillería emiratí dijo que su visión de paz para Sudán no logró consenso dentro del grupo. Las conversaciones sobre un alto el fuego están en gran parte estancadas.",
+  "summary_es": "Emiratos dejó el grupo mediador porque su propuesta de paz para Sudán no logró consenso. La guerra enfrenta al ejército con las Fuerzas de Apoyo Rápido.",
+  "summary_en": "The Emirates left the mediation group after its peace vision for Sudan failed to win consensus. The war pits the army against the Rapid Support Forces.",
+  "highlight_en": "quits the Quad",
+  "highlight_es": "abandona el Quad",
+  "visual_label": "Sudán",
+  "image_prompt": "Empty diplomatic conference table with four chairs, one chair pushed back and vacant, soft window light, muted tones, wide cinematic view, no flags or text",
+  "map": {
+    "focus": [
+      "Sudan",
+      "United Arab Emirates"
+    ],
+    "labels": {
+      "Sudan": "Sudán",
+      "United Arab Emirates": "Emiratos Árabes Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+    "https://www.gmanetwork.com/news/topstories/world/1011485/uae-quits-quad-group-working-to-end-war-in-sudan/story/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "GMA News (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Sudan",
+    "#Sudán",
+    "#UAE",
+    "#Diplomacia"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-02T18:51:04Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261202-hackers-steal-canadian-export-permit-files",
+  "category": "Technology",
+  "headline": "Hackers using AI-enabled tools took about 125,000 files from a Canadian export permit system",
+  "headline_es": "Hackers con herramientas de IA robaron unos 125.000 archivos de un sistema de permisos de Canadá",
+  "caption_en": "Around 125,000 files were taken in a cyberattack on Global Affairs Canada's export permit portal, known as NEXCOL, which handles permits for military and strategic goods. Foreign Minister Anita Anand said services were restored on November 28. Canadian officials said the attack was carried out by malicious actors using AI-enabled tools.",
+  "caption_es": "Unos 125.000 archivos fueron sustraídos en un ciberataque contra el portal de permisos de exportación de Asuntos Globales de Canadá, conocido como NEXCOL, que gestiona permisos para bienes militares y estratégicos. La canciller Anita Anand dijo que los servicios se restablecieron el 28 de noviembre. Funcionarios canadienses afirmaron que el ataque fue obra de actores maliciosos que usaron herramientas con inteligencia artificial.",
+  "summary_es": "El ciberataque afectó al portal NEXCOL, que tramita permisos de exportación de bienes militares. Según Canadá, los atacantes usaron herramientas con IA.",
+  "summary_en": "The attack hit the NEXCOL portal, which handles export permits for military goods. Canada says the attackers used AI-enabled tools.",
+  "highlight_en": "125,000 files",
+  "highlight_es": "125.000 archivos",
+  "visual_label": "Ciberataque",
+  "image_prompt": "Dark server room with rows of glowing data racks, a red warning light reflecting on the floor, abstract streams of data in the air, wide cinematic view, no text or logos",
+  "map": {
+    "focus": [
+      "Canada"
+    ],
+    "marker": {
+      "lat": 45.42,
+      "lon": -75.7,
+      "label": "Ottawa"
+    },
+    "labels": {
+      "Canada": "Canadá"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+    "https://engadget.com/2332757/hackers-breached-a-canadian-government-permit-system"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Engadget"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Canada",
+    "#Ciberseguridad",
+    "#Cybersecurity",
+    "#IA"
+  ]
+}
