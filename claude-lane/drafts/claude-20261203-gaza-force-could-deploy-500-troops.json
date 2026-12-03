@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-gaza-force-could-deploy-500-troops",
+  "status": "draft",
+  "created_at": "2026-12-03T18:51:37Z",
+  "category": "Security / Geopolitics",
+  "headline": "Gaza stabilization force could deploy up to 500 troops within 60 days, US commander says",
+  "headline_es": "La fuerza de estabilización de Gaza podría desplegar hasta 500 soldados en 60 días",
+  "caption_en": "US Maj. Gen. Jasper Jeffers, commander of the International Stabilization Force for Gaza, told reporters in Kiryat Gat, Israel, on Thursday that up to 500 troops could deploy within the next 60 days. The force, part of President Trump's 20-point plan, has signed agreements with Morocco, Kosovo and Albania, and its first troops are expected in the Rafah area of southern Gaza under defensive rules of engagement.",
+  "caption_es": "El general de división estadounidense Jasper Jeffers, comandante de la Fuerza Internacional de Estabilización para Gaza, dijo el jueves a periodistas en Kiryat Gat, Israel, que hasta 500 soldados podrían desplegarse en los próximos 60 días. La fuerza, parte del plan de 20 puntos del presidente Trump, ha firmado acuerdos con Marruecos, Kosovo y Albania, y se espera que sus primeras tropas lleguen a la zona de Rafah, en el sur de Gaza, con reglas de enfrentamiento defensivas.",
+  "summary_es": "El comandante de la fuerza internacional dijo que las primeras tropas irían a Rafah, tras acuerdos con Marruecos, Kosovo y Albania.",
+  "summary_en": "The force's commander said the first troops would go to Rafah, after agreements with Morocco, Kosovo and Albania.",
+  "highlight_en": "500 troops",
+  "highlight_es": "500 soldados",
+  "visual_label": "Rafah",
+  "image_prompt": "Row of empty sand-colored military trucks and prefabricated containers at a desert logistics base at dawn, chain-link fence and dusty road, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Israel", "Palestine"],
+    "marker": {"lat": 31.29, "lon": 34.25, "label": "Rafah"},
+    "labels": {"Israel": "Israel", "Palestine": "Palestina"}
+  },
+  "source_urls": [
+    "https://www.jpost.com/middle-east/article-916994",
+    "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-gaza-stabilization-force-could-deploy-up-to-500-troops-within-60-days-commander-says",
+    "https://abc7.com/post/us-general-says-500-troops-could-deploy-gaza-60-days-foll/20114068/"
+  ],
+  "source_names": ["The Jerusalem Post", "i24NEWS", "Associated Press (via ABC7)"],
+  "hashtags": ["#MATRIX24", "#Gaza", "#ISF", "#Rafah"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

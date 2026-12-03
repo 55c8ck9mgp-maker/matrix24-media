@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-eu-agrees-2027-migrant-solidarity-pool",
+  "status": "draft",
+  "created_at": "2026-12-03T18:51:37Z",
+  "category": "World",
+  "headline": "EU ministers agree 2027 migrant solidarity pool, exempting Poland and four other countries",
+  "headline_es": "La UE pacta su fondo de solidaridad migratoria para 2027 y exime a Polonia y otros cuatro",
+  "caption_en": "EU interior ministers agreed on Thursday on the 2027 solidarity pool under the bloc's migration pact, set at 30,000 relocations of asylum seekers or 600 million euros. Austria, Croatia, Czechia, Estonia and Poland were fully exempted from contributing and Bulgaria partially, which reduces the support for frontline countries. The decision still needs formal approval later in December.",
+  "caption_es": "Los ministros del Interior de la UE acordaron el jueves el fondo de solidaridad de 2027 del pacto migratorio del bloque, fijado en 30.000 reubicaciones de solicitantes de asilo o 600 millones de euros. Austria, Croacia, Chequia, Estonia y Polonia quedaron totalmente exentas de contribuir y Bulgaria parcialmente, lo que reduce el apoyo a los países de primera línea. La decisión aún necesita aprobación formal a finales de diciembre.",
+  "summary_es": "El fondo prevé 30.000 reubicaciones o 600 millones de euros, pero cinco países quedan totalmente exentos.",
+  "summary_en": "The pool foresees 30,000 relocations or 600 million euros, but five countries are fully exempt.",
+  "highlight_en": "migrant solidarity pool",
+  "highlight_es": "solidaridad migratoria",
+  "visual_label": "Pacto migratorio",
+  "image_prompt": "Modern glass government building with a long empty conference table and rows of chairs seen through the windows, overcast European sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Belgium"],
+    "marker": {"lat": 50.85, "lon": 4.35, "label": "Bruselas"},
+    "labels": {"Belgium": "Bélgica"}
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/03/eu-cuts-asylum-relocation-pledges-leaving-frontline-countries-with-less-support",
+    "https://www.polskieradio.pl/395/7785/Artykul/3759847,eu-countries-agree-to-exempt-poland-from-migrant-solidarity-scheme-in-2027",
+    "https://euperspectives.eu/2026/12/ministers-agree-on-30000-relocations-for-2027-how-many-will-happen/"
+  ],
+  "source_names": ["Euronews", "Polskie Radio", "EU Perspectives"],
+  "hashtags": ["#MATRIX24", "#EU", "#UE", "#Migration", "#Migración"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
