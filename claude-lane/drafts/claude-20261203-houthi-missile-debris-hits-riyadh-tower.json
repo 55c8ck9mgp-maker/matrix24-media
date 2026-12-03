@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-houthi-missile-debris-hits-riyadh-tower",
+  "status": "draft",
+  "created_at": "2026-12-03T06:50:32Z",
+  "category": "Security / Geopolitics",
+  "headline": "Debris from intercepted Houthi missile hits Riyadh office tower, injuring four",
+  "headline_es": "Restos de un misil hutí interceptado caen sobre una torre en Riad y hieren a cuatro",
+  "caption_en": "Debris from a cruise missile fired by Yemen's Houthis and intercepted by Saudi air defences fell on an office tower in Riyadh early on Thursday, Saudi authorities said. Saudi Civil Defence reported four people injured, two Saudi citizens and two Egyptian residents. Coalition spokesman Turki al-Maliki said the missile was intercepted and destroyed.",
+  "caption_es": "Restos de un misil de crucero lanzado por los hutíes de Yemen e interceptado por las defensas aéreas saudíes cayeron sobre una torre de oficinas en Riad en la madrugada del jueves, según las autoridades saudíes. La Defensa Civil saudí informó de cuatro heridos: dos ciudadanos saudíes y dos residentes egipcios. El portavoz de la coalición, Turki al-Maliki, dijo que el misil fue interceptado y destruido.",
+  "summary_es": "La Defensa Civil saudí informó de cuatro heridos, dos saudíes y dos egipcios. La coalición dijo que el misil de crucero fue interceptado y destruido.",
+  "summary_en": "Saudi Civil Defence reported four injured, two Saudis and two Egyptians. The coalition said the cruise missile was intercepted and destroyed.",
+  "highlight_en": "Riyadh office tower",
+  "highlight_es": "torre en Riad",
+  "visual_label": "Riad",
+  "image_prompt": "Modern glass office towers of a desert city skyline at night, a faint streak of light high in the dark sky, city lights below, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Saudi Arabia", "Yemen"],
+    "marker": {"lat": 24.69, "lon": 46.69, "label": "Riad"},
+    "labels": {"Saudi Arabia": "Arabia Saudita", "Yemen": "Yemen"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+    "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-targeting-riyadh-3015004"
+  ],
+  "source_names": ["Al Jazeera", "Arab News"],
+  "hashtags": ["#MATRIX24", "#Riad", "#ArabiaSaudita", "#Yemen", "#Geopolitica"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

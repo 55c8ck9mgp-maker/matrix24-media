@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-south-korea-upholds-kim-keon-hee-term",
+  "status": "draft",
+  "created_at": "2026-12-03T06:50:32Z",
+  "category": "World",
+  "headline": "South Korea's top court upholds five-year prison term for ex-first lady Kim Keon Hee",
+  "headline_es": "La Corte Suprema surcoreana confirma cinco años de cárcel para la ex primera dama Kim Keon Hee",
+  "caption_en": "South Korea's Supreme Court on Thursday upheld a five-year prison sentence for former first lady Kim Keon Hee for accepting luxury gifts in exchange for favours, including jewelry from a construction company head seeking a government post for his son-in-law. Kim, wife of former President Yoon Suk Yeol, had already received a four-year term in a separate case.",
+  "caption_es": "La Corte Suprema de Corea del Sur confirmó el jueves una condena de cinco años de prisión para la ex primera dama Kim Keon Hee por aceptar regalos de lujo a cambio de favores, entre ellos joyas de un empresario de la construcción que buscaba un cargo público para su yerno. Kim, esposa del expresidente Yoon Suk Yeol, ya había recibido una pena de cuatro años en otro caso.",
+  "summary_es": "Kim fue condenada por aceptar regalos de lujo, incluidas joyas, a cambio de favores y nombramientos. Ya cumplía una pena de cuatro años por otro caso.",
+  "summary_en": "Kim was convicted of accepting luxury gifts, including jewelry, in exchange for favours and appointments. She already had a four-year term in another case.",
+  "highlight_en": "five-year prison term",
+  "highlight_es": "cinco años de cárcel",
+  "visual_label": "Seúl",
+  "image_prompt": "Stately modern courthouse building exterior on a cold grey morning, wide stone steps, bare trees, a wooden judge's gavel on a desk in the foreground, cinematic wide view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["South Korea"],
+    "marker": {"lat": 37.57, "lon": 126.98, "label": "Seúl"},
+    "labels": {"South Korea": "Corea del Sur"}
+  },
+  "source_urls": [
+    "https://www.aol.com/articles/south-koreas-supreme-court-upholds-022204000.html",
+    "https://www.koreatimes.co.kr/southkorea/law-crime/20261203/top-court-finalizes-5-year-prison-term-for-ex-first-lady-in-jobs-for-gifts-case",
+    "https://www.anews.com.tr/asia/2026/12/03/south-koreas-supreme-court-upholds-5-year-prison-sentence-for-ex-first-lady-kim"
+  ],
+  "source_names": ["Reuters", "The Korea Times (Yonhap)", "Anadolu Agency"],
+  "hashtags": ["#MATRIX24", "#CoreaDelSur", "#SouthKorea", "#Justicia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
