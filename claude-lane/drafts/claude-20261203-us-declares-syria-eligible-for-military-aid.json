@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-us-declares-syria-eligible-for-military-aid",
+  "status": "draft",
+  "created_at": "2026-12-03T00:51:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Trump declares Syria eligible to receive US military assistance",
+  "headline_es": "Trump declara a Siria apta para recibir asistencia militar de EE. UU.",
+  "caption_en": "A presidential determination signed by Donald Trump on November 20 and made public on Wednesday declares Syria eligible for US military assistance, defense equipment and defense services. Trump said such assistance would strengthen US security and promote world peace. The document does not announce any specific aid package or arms transfer.",
+  "caption_es": "Una determinación presidencial firmada por Donald Trump el 20 de noviembre y hecha pública el miércoles declara a Siria apta para recibir asistencia militar, equipos y servicios de defensa de Estados Unidos. Trump afirmó que esa ayuda reforzará la seguridad de EE. UU. y promoverá la paz mundial. El documento no anuncia ningún paquete de ayuda ni transferencia de armas concreta.",
+  "summary_es": "La determinación, firmada el 20 de noviembre, se publicó el miércoles. No anuncia todavía ningún paquete de ayuda ni envío de armas concreto.",
+  "summary_en": "The determination, signed November 20, was published Wednesday. It does not yet announce any specific aid package or arms transfer.",
+  "highlight_en": "Syria eligible",
+  "highlight_es": "Siria apta",
+  "visual_label": "Siria",
+  "image_prompt": "Military cargo crates and covered equipment on an airfield apron at dusk, a transport aircraft silhouette in the background, desert hills on the horizon, wide cinematic view, no people, no text, no insignia",
+  "map": {
+    "focus": ["Syria"],
+    "marker": {"lat": 33.51, "lon": 36.29, "label": "Damasco"},
+    "labels": {"Syria": "Siria"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance",
+    "https://www.jpost.com/international/article-916894"
+  ],
+  "source_names": ["Al Jazeera", "The Jerusalem Post"],
+  "hashtags": ["#MATRIX24", "#Syria", "#Siria", "#EEUU", "#Geopolitica"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

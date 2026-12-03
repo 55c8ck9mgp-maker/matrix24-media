@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-court-clears-fort-hood-gunman-execution",
+  "status": "draft",
+  "created_at": "2026-12-03T00:51:00Z",
+  "category": "World",
+  "headline": "US appeals court lets Fort Hood gunman Nidal Hasan's firing squad execution proceed",
+  "headline_es": "Tribunal de apelaciones de EE. UU. permite la ejecución por fusilamiento de Nidal Hasan",
+  "caption_en": "A US federal appeals court on Wednesday overturned a lower court's pause on the execution by firing squad of former Army Maj. Nidal Hasan, who carried out the 2009 shooting at the Fort Hood military base in Texas. The execution had been scheduled for Thursday, and it was not immediately clear whether it would go ahead on that date. Hasan's lawyers said they would appeal to the US Supreme Court.",
+  "caption_es": "Un tribunal federal de apelaciones de Estados Unidos anuló el miércoles la suspensión que un juez había impuesto a la ejecución por fusilamiento del exmayor del Ejército Nidal Hasan, autor del tiroteo de 2009 en la base militar de Fort Hood, en Texas. La ejecución estaba prevista para el jueves y no quedó claro de inmediato si se llevará a cabo en esa fecha. Los abogados de Hasan anunciaron que recurrirán a la Corte Suprema de EE. UU.",
+  "summary_es": "El tribunal anuló la suspensión dictada el lunes. Los abogados de Hasan recurrirán a la Corte Suprema; no está claro si la ejecución será el jueves.",
+  "summary_en": "The court reversed Monday's stay. Hasan's lawyers will appeal to the Supreme Court; it is unclear whether the execution will take place Thursday.",
+  "highlight_en": "Nidal Hasan's",
+  "highlight_es": "Nidal Hasan",
+  "visual_label": "Fort Hood",
+  "image_prompt": "Stately federal courthouse exterior with stone columns under a cloudy winter sky, wide steps, bare trees, quiet and empty, wide cinematic view, no people, no text",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 31.13, "lon": -97.78, "label": "Fort Hood"},
+    "labels": {"United States of America": "Estados Unidos"}
+  },
+  "source_urls": [
+    "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+    "https://www.yahoo.com/news/us/articles/us-appeals-court-allows-execution-001919022.html"
+  ],
+  "source_names": ["PBS NewsHour (AP)", "AFP"],
+  "hashtags": ["#MATRIX24", "#FortHood", "#EEUU", "#Justicia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
