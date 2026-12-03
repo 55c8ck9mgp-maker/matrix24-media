@@ -1,0 +1,37 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-03T13:05:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261203-record-el-nino-to-last-into-2027",
+  "category": "Climate",
+  "headline": "WMO says record-breaking El Niño will last until at least March 2027",
+  "headline_es": "La OMM prevé que El Niño récord dure al menos hasta marzo de 2027",
+  "caption_en": "The World Meteorological Organization says the current El Niño, the strongest since modern records began in 1950, will persist until at least March 2027, with a near-100% chance of El Niño conditions through that month. Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average a record 3.6°C above normal from December to February.",
+  "caption_es": "La Organización Meteorológica Mundial afirma que el actual El Niño, el más fuerte desde que comenzaron los registros modernos en 1950, persistirá al menos hasta marzo de 2027, con una probabilidad cercana al 100% de condiciones de El Niño hasta ese mes. Se prevé que la temperatura de la superficie del mar en el Pacífico ecuatorial central y oriental supere en un récord de 3,6 °C la media entre diciembre y febrero.",
+  "summary_es": "Es el El Niño más fuerte desde 1950; la OMM da una probabilidad cercana al 100% de que siga hasta marzo de 2027.",
+  "summary_en": "It is the strongest El Niño since 1950; the WMO gives a near-100% chance it lasts through March 2027.",
+  "highlight_en": "El Niño",
+  "highlight_es": "El Niño",
+  "visual_label": "El Niño",
+  "image_prompt": "Vast calm tropical Pacific Ocean under intense sun, heat haze over the water, towering storm clouds on the horizon, wide aerial cinematic view, no text",
+  "source_urls": [
+    "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+    "https://kfgo.com/2026/12/03/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/",
+    "https://www.aol.co.uk/articles/el-nino-last-longer-first-110034000.html"
+  ],
+  "source_names": [
+    "World Meteorological Organization",
+    "Reuters (via KFGO)",
+    "Euronews (via AOL)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ElNino",
+    "#Climate",
+    "#Clima"
+  ]
+}

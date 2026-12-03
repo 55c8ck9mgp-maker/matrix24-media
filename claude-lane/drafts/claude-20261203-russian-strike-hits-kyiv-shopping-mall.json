@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-03T13:05:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261203-russian-strike-hits-kyiv-shopping-mall",
+  "category": "Security / Geopolitics",
+  "headline": "Russian strike on a Kyiv shopping mall kills four on third day of daytime attacks",
+  "headline_es": "Ataque ruso contra un centro comercial de Kiev deja cuatro muertos",
+  "caption_en": "A Russian strike hit a shopping centre in Kyiv's Obolonskyi district on Thursday morning, killing at least four people and injuring 12, according to Kyiv Mayor Vitali Klitschko. It was the third straight day of daytime Russian attacks on the Ukrainian capital; on Wednesday, strikes damaged the German Embassy in central Kyiv.",
+  "caption_es": "Un ataque ruso alcanzó el jueves por la mañana un centro comercial en el distrito de Obolonski, en Kiev, y mató al menos a cuatro personas e hirió a 12, según el alcalde de Kiev, Vitali Klitschko. Fue el tercer día consecutivo de ataques rusos diurnos contra la capital ucraniana; el miércoles, los bombardeos dañaron la Embajada de Alemania en el centro de Kiev.",
+  "summary_es": "El alcalde Vitali Klitschko informó de al menos cuatro muertos y 12 heridos; es el tercer día seguido de ataques diurnos contra Kiev.",
+  "summary_en": "Mayor Vitali Klitschko reported at least four dead and 12 injured, on the third straight day of daytime attacks on Kyiv.",
+  "highlight_en": "Kyiv shopping mall",
+  "highlight_es": "centro comercial",
+  "visual_label": "Kiev",
+  "image_prompt": "Empty modern shopping centre exterior on a grey winter morning, shattered glass on the pavement, overturned cafe chairs, distant apartment blocks, wide cinematic view, no people, no text",
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 50.52,
+      "lon": 30.5,
+      "label": "Kiev"
+    },
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://www.cp24.com/news/world/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-at-kyiv-shopping-mall/",
+    "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+  ],
+  "source_names": [
+    "Associated Press (via CP24)",
+    "The Kyiv Independent"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ukraine",
+    "#Ucrania",
+    "#Kyiv"
+  ]
+}

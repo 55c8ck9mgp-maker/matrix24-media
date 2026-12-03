@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-03T13:05:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261203-eu-moves-to-curb-russian-tourist-visas",
+  "category": "World",
+  "headline": "EU interior ministers agree to cut visas for Russian tourists to a minimum",
+  "headline_es": "La UE acuerda reducir al mínimo los visados para turistas rusos",
+  "caption_en": "EU interior ministers meeting in Brussels on Thursday agreed non-binding commitments to bring visas for Russian tourists down to a minimum, according to the Council's chair, Irish minister Jim O'Callaghan. The measures include closer scrutiny of all visa applications from Russian nationals, further limits on recognising Russian non-biometric passports and Schengen-wide alerts on people deemed a security threat.",
+  "caption_es": "Los ministros del Interior de la UE, reunidos el jueves en Bruselas, acordaron compromisos no vinculantes para reducir al mínimo los visados a turistas rusos, según el presidente del Consejo, el ministro irlandés Jim O'Callaghan. Las medidas incluyen un mayor escrutinio de todas las solicitudes de visado de ciudadanos rusos, más límites al reconocimiento de pasaportes rusos no biométricos y alertas en todo el espacio Schengen sobre personas consideradas una amenaza para la seguridad.",
+  "summary_es": "Los 27 ministros del Interior acordaron en Bruselas compromisos no vinculantes para endurecer los visados a ciudadanos rusos.",
+  "summary_en": "The 27 interior ministers agreed non-binding commitments in Brussels to tighten visas for Russian nationals.",
+  "highlight_en": "Russian tourists",
+  "highlight_es": "turistas rusos",
+  "visual_label": "Schengen",
+  "image_prompt": "Close-up of a blank passport on a desk beside a rubber stamp and an empty visa form, soft office light, shallow depth of field, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Belgium"
+    ],
+    "marker": {
+      "lat": 50.85,
+      "lon": 4.35,
+      "label": "Bruselas"
+    },
+    "labels": {
+      "Belgium": "Bélgica"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+    "https://kyivindependent.com/eu-agrees-on-8-steps-to-choke-off-schengen-visas-for-russians/"
+  ],
+  "source_names": [
+    "Euronews",
+    "The Kyiv Independent"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#EU",
+    "#UE",
+    "#Schengen",
+    "#Russia"
+  ]
+}
