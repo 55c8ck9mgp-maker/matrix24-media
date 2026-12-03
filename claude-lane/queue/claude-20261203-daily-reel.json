@@ -1,0 +1,72 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261203-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-03T16:29:19.640Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-03",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-03",
+  "caption_es": "Resumen del día:\n1️⃣ Ataque ruso contra un centro comercial de Kiev deja cuatro muertos\n2️⃣ EAU abandona el Quad que busca poner fin a la guerra en Sudán por falta de consenso\n3️⃣ Restos de un misil hutí interceptado caen sobre una torre en Riad y hieren a cuatro\n4️⃣ Hackers con herramientas de IA robaron unos 125.000 archivos de un sistema de permisos de Canadá",
+  "caption_en": "Today's summary:\n1️⃣ Russian strike on a Kyiv shopping mall kills four on third day of daytime attacks\n2️⃣ UAE quits the Quad group seeking to end Sudan's war, citing lack of consensus\n3️⃣ Debris from intercepted Houthi missile hits Riyadh office tower, injuring four\n4️⃣ Hackers using AI-enabled tools took about 125,000 files from a Canadian export permit system",
+  "source_urls": [
+    "https://www.cp24.com/news/world/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-at-kyiv-shopping-mall/",
+    "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+    "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+    "https://www.gmanetwork.com/news/topstories/world/1011485/uae-quits-quad-group-working-to-end-war-in-sudan/story/",
+    "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+    "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-targeting-riyadh-3015004",
+    "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+    "https://engadget.com/2332757/hackers-breached-a-canadian-government-permit-system"
+  ],
+  "source_names": [
+    "Associated Press (via CP24)",
+    "The Kyiv Independent",
+    "Al Jazeera",
+    "GMA News (AFP)",
+    "Arab News",
+    "Engadget"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Ukraine",
+    "#Ucrania",
+    "#Kyiv",
+    "#Sudan",
+    "#Sudán",
+    "#UAE",
+    "#Diplomacia",
+    "#Riad",
+    "#ArabiaSaudita",
+    "#Yemen",
+    "#Geopolitica",
+    "#Canada"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261203-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261203-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261203-russian-strike-hits-kyiv-shopping-mall",
+      "claude-20261202-uae-quits-sudan-quad-mediation-group",
+      "claude-20261203-houthi-missile-debris-hits-riyadh-tower",
+      "claude-20261202-hackers-steal-canadian-export-permit-files"
+    ],
+    "total_seconds": 71
+  },
+  "publish_attempt_id": "95e3d925-8f9e-4590-bdd6-a79250edfdf7",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-03T16:30:14.404Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-03T16:30:14.404Z",
+      "event": "reserved",
+      "publish_attempt_id": "95e3d925-8f9e-4590-bdd6-a79250edfdf7"
+    }
+  ],
+  "reserved_at": "2026-12-03T16:30:14.404Z"
+}
