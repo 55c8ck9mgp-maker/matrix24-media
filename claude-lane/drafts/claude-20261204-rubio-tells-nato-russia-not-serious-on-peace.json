@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-rubio-tells-nato-russia-not-serious-on-peace",
+  "status": "draft",
+  "created_at": "2026-12-04T00:51:30Z",
+  "category": "Security / Geopolitics",
+  "headline": "Rubio told NATO allies Russia is not serious about a Ukraine peace deal, reports say",
+  "headline_es": "Rubio dijo a aliados de la OTAN que Rusia no va en serio con la paz en Ucrania",
+  "caption_en": "US Secretary of State Marco Rubio told NATO counterparts in Brussels that Russia has not been serious about negotiating an end to its war in Ukraine, according to reports first published by The Wall Street Journal. He reportedly called the invasion a major mistake by Moscow and said Kyiv needs continued support to strengthen its negotiating position. The view contrasts with envoys Steve Witkoff and Jared Kushner, who have described progress in the talks.",
+  "caption_es": "El secretario de Estado de EE. UU., Marco Rubio, dijo a sus homólogos de la OTAN en Bruselas que Rusia no ha negociado en serio el fin de su guerra en Ucrania, según informaciones publicadas primero por The Wall Street Journal. Según esas fuentes, calificó la invasión como un gran error de Moscú y afirmó que Kiev necesita apoyo continuo para reforzar su posición negociadora. Su visión contrasta con la de los enviados Steve Witkoff y Jared Kushner, que han hablado de avances en las conversaciones.",
+  "summary_es": "Según las fuentes, Rubio pidió a Europa mantener la ayuda a Ucrania para fortalecer su posición en la mesa de negociación.",
+  "summary_en": "According to the reports, Rubio urged Europe to keep aiding Ukraine to strengthen its position at the negotiating table.",
+  "highlight_en": "not serious",
+  "highlight_es": "no va en serio",
+  "visual_label": "OTAN",
+  "image_prompt": "Long empty conference table with microphones and water glasses in a modern glass-walled meeting hall, cold winter light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Ukraine", "Russia"],
+    "labels": {"Ukraine": "Ucrania", "Russia": "Rusia"}
+  },
+  "source_urls": [
+    "https://www.yahoo.com/news/articles/rubio-says-russia-not-serious-214548670.html",
+    "https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports/"
+  ],
+  "source_names": ["Reuters (via Yahoo News)", "The Kyiv Independent"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#OTAN", "#NATO"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

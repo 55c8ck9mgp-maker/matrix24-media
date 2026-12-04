@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-edmundo-gonzalez-heads-home-to-venezuela",
+  "status": "draft",
+  "created_at": "2026-12-04T00:51:30Z",
+  "category": "Colombia / Latin America",
+  "headline": "Venezuelan opposition figure Edmundo González heads home after two years of exile in Spain",
+  "headline_es": "El opositor venezolano Edmundo González regresa tras dos años de exilio en España",
+  "caption_en": "Edmundo González, the Venezuelan opposition's candidate in the disputed 2024 presidential election, left Madrid on Thursday to return to Venezuela after more than two years in exile in Spain. He fled in September 2024 after authorities issued a warrant for his arrest. The opposition published tally sheets it says show he won the vote, while electoral authorities declared Nicolás Maduro the winner.",
+  "caption_es": "Edmundo González, candidato de la oposición venezolana en las disputadas elecciones presidenciales de 2024, salió el jueves de Madrid para regresar a Venezuela tras más de dos años de exilio en España. Huyó en septiembre de 2024 después de que las autoridades emitieran una orden de arresto en su contra. La oposición publicó actas que, según afirma, muestran que ganó la votación, mientras que las autoridades electorales declararon ganador a Nicolás Maduro.",
+  "summary_es": "González salió de Madrid rumbo a Venezuela; había huido en 2024 tras una orden de arresto. María Corina Machado volvió en octubre.",
+  "summary_en": "González left Madrid for Venezuela; he fled in 2024 after an arrest warrant. María Corina Machado returned in October.",
+  "highlight_en": "heads home",
+  "highlight_es": "regresa",
+  "visual_label": "Venezuela",
+  "image_prompt": "Passenger jet on an airport runway at sunset with tropical mountains in the distance, warm golden light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Venezuela"],
+    "labels": {"Venezuela": "Venezuela"}
+  },
+  "source_urls": [
+    "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/",
+    "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+  ],
+  "source_names": ["UPI", "Al Jazeera / Associated Press"],
+  "hashtags": ["#MATRIX24", "#Venezuela", "#EdmundoGonzález", "#LatAm"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

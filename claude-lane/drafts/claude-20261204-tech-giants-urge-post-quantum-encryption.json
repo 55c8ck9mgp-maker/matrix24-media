@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-tech-giants-urge-post-quantum-encryption",
+  "status": "draft",
+  "created_at": "2026-12-04T00:51:30Z",
+  "category": "Technology",
+  "headline": "Tech giants urge rapid shift to post-quantum encryption after NSA warning on AI discoveries",
+  "headline_es": "Gigantes tecnológicos piden pasar ya al cifrado poscuántico tras una alerta de la NSA",
+  "caption_en": "The US National Security Agency said frontier AI companies had disclosed recent discoveries affecting some cryptographic systems in use, and urged operators of sensitive networks to speed up the move to quantum-resistant encryption. Companies including Google, Microsoft, Apple, OpenAI, Anthropic, Cloudflare and Oracle then urged organizations to adopt post-quantum cryptography as soon as possible. The warnings did not say current encryption has been broken.",
+  "caption_es": "La Agencia de Seguridad Nacional de EE. UU. (NSA) dijo que empresas punteras de inteligencia artificial revelaron descubrimientos recientes que afectan a algunos sistemas criptográficos en uso, e instó a los operadores de redes sensibles a acelerar el paso al cifrado resistente a la computación cuántica. Empresas como Google, Microsoft, Apple, OpenAI, Anthropic, Cloudflare y Oracle pidieron después a las organizaciones adoptar la criptografía poscuántica lo antes posible. Las advertencias no afirmaron que el cifrado actual haya sido roto.",
+  "summary_es": "La NSA citó descubrimientos recientes de empresas de IA que afectan a algunos sistemas criptográficos; las grandes tecnológicas piden migrar cuanto antes.",
+  "summary_en": "The NSA cited recent AI-company discoveries affecting some cryptographic systems; Big Tech urged organizations to migrate as soon as possible.",
+  "highlight_en": "post-quantum encryption",
+  "highlight_es": "cifrado poscuántico",
+  "visual_label": "Cifrado",
+  "image_prompt": "Glowing digital padlock floating above rows of server racks in a dark blue data center, streams of abstract light particles and circuit patterns, wide cinematic view, no people, no text, no logos",
+  "source_urls": [
+    "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+    "https://wlos.com/news/nation-world/nsa-calls-for-security-upgrades-before-outdated-systems-can-be-exploited-government-information-cloudfare-national-security-agency"
+  ],
+  "source_names": ["Reuters (via Yahoo Finance)", "The National News Desk (WLOS)"],
+  "hashtags": ["#MATRIX24", "#Ciberseguridad", "#Cybersecurity", "#PostQuantum", "#NSA"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
