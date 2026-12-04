@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-king-charles-unveils-ai-principles",
+  "status": "draft",
+  "created_at": "2026-12-04T18:50:19Z",
+  "category": "Technology",
+  "headline": "King Charles and AI companies unveil 10 principles for responsible AI development",
+  "headline_es": "El rey Carlos y empresas de IA presentan 10 principios para un desarrollo responsable de la IA",
+  "caption_en": "King Charles III hosted technology leaders on Friday as 10 principles for responsible artificial intelligence were unveiled, drafted with input from Google DeepMind, Nvidia, OpenAI and Anthropic and facilitated by the Ditchley Foundation. The principles say AI should be safe, honest and transparent by design, with humans keeping responsibility. It was the second such gathering after one in Scotland in September.",
+  "caption_es": "El rey Carlos III recibió el viernes a líderes tecnológicos durante la presentación de 10 principios para una inteligencia artificial responsable, elaborados con aportes de Google DeepMind, Nvidia, OpenAI y Anthropic y facilitados por la Fundación Ditchley. Los principios establecen que la IA debe ser segura, honesta y transparente desde su diseño, y que los humanos deben conservar la responsabilidad. Fue el segundo encuentro de este tipo, tras uno celebrado en Escocia en septiembre.",
+  "summary_es": "Los principios piden una IA segura, honesta y transparente, con los humanos al mando de las decisiones de mayor impacto.",
+  "summary_en": "The principles call for AI that is safe, honest and transparent, with humans in charge of the highest-stakes decisions.",
+  "highlight_en": "10 principles",
+  "highlight_es": "10 principios",
+  "visual_label": "IA responsable",
+  "image_prompt": "Ornate palace reception hall with chandeliers and a long table holding glowing laptop screens and abstract neural network light patterns, elegant and futuristic, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["United Kingdom"],
+    "marker": {"lat": 51.5014, "lon": -0.1419, "label": "Londres"},
+    "labels": {"United Kingdom": "Reino Unido"}
+  },
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+    "https://www.thenews.com.pk/latest/1426403-king-charles-and-tech-giants-unite-on-ai-principles"
+  ],
+  "source_names": ["Associated Press (via ABC News)", "Reuters (via The News International)"],
+  "hashtags": ["#MATRIX24", "#InteligenciaArtificial", "#AI", "#ReinoUnido", "#Tecnología"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

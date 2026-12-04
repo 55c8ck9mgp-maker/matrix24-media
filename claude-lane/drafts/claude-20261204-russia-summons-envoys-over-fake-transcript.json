@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-russia-summons-envoys-over-fake-transcript",
+  "status": "draft",
+  "created_at": "2026-12-04T18:50:19Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russia summons UK and French ambassadors over Macron-Burnham transcript both nations call fake",
+  "headline_es": "Rusia convoca a los embajadores británico y francés por una transcripción que ambos llaman falsa",
+  "caption_en": "Russia's Foreign Ministry summoned the British and French ambassadors on Friday over an alleged transcript of a conversation between Emmanuel Macron and UK Prime Minister Andy Burnham about the war in Ukraine. London and Paris say the document, first posted online in Japanese, is fake. Kremlin spokesman Dmitry Peskov said it makes Europe's role in peace talks very problematic, while Foreign Secretary Ed Miliband called it ridiculous nonsense.",
+  "caption_es": "El Ministerio de Exteriores de Rusia convocó el viernes a los embajadores británico y francés por una supuesta transcripción de una conversación entre Emmanuel Macron y el primer ministro británico, Andy Burnham, sobre la guerra en Ucrania. Londres y París afirman que el documento, publicado primero en internet en japonés, es falso. El portavoz del Kremlin, Dmitri Peskov, dijo que complica mucho el papel de Europa en las negociaciones de paz, mientras que el ministro británico de Exteriores, Ed Miliband, lo calificó de tontería ridícula.",
+  "summary_es": "Londres y París califican el texto de desinformación; Moscú dice que complica el papel de Europa en las conversaciones de paz sobre Ucrania.",
+  "summary_en": "London and Paris call the text disinformation; Moscow says it complicates Europe's role in Ukraine peace talks.",
+  "highlight_en": "fake",
+  "highlight_es": "falsa",
+  "visual_label": "Moscú",
+  "image_prompt": "Grand stone government building in Moscow style on a snowy winter evening, dark sedan parked at the entrance, warm window lights, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Russia"],
+    "marker": {"lat": 55.7558, "lon": 37.6173, "label": "Moscú"},
+    "labels": {"Russia": "Rusia"}
+  },
+  "source_urls": [
+    "https://www.ksat.com/news/world/2026/12/04/russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-fake/",
+    "https://insiderpaper.com/france-britain-accuse-russia-of-stooping-to-new-low-over-fake-transcript"
+  ],
+  "source_names": ["Associated Press (via KSAT)", "AFP (via Insider Paper)"],
+  "hashtags": ["#MATRIX24", "#Rusia", "#Russia", "#Ucrania", "#Desinformación"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

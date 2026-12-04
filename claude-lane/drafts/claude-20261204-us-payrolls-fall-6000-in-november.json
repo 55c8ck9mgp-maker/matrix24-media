@@ -1,0 +1,44 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-us-payrolls-fall-6000-in-november",
+  "status": "draft",
+  "created_at": "2026-12-04T18:50:19Z",
+  "category": "Economy",
+  "headline": "US employers shed 6,000 jobs in November as unemployment rate holds at 4%",
+  "headline_es": "Los empleadores de EE. UU. recortan 6.000 empleos en noviembre y el desempleo queda en 4%",
+  "caption_en": "US nonfarm payrolls fell by 6,000 in November, according to Bureau of Labor Statistics figures released Friday. The unemployment rate stood at 4.0%, showing little change from the previous month.",
+  "caption_es": "Las nóminas no agrícolas de Estados Unidos cayeron en 6.000 puestos en noviembre, según cifras de la Oficina de Estadísticas Laborales publicadas el viernes. La tasa de desempleo se situó en 4,0%, con pocos cambios respecto al mes anterior.",
+  "summary_es": "El dato de empleo de noviembre fue negativo, aunque la tasa de desempleo se mantuvo baja, en 4,0%.",
+  "summary_en": "November's payroll figure was negative, though the unemployment rate stayed low at 4.0%.",
+  "highlight_en": "6,000 jobs",
+  "highlight_es": "6.000 empleos",
+  "visual_label": "Empleo EE. UU.",
+  "image_prompt": "Quiet American office district at dawn with empty desks visible through tall glass windows and a downward line chart glowing on a large screen, muted blue tones, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/",
+    "https://www.housingwire.com/articles/november-jobs-report-fed/"
+  ],
+  "source_names": [
+    "Indeed Hiring Lab",
+    "HousingWire"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Economía",
+    "#Economy",
+    "#EEUU",
+    "#Empleo"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
