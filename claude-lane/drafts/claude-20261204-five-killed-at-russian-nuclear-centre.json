@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-five-killed-at-russian-nuclear-centre",
+  "status": "draft",
+  "created_at": "2026-12-04T12:50:54Z",
+  "category": "World",
+  "headline": "Five killed in incident at Russia's main nuclear research centre in Sarov",
+  "headline_es": "Cinco muertos en un incidente en el principal centro de investigación nuclear de Rusia",
+  "caption_en": "Five people were killed in an incident at Russia's main nuclear research centre in the city of Sarov, part of the state company Rosatom, Russian authorities said on Friday. The centre said the emergency happened at an industrial site not linked to nuclear materials and posed no threat to people or the environment. Officials said radiation levels were normal.",
+  "caption_es": "Cinco personas murieron en un incidente en el principal centro de investigación nuclear de Rusia, en la ciudad de Sarov, parte de la empresa estatal Rosatom, informaron el viernes las autoridades rusas. El centro dijo que la emergencia ocurrió en una instalación industrial sin relación con materiales nucleares y que no representó una amenaza para las personas ni el medio ambiente. Las autoridades afirmaron que los niveles de radiación eran normales.",
+  "summary_es": "El incidente ocurrió en una planta industrial del centro VNIIEF de Sarov. Rosatom y las autoridades aseguran que no hubo fuga de radiación.",
+  "summary_en": "The incident hit an industrial site at the VNIIEF centre in Sarov. Rosatom and officials say no radiation was released.",
+  "highlight_en": "Five killed",
+  "highlight_es": "Cinco muertos",
+  "visual_label": "Sarov",
+  "image_prompt": "Snowy industrial research complex with low concrete buildings and a perimeter fence in a forest, grey winter sky, thin smoke rising in the distance, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Russia"],
+    "marker": {"lat": 54.93, "lon": 43.32, "label": "Sarov"},
+    "labels": {"Russia": "Rusia"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+    "https://www.ksat.com/news/world/2026/12/04/an-emergency-at-russias-main-nuclear-research-center-leaves-5-dead/"
+  ],
+  "source_names": ["Al Jazeera / Reuters", "Associated Press (via KSAT)"],
+  "hashtags": ["#MATRIX24", "#Rusia", "#Russia", "#Rosatom", "#Sarov"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261204-sara-duterte-testifies-at-impeachment-trial",
+  "status": "draft",
+  "created_at": "2026-12-04T12:50:54Z",
+  "category": "World",
+  "headline": "Philippine VP Sara Duterte testifies at her impeachment trial, alleges persecution of allies",
+  "headline_es": "La vicepresidenta filipina Sara Duterte declara en su juicio político y denuncia persecución",
+  "caption_en": "Philippine Vice President Sara Duterte took the stand for the first time on Friday at her Senate impeachment trial in Manila, accusing authorities of persecuting senators allied with her. The House impeached her in May, and prosecutors have since dropped all charges except one over alleged unexplained wealth, which she denies. A conviction would remove her from office; she leads early polling for the 2028 presidential race.",
+  "caption_es": "La vicepresidenta de Filipinas, Sara Duterte, declaró por primera vez el viernes en su juicio político ante el Senado en Manila y acusó a las autoridades de perseguir a senadores aliados suyos. La Cámara de Representantes aprobó en mayo su acusación y la fiscalía retiró después todos los cargos salvo uno por presunto enriquecimiento inexplicable, que ella niega. Una condena la apartaría del cargo; lidera las primeras encuestas para las elecciones presidenciales de 2028.",
+  "summary_es": "Duterte fue interrogada sobre su patrimonio y negó las acusaciones. Partidarios y opositores se concentraron en Manila.",
+  "summary_en": "Duterte was questioned about her wealth and denied the allegations. Supporters and opponents rallied in Manila.",
+  "highlight_en": "Sara Duterte testifies",
+  "highlight_es": "Sara Duterte declara",
+  "visual_label": "Manila",
+  "image_prompt": "Empty legislative chamber with rows of wooden desks and microphones under warm lights, a single witness stand in the foreground, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Philippines"],
+    "marker": {"lat": 14.55, "lon": 120.99, "label": "Manila"},
+    "labels": {"Philippines": "Filipinas"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial",
+    "https://gulfnews.com/world/asia/philippines/sara-duterte-accuses-senate-of-persecuting-her-allies-1.500770916"
+  ],
+  "source_names": ["Al Jazeera", "Gulf News / AFP"],
+  "hashtags": ["#MATRIX24", "#Filipinas", "#Philippines", "#SaraDuterte"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
