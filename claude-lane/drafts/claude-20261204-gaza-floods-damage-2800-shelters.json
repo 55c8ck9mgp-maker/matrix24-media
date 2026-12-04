@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-04T06:50:57Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261204-gaza-floods-damage-2800-shelters",
+  "category": "World",
+  "headline": "Storm floods or damages more than 2,800 shelters in Gaza; UN chief urges Israel to let in aid",
+  "headline_es": "Un temporal inunda o daña más de 2.800 refugios en Gaza; la ONU pide a Israel dejar entrar ayuda",
+  "caption_en": "Heavy rain, strong winds and flooding have damaged or flooded more than 2,800 shelters in Gaza, and a five-year-old boy reportedly drowned in floodwater north of Khan Younis, the UN said. Secretary-General António Guterres urged Israel to remove obstacles to aid and open more crossings, saying restrictions on supplies severely hamper relief work as Gazans face a fourth winter without adequate shelter.",
+  "caption_es": "Las fuertes lluvias, los vientos y las inundaciones han dañado o anegado más de 2.800 refugios en Gaza, y un niño de cinco años murió presuntamente ahogado en las aguas al norte de Jan Yunis, según la ONU. El secretario general, António Guterres, instó a Israel a eliminar los obstáculos a la ayuda y abrir más pasos fronterizos, y afirmó que las restricciones al ingreso de suministros obstaculizan gravemente la asistencia mientras los gazatíes enfrentan un cuarto invierno sin refugio adecuado.",
+  "summary_es": "Un niño de cinco años murió presuntamente ahogado cerca de Jan Yunis. Dos tercios de la población de Gaza vive en tiendas o refugios improvisados.",
+  "summary_en": "A five-year-old boy reportedly drowned near Khan Younis. Two-thirds of Gaza's population live in tents or makeshift shelters.",
+  "highlight_en": "2,800 shelters",
+  "highlight_es": "2.800 refugios",
+  "visual_label": "Gaza",
+  "image_prompt": "Rows of empty white tents standing in muddy floodwater under dark rain clouds, puddles reflecting grey sky, wide view, no people, no text",
+  "map": {
+    "focus": ["Palestine"],
+    "marker": {"lat": 31.346, "lon": 34.306, "label": "Jan Yunis"},
+    "labels": {"Palestine": "Palestina"}
+  },
+  "source_urls": [
+    "https://news.un.org/en/story/2026/12/1168928",
+    "https://www.arabnews.com/middle-east/stop-blocking-aid-to-gaza-un-chief-tells-israel-as-5-year-old-drowns-in-floodwaters-3015138"
+  ],
+  "source_names": [
+    "UN News",
+    "Arab News"
+  ],
+  "hashtags": ["#MATRIX24", "#Gaza", "#ONU", "#UN"]
+}

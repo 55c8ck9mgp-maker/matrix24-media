@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-04T06:50:57Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261204-india-central-bank-raises-rates-to-6-percent",
+  "category": "Economy",
+  "headline": "India's central bank raises its key rate by half a point to 6% as inflation tops target",
+  "headline_es": "El banco central de la India sube su tasa clave medio punto, al 6%, ante la inflación",
+  "caption_en": "The Reserve Bank of India raised its repo rate by 50 basis points to 6% on December 4, a bigger move than most economists expected, after retail inflation rose above the 6% upper end of its tolerance band in October. Governor Sanjay Malhotra said inflation pressures were becoming more broad-based, and the bank kept its 'calibrated tightening' stance. It was the second consecutive hike after a first increase in October.",
+  "caption_es": "El Banco de la Reserva de la India subió su tasa repo 50 puntos básicos, hasta el 6%, el 4 de diciembre, un movimiento mayor de lo que esperaba la mayoría de los economistas, después de que la inflación minorista superara en octubre el límite superior del 6% de su rango de tolerancia. El gobernador Sanjay Malhotra dijo que las presiones inflacionarias se están generalizando, y el banco mantuvo su postura de 'endurecimiento calibrado'. Es la segunda subida consecutiva, tras un primer aumento en octubre.",
+  "summary_es": "La tasa repo pasa del 5,5% al 6% tras una inflación minorista por encima del 6% en octubre; es la segunda subida seguida.",
+  "summary_en": "The repo rate rises from 5.5% to 6% after retail inflation went above 6% in October; it is the second straight hike.",
+  "highlight_en": "6%",
+  "highlight_es": "6%",
+  "visual_label": "RBI",
+  "image_prompt": "Stylised Indian rupee coins stacked beside a rising line graph on a desk, modern financial district skyline softly blurred in the background, warm morning light, no text",
+  "map": {
+    "focus": ["India"],
+    "marker": {"lat": 19.076, "lon": 72.8777, "label": "Bombay"},
+    "labels": {"India": "India"}
+  },
+  "source_urls": [
+    "https://www.aol.com/articles/india-central-bank-surprises-outsized-043419000.html",
+    "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926"
+  ],
+  "source_names": [
+    "Reuters (via AOL)",
+    "Gulf News"
+  ],
+  "hashtags": ["#MATRIX24", "#India", "#Economy", "#Economía", "#RBI"]
+}
