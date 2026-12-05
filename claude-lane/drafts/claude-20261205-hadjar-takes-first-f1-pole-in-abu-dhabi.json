@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-hadjar-takes-first-f1-pole-in-abu-dhabi",
+  "status": "draft",
+  "created_at": "2026-12-05T18:56:27Z",
+  "category": "Sports",
+  "headline": "Isack Hadjar takes his first Formula 1 pole at the Abu Dhabi season finale",
+  "headline_es": "Isack Hadjar logra su primera pole en la Fórmula 1 en el cierre de Abu Dabi",
+  "caption_en": "Red Bull's Isack Hadjar took the first pole position of his Formula 1 career on Saturday at the Abu Dhabi Grand Prix, the last race of the season. He was 0.117 seconds faster than Mercedes' Kimi Antonelli, with George Russell third and teammate Max Verstappen fourth. The race is on Sunday at Yas Marina.",
+  "caption_es": "Isack Hadjar, de Red Bull, consiguió el sábado la primera pole position de su carrera en la Fórmula 1 en el Gran Premio de Abu Dabi, última carrera de la temporada. Fue 0,117 segundos más rápido que Kimi Antonelli, de Mercedes, con George Russell tercero y su compañero Max Verstappen cuarto. La carrera se disputa el domingo en Yas Marina.",
+  "source_urls": [
+    "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
+    "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale"
+  ],
+  "source_names": ["Formula 1", "Sky Sports"],
+  "hashtags": ["#MATRIX24", "#F1", "#AbuDhabiGP", "#Hadjar"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Hadjar superó por 0,117 segundos a Antonelli. Russell y Verstappen completan las primeras posiciones de la parrilla.",
+  "summary_en": "Hadjar beat Antonelli by 0.117 seconds. Russell and Verstappen complete the front of the grid.",
+  "highlight_es": "primera pole",
+  "highlight_en": "first Formula 1 pole",
+  "visual_label": "Abu Dabi",
+  "image_prompt": "Unbranded open-wheel racing car on a floodlit desert circuit at twilight, illuminated grandstand roof and marina lights in the background, motion blur, wide cinematic view, no logos, no text",
+  "map": {"focus": ["United Arab Emirates"], "marker": {"lat": 24.47, "lon": 54.60, "label": "Yas Marina"}, "labels": {"United Arab Emirates": "Emiratos Árabes Unidos"}}
+}

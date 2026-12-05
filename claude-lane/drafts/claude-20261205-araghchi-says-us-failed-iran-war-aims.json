@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-araghchi-says-us-failed-iran-war-aims",
+  "status": "draft",
+  "created_at": "2026-12-05T18:56:27Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran's Araghchi tells Doha Forum the US failed its war aims, says only talks can end the war",
+  "headline_es": "Araghchi dice en el Foro de Doha que EE.UU. fracasó en la guerra y pide negociar",
+  "caption_en": "Iranian Foreign Minister Abbas Araghchi told the Doha Forum in Qatar on Saturday that the United States achieved none of its goals in the war, including regime change. He said only a negotiated solution is possible, but that a lack of trust is the main obstacle. He added that Iran is not considering leaving the nuclear Non-Proliferation Treaty.",
+  "caption_es": "El canciller iraní, Abbas Araghchi, dijo el sábado en el Foro de Doha, en Catar, que Estados Unidos no logró ninguno de sus objetivos en la guerra, incluido un cambio de régimen. Afirmó que solo es posible una solución negociada, pero que la falta de confianza es el principal obstáculo. Añadió que Irán no contempla abandonar el Tratado de No Proliferación Nuclear.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
+    "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum"
+  ],
+  "source_names": ["Al Jazeera", "Euronews"],
+  "hashtags": ["#MATRIX24", "#Iran", "#DohaForum", "#Qatar"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El canciller iraní afirmó que la falta de confianza es el mayor obstáculo para un acuerdo y que Irán seguirá en el TNP.",
+  "summary_en": "Iran's foreign minister said a lack of trust is the main obstacle to a deal and that Iran will stay in the NPT.",
+  "highlight_es": "Foro de Doha",
+  "highlight_en": "failed its war aims",
+  "visual_label": "Foro de Doha",
+  "image_prompt": "Modern conference hall with an empty stage, two armchairs and microphones under warm spotlights, Doha skyline visible through tall glass windows at dusk, wide cinematic view, no people, no text",
+  "map": {"focus": ["Qatar", "Iran"], "marker": {"lat": 25.29, "lon": 51.53, "label": "Doha"}, "labels": {"Qatar": "Catar", "Iran": "Irán"}}
+}

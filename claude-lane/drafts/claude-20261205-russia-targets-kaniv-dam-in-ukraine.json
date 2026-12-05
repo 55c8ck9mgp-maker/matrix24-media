@@ -1,0 +1,29 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-russia-targets-kaniv-dam-in-ukraine",
+  "status": "draft",
+  "created_at": "2026-12-05T18:56:27Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian missile attack targets Ukraine's Kaniv hydroelectric dam; traffic across it halted",
+  "headline_es": "Ataque ruso con misiles apunta a la represa hidroeléctrica de Kániv en Ucrania",
+  "caption_en": "Ukraine's prime minister said the Kaniv hydroelectric plant on the Dnipro River was one of the main targets of a Russian missile and drone attack on Saturday, adding that the facility has no military purpose. Traffic across the dam was suspended. Ukrainian officials said the wider attack killed people in Kyiv and the Kharkiv region.",
+  "caption_es": "El primer ministro de Ucrania afirmó que la central hidroeléctrica de Kániv, sobre el río Dniéper, fue uno de los principales objetivos de un ataque ruso con misiles y drones el sábado, y añadió que la instalación no tiene ningún fin militar. Se suspendió el tráfico sobre la represa. Autoridades ucranianas dijeron que el ataque dejó muertos en Kiev y en la región de Járkiv.",
+  "source_urls": [
+    "https://gvwire.com/2026/12/05/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/",
+    "https://en.interfax.com.ua/news/general/1247659.html",
+    "https://www.kyivpost.com/post/92135"
+  ],
+  "source_names": ["Reuters (via GV Wire)", "Interfax-Ukraine", "Kyiv Post"],
+  "hashtags": ["#MATRIX24", "#Ukraine", "#Ucrania", "#Kaniv"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Kiev dice que la central de Kániv no tiene fines militares. El tráfico sobre la represa del Dniéper quedó suspendido.",
+  "summary_en": "Kyiv says the Kaniv plant has no military purpose. Traffic across the Dnipro dam was suspended.",
+  "highlight_es": "represa hidroeléctrica de Kániv",
+  "highlight_en": "Kaniv hydroelectric dam",
+  "visual_label": "Kániv",
+  "image_prompt": "Large concrete hydroelectric dam spanning a wide river under a grey winter sky, empty road barrier across the dam roadway, distant haze, wide cinematic view, no people, no text",
+  "map": {"focus": ["Ukraine"], "marker": {"lat": 49.77, "lon": 31.46, "label": "Kániv"}, "labels": {"Ukraine": "Ucrania"}}
+}
