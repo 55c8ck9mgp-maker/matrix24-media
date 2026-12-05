@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-qatar-says-iran-war-mediation-is-hard",
+  "status": "draft",
+  "created_at": "2026-12-05T12:50:25Z",
+  "category": "Security / Geopolitics",
+  "headline": "Qatar's PM says US-Iran war mediation is tough as Doha Forum opens; Guterres urges Palestinian state",
+  "headline_es": "Catar admite que mediar en la guerra EEUU-Irán es difícil al abrir el Foro de Doha",
+  "caption_en": "Opening the Doha Forum on Saturday, Qatar's prime minister and foreign minister Sheikh Mohammed bin Abdulrahman Al Thani said mediation efforts on the US-Iran war face serious difficulties and periods of deadlock. UN Secretary-General Antonio Guterres told the forum there will be no peace in the Middle East without Palestinian self-determination and a Palestinian state, and condemned the collective punishment of Palestinians in Gaza.",
+  "caption_es": "Al abrir el Foro de Doha este sábado, el primer ministro y canciller de Catar, el jeque Mohammed bin Abdulrahman Al Thani, dijo que la mediación en la guerra entre EEUU e Irán enfrenta serias dificultades y momentos de estancamiento. El secretario general de la ONU, António Guterres, afirmó en el foro que no habrá paz en Oriente Medio sin la autodeterminación del pueblo palestino y un Estado palestino, y condenó el castigo colectivo a los palestinos en Gaza.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
+    "https://www.arabnews.pk/middle-east/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on-3009068"
+  ],
+  "source_names": ["Euronews", "Arab News"],
+  "hashtags": ["#MATRIX24", "#DohaForum", "#Qatar", "#Iran", "#Gaza"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El primer ministro catarí dijo que mediar entre EEUU e Irán es difícil. Guterres pidió un Estado palestino y condenó el castigo colectivo en Gaza.",
+  "summary_en": "Qatar's PM said mediating between the US and Iran is hard. Guterres called for a Palestinian state and condemned collective punishment in Gaza.",
+  "highlight_es": "Foro de Doha",
+  "highlight_en": "Doha Forum",
+  "visual_label": "Foro de Doha",
+  "image_prompt": "Modern conference hall with a long empty negotiating table, rows of microphones and water glasses, large windows overlooking a desert city skyline and calm sea at sunset, wide cinematic view, no people",
+  "map": {"focus": ["Qatar"], "marker": {"lat": 25.29, "lon": 51.53, "label": "Doha"}, "labels": {"Qatar": "Catar"}}
+}

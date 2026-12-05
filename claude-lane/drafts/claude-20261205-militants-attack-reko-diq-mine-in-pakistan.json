@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-militants-attack-reko-diq-mine-in-pakistan",
+  "status": "draft",
+  "created_at": "2026-12-05T12:50:25Z",
+  "category": "Security / Geopolitics",
+  "headline": "Militants storm Canadian-run Reko Diq mine in Pakistan, killing five and taking hostages",
+  "headline_es": "Milicianos asaltan la mina Reko Diq en Pakistán, operada por Canadá: cinco muertos y rehenes",
+  "caption_en": "Militants attacked the Reko Diq mining complex in Pakistan's southwestern Balochistan province, killing five people and seizing hostages, including at least two Australians, according to officials. The separatist Balochistan Liberation Front claimed the attack. The mine is run by Canada's Barrick, which holds a 50% stake; provincial authorities said more than 950 people were rescued from the site.",
+  "caption_es": "Milicianos atacaron el complejo minero de Reko Diq, en la provincia de Baluchistán, en el suroeste de Pakistán, mataron a cinco personas y tomaron rehenes, entre ellos al menos dos australianos, según las autoridades. El grupo separatista Frente de Liberación de Baluchistán se atribuyó el ataque. La mina es operada por la canadiense Barrick, dueña del 50%; las autoridades provinciales dijeron que más de 950 personas fueron rescatadas del lugar.",
+  "source_urls": [
+    "https://www.thejournal.ie/reko-diq-mine-attack-7248728-Dec2026/",
+    "https://www.applevalleynewsnow.com/news/world-news/militants-storm-canadian-run-mine-in-pakistan-killing-five-and-seizing-foreign-hostages/article_a6465e90-05e6-5fb6-ac53-e8a5097bcd5f.html"
+  ],
+  "source_names": ["TheJournal.ie (AFP)", "CNN via KAPP-KVEW"],
+  "hashtags": ["#MATRIX24", "#Pakistan", "#Balochistan", "#RekoDiq", "#Breaking"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Un ataque a la mina Reko Diq, en Baluchistán, dejó cinco muertos y rehenes, entre ellos al menos dos australianos. Más de 950 personas fueron rescatadas.",
+  "summary_en": "An attack on the Reko Diq mine in Balochistan killed five and left hostages, including at least two Australians. Over 950 people were rescued.",
+  "highlight_es": "mina Reko Diq",
+  "highlight_en": "Reko Diq mine",
+  "visual_label": "Reko Diq",
+  "image_prompt": "Remote open-pit mine in an arid desert valley at dusk, heavy haul trucks parked near a fenced industrial camp, rugged brown mountains, security floodlights, wide cinematic view, no people",
+  "map": {"focus": ["Pakistan"], "marker": {"lat": 29.1, "lon": 62.06, "label": "Reko Diq"}, "labels": {"Pakistan": "Pakistán"}}
+}
