@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-gambia-votes-as-barrow-seeks-third-term",
+  "status": "draft",
+  "created_at": "2026-12-05T00:51:28Z",
+  "category": "World",
+  "headline": "Gambia votes with marbles as President Adama Barrow seeks a third term",
+  "headline_es": "Gambia vota con canicas mientras el presidente Adama Barrow busca un tercer mandato",
+  "caption_en": "Gambians vote on Saturday in a presidential election in which incumbent Adama Barrow is seeking a third term against six challengers, including veteran opposition leader Ousainou Darboe and Talib Bensouda. More than 1.1 million people are registered, and voters cast ballots by dropping a marble into a drum bearing their candidate's image. There is no runoff: the candidate with the most votes wins.",
+  "caption_es": "Gambia celebra este sábado elecciones presidenciales en las que el presidente Adama Barrow busca un tercer mandato frente a seis rivales, entre ellos el veterano opositor Ousainou Darboe y Talib Bensouda. Hay más de 1,1 millones de votantes inscritos, que votan dejando caer una canica en un tambor con la imagen de su candidato. No hay segunda vuelta: gana quien obtenga más votos.",
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/gambians-prepare-vote-marbles-president-seeks-term-138593321",
+    "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells"
+  ],
+  "source_names": ["Associated Press", "Al Jazeera"],
+  "hashtags": ["#MATRIX24", "#Gambia", "#Elections", "#Africa"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Barrow busca un tercer mandato frente a seis rivales. Más de 1,1 millones de votantes eligen con canicas en una sola vuelta.",
+  "summary_en": "Barrow seeks a third term against six challengers. More than 1.1 million voters choose with marbles in a single round.",
+  "highlight_es": "canicas",
+  "highlight_en": "marbles",
+  "visual_label": "Gambia",
+  "image_prompt": "Row of painted metal drums on a wooden table in a simple polling room, a small bowl of glass marbles, warm West African morning light through a window, no people, close cinematic view",
+  "map": {"focus": ["Gambia"], "marker": {"lat": 13.4549, "lon": -16.579, "label": "Banjul"}, "labels": {"Gambia": "Gambia"}}
+}
