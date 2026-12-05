@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-bitcoin-falls-below-50000-dollars",
+  "status": "draft",
+  "created_at": "2026-12-05T06:50:05Z",
+  "category": "Economy",
+  "headline": "Bitcoin falls below $50,000 for the first time since August 2024",
+  "headline_es": "El bitcóin cae por debajo de 50.000 dólares por primera vez desde agosto de 2024",
+  "caption_en": "Bitcoin dropped under $50,000 on Friday, its lowest level since August 2024, amid concerns about the security of the encryption that protects cryptocurrencies. The sell-off followed calls this week by US security agencies for rapid upgrades to encryption systems in response to quantum computing and AI-driven discoveries.",
+  "caption_es": "El bitcóin cayó el viernes por debajo de 50.000 dólares, su nivel más bajo desde agosto de 2024, en medio de dudas sobre la seguridad del cifrado que protege a las criptomonedas. La venta masiva siguió a los llamados de agencias de seguridad de EE.UU. esta semana a actualizar con rapidez los sistemas de cifrado ante la computación cuántica y descubrimientos impulsados por la IA.",
+  "source_urls": [
+    "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+    "https://www.tradingview.com/news/moneycontrol:e54fe3bf8094b:0-bitcoin-falls-below-50-000-for-first-time-since-2024/"
+  ],
+  "source_names": ["Fox Business", "Moneycontrol (via TradingView)"],
+  "hashtags": ["#MATRIX24", "#Bitcoin", "#Crypto", "#Markets"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El bitcóin perdió los 50.000 dólares el viernes, su nivel más bajo desde agosto de 2024, por temores sobre el cifrado.",
+  "summary_en": "Bitcoin lost $50,000 on Friday, its lowest since August 2024, amid fears over encryption security.",
+  "highlight_es": "50.000 dólares",
+  "highlight_en": "$50,000",
+  "visual_label": "Bitcoin",
+  "image_prompt": "Golden coin with a generic circuit pattern lying on a dark trading desk, red downward line chart glowing on blurred monitors behind, moody blue and red lighting, close cinematic view, no text or logos"
+}

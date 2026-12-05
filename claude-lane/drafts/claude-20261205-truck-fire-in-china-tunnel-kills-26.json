@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-truck-fire-in-china-tunnel-kills-26",
+  "status": "draft",
+  "created_at": "2026-12-05T06:50:05Z",
+  "category": "World",
+  "headline": "Truck fire in a highway tunnel in eastern China kills 26 people",
+  "headline_es": "Incendio de un camión en un túnel de autopista en el este de China deja 26 muertos",
+  "caption_en": "A heavy-duty semi-trailer truck caught fire late on Friday in the Jikeng tunnel on the Shenyang-Haikou expressway in China's Fujian province, killing 26 people trapped by thick smoke, state broadcaster CCTV reported. Four people were taken to hospital. The fire has been put out, sections of the expressway were closed on Saturday morning and an investigation is under way.",
+  "caption_es": "Un camión semirremolque pesado se incendió el viernes por la noche en el túnel de Jikeng, en la autopista Shenyang-Haikou de la provincia china de Fujian, y murieron 26 personas atrapadas por el humo denso, informó la televisión estatal CCTV. Cuatro personas fueron trasladadas al hospital. El fuego ya fue extinguido, tramos de la autopista quedaron cerrados el sábado por la mañana y se investiga el accidente.",
+  "source_urls": [
+    "https://www.rte.ie/news/world/2026/1205/1601781-truck-fire-china/",
+    "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+  ],
+  "source_names": ["RTÉ", "ABC News (Australia)"],
+  "hashtags": ["#MATRIX24", "#China", "#Fujian", "#Breaking"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Un camión se incendió en el túnel de Jikeng, en Fujian. 26 personas murieron atrapadas por el humo y cuatro fueron hospitalizadas.",
+  "summary_en": "A truck caught fire in the Jikeng tunnel in Fujian. 26 people trapped by smoke died and four were taken to hospital.",
+  "highlight_es": "26 muertos",
+  "highlight_en": "kills 26 people",
+  "visual_label": "Fujian",
+  "image_prompt": "Entrance of a mountain highway tunnel at night, grey smoke drifting out of the portal, empty lanes with orange traffic cones and closure barriers, green hillsides, wide cinematic view, no people",
+  "map": {"focus": ["China"], "marker": {"lat": 27.32, "lon": 120.2, "label": "Fuding, Fujian"}, "labels": {"China": "China"}}
+}

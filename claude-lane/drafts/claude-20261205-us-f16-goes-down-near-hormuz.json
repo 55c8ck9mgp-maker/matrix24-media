@@ -1,0 +1,29 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-us-f16-goes-down-near-hormuz",
+  "status": "draft",
+  "created_at": "2026-12-05T06:50:05Z",
+  "category": "Security / Geopolitics",
+  "headline": "US F-16 goes down near the Strait of Hormuz; pilot rescued by a drone boat",
+  "headline_es": "Un F-16 de EE.UU. cae cerca del estrecho de Ormuz; un dron naval rescata al piloto",
+  "caption_en": "A US F-16 fighter jet went down near the Strait of Hormuz on Friday during a mission near the waterway, and its pilot was rescued with the help of an American drone boat. The cause is still being investigated, and officials have not determined whether the jet was shot down. President Trump said the pilot is in good shape.",
+  "caption_es": "Un caza F-16 de Estados Unidos cayó el viernes cerca del estrecho de Ormuz durante una misión en esa vía marítima, y su piloto fue rescatado con ayuda de una embarcación no tripulada estadounidense. La causa sigue bajo investigación y las autoridades no han determinado si el avión fue derribado. El presidente Trump dijo que el piloto se encuentra bien.",
+  "source_urls": [
+    "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512",
+    "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+    "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+  ],
+  "source_names": ["ABC News (Australia)", "The National", "Air & Space Forces Magazine"],
+  "hashtags": ["#MATRIX24", "#Hormuz", "#Iran", "#USA"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El piloto del F-16 fue rescatado con ayuda de un dron naval. La causa de la caída sigue bajo investigación.",
+  "summary_en": "The F-16 pilot was rescued with help from a drone boat. The cause of the crash is still under investigation.",
+  "highlight_es": "F-16",
+  "highlight_en": "F-16",
+  "visual_label": "Ormuz",
+  "image_prompt": "Small grey unmanned surface vessel cutting through calm turquoise water near a rocky arid coastline at dawn, an orange life raft floating ahead, hazy sky, wide cinematic view, no markings",
+  "map": {"focus": ["Iran", "Oman"], "marker": {"lat": 26.57, "lon": 56.25, "label": "Estrecho de Ormuz"}, "labels": {"Iran": "Irán", "Oman": "Omán"}}
+}
