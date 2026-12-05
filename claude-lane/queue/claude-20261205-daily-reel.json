@@ -1,0 +1,77 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261205-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-05T21:52:09.087Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-05",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-05",
+  "caption_es": "Resumen del día:\n1️⃣ Milicianos asaltan la mina Reko Diq en Pakistán, operada por Canadá: cinco muertos y rehenes\n2️⃣ Seguidores de Hezbolá chocan con fuerzas libanesas en Beirut en un 'día de ira'\n3️⃣ Gambia vota con canicas mientras el presidente Adama Barrow busca un tercer mandato\n4️⃣ Un F-16 de EE.UU. cae cerca del estrecho de Ormuz; un dron naval rescata al piloto",
+  "caption_en": "Today's summary:\n1️⃣ Militants storm Canadian-run Reko Diq mine in Pakistan, killing five and taking hostages\n2️⃣ Hezbollah supporters clash with Lebanese forces in Beirut on 'day of rage'\n3️⃣ Gambia votes with marbles as President Adama Barrow seeks a third term\n4️⃣ US F-16 goes down near the Strait of Hormuz; pilot rescued by a drone boat",
+  "source_urls": [
+    "https://www.thejournal.ie/reko-diq-mine-attack-7248728-Dec2026/",
+    "https://www.applevalleynewsnow.com/news/world-news/militants-storm-canadian-run-mine-in-pakistan-killing-five-and-seizing-foreign-hostages/article_a6465e90-05e6-5fb6-ac53-e8a5097bcd5f.html",
+    "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-lebanese-troops-face-beirut",
+    "https://www.telegraph.co.uk/world-news/2026/12/04/hezbollah-lebanon-day-of-rage-protests-beirut/",
+    "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case/",
+    "https://abcnews.com/International/wireStory/gambians-prepare-vote-marbles-president-seeks-term-138593321",
+    "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells",
+    "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512",
+    "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+    "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+  ],
+  "source_names": [
+    "TheJournal.ie (AFP)",
+    "CNN via KAPP-KVEW",
+    "Al-Monitor (AFP)",
+    "The Telegraph",
+    "The National",
+    "Associated Press",
+    "Al Jazeera",
+    "ABC News (Australia)",
+    "Air & Space Forces Magazine"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Pakistan",
+    "#Balochistan",
+    "#RekoDiq",
+    "#Breaking",
+    "#Lebanon",
+    "#Hezbollah",
+    "#Beirut",
+    "#Gambia",
+    "#Elections",
+    "#Africa",
+    "#Hormuz",
+    "#Iran"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261205-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261205-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261205-militants-attack-reko-diq-mine-in-pakistan",
+      "claude-20261205-hezbollah-supporters-clash-with-lebanese-forces",
+      "claude-20261205-gambia-votes-as-barrow-seeks-third-term",
+      "claude-20261205-us-f16-goes-down-near-hormuz"
+    ],
+    "total_seconds": 67
+  },
+  "publish_attempt_id": "897d472d-70b8-4b6d-a9e3-2dbffe11a94d",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-05T21:52:57.851Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-05T21:52:57.851Z",
+      "event": "reserved",
+      "publish_attempt_id": "897d472d-70b8-4b6d-a9e3-2dbffe11a94d"
+    }
+  ],
+  "reserved_at": "2026-12-05T21:52:57.851Z"
+}
