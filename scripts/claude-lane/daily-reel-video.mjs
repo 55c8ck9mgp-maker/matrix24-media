@@ -11,12 +11,16 @@ export const STORY_DURATION_SEC = 20; // per-story segment, before TTS measureme
 
 /**
  * Escape a string for FFmpeg drawtext.
- * Required escapes: \ → \\, ' → \', : → \:, % → %%
+ * Callers wrap the result in single quotes (text='...'). Inside FFmpeg quotes a
+ * backslash cannot escape a quote, so an ASCII apostrophe closes the quote and
+ * breaks the whole filtergraph ("Filter not found"; 2026-12-05 daily Reel).
+ * Apostrophes are therefore replaced by the typographic ’ (U+2019).
+ * Remaining escapes: \ → \\, : → \:, % → %%
  */
 export function escapeDratext(text) {
   return String(text)
     .replace(/\\/g, '\\\\')
-    .replace(/'/g,  "\\'")
+    .replace(/'/g,  '\u2019')
     .replace(/:/g,  '\\:')
     .replace(/%/g,  '%%');
 }
