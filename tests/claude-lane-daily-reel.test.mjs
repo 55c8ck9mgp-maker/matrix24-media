@@ -22,7 +22,9 @@ import {
 
 test('escapeDratext: escapes backslash, single-quote, colon, percent', () => {
   assert.equal(escapeDratext('a\\b'), 'a\\\\b');
-  assert.equal(escapeDratext("it's"), "it\\'s");
+  // Apostrophes cannot be escaped inside FFmpeg quotes: replaced by ’ (U+2019).
+  assert.equal(escapeDratext("it's"), 'it\u2019s');
+  assert.ok(!escapeDratext("un 'día de ira'").includes("'"), 'no ASCII apostrophe may remain');
   assert.equal(escapeDratext('a:b'), 'a\\:b');
   assert.equal(escapeDratext('50%'), '50%%');
 });
@@ -350,8 +352,9 @@ test('buildSubtitleFilters: escapes special chars in subtitle text', () => {
   const result = buildSubtitleFilters({ esText: "Título: it's 50%", wordTimings: [], fontPath: '/f.ttf', totalSec: 10 });
   assert.ok(result.length >= 1, 'must return at least one filter');
   const all = result.join(' ');
-  // After escapeDratext: ' → \' and % → %%
-  assert.ok(!all.includes("it's"), "raw apostrophe must be escaped to it\\'s");
+  // After escapeDratext: ' → ’ and % → %%
+  assert.ok(!all.includes("it's"), 'raw apostrophe must be replaced by it’s');
+  assert.ok(all.includes('it\u2019s'), 'apostrophe becomes ’');
   assert.ok(!all.includes("50%'"), 'percent at end of text= value must be escaped');
 });
 
@@ -423,4 +426,25 @@ test('daily Reel workflow runs on a Playwright-supported runner image', async ()
   const m = wf.match(/^\s+daily-reel:\s*\n(?:\s*#.*\n)*\s+runs-on:\s*(\S+)/m);
   assert.ok(m, 'daily-reel job runs-on not found');
   assert.equal(m[1], 'ubuntu-24.04');
+});
+
+// Regression 2026-12-05: an apostrophe in a Spanish subtitle broke the daily
+// Reel filtergraph ("Filter not found"). Parse the real filter with FFmpeg
+// when it is installed (CI renders Reels with it); skip otherwise.
+test('escapeDratext: FFmpeg parses a filtergraph with apostrophes, colons and percent', async (t) => {
+  const { execFileSync } = await import('node:child_process');
+  const { existsSync, mkdtempSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  try { execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' }); } catch { t.skip('ffmpeg not installed'); return; }
+  const font = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';
+  if (!existsSync(font)) { t.skip('DejaVu font not installed'); return; }
+  const txt = escapeDratext("en Beirut en un 'día de ira': 50%");
+  const vf = `drawtext=fontfile=${font}:text='${txt}':x=1:y=1:enable='between(t,0,1)',` +
+             `drawtext=fontfile=${font}:text='${escapeDratext("it's")}':x=1:y=20:enable='between(t,0,1)'`;
+  const dir = mkdtempSync(join(tmpdir(), 'reel-esc-'));
+  try {
+    execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'lavfi',
+      '-i', 'color=c=blue:s=320x240:d=1', '-vf', vf, '-frames:v', '1', join(dir, 'o.png')], { stdio: 'pipe' });
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
