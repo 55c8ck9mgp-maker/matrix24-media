@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-six-regional-powers-urge-diplomacy-in-doha",
+  "status": "draft",
+  "created_at": "2026-12-06T12:50:04Z",
+  "category": "Security / Geopolitics",
+  "headline": "Saudi Arabia, Iran and four regional powers meet in Doha and urge more diplomacy",
+  "headline_es": "Arabia Saudí, Irán y otras cuatro potencias regionales se reúnen en Doha y piden más diplomacia",
+  "caption_en": "Foreign ministers of Saudi Arabia, Iran, Qatar, Türkiye, Egypt and Pakistan met on the sidelines of the Doha Forum. According to Saudi Arabia's foreign ministry, they called for intensified diplomatic efforts to de-escalate regional tensions and address common challenges.",
+  "caption_es": "Los ministros de Exteriores de Arabia Saudí, Irán, Catar, Turquía, Egipto y Pakistán se reunieron al margen del Foro de Doha. Según el Ministerio de Exteriores saudí, pidieron intensificar los esfuerzos diplomáticos para reducir las tensiones regionales y afrontar desafíos comunes.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+    "https://www.turkiyetoday.com/region/6-regional-powers-urge-intensified-diplomacy-to-de-escalate-tensions-in-doha-3233917"
+  ],
+  "source_names": ["Al Jazeera", "Türkiye Today"],
+  "hashtags": ["#MATRIX24", "#Doha", "#Iran", "#Diplomacia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Seis cancilleres de la región piden intensificar la diplomacia para reducir tensiones, según Riad.",
+  "summary_en": "Six regional foreign ministers call for intensified diplomacy to ease tensions, according to Riyadh.",
+  "highlight_es": "piden más diplomacia",
+  "highlight_en": "urge more diplomacy",
+  "visual_label": "Doha",
+  "image_prompt": "Empty round conference table with six chairs in a modern glass-walled hall overlooking a desert city skyline and calm sea at sunset, wide cinematic view, no people, no text, no flags",
+  "map": {"focus": ["Qatar"], "marker": {"lat": 25.29, "lon": 51.53, "label": "Doha"}, "labels": {"Qatar": "Catar"}}
+}

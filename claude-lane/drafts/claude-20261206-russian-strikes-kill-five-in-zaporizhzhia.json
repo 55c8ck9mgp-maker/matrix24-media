@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-russian-strikes-kill-five-in-zaporizhzhia",
+  "status": "draft",
+  "created_at": "2026-12-06T12:50:04Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian strikes kill five and injure 40 in Ukraine's Zaporizhzhia region in one day",
+  "headline_es": "Ataques rusos matan a cinco y hieren a 40 en la región ucraniana de Zaporiyia",
+  "caption_en": "Regional official Ivan Fedorov said Russia carried out 724 strikes on 57 settlements in Ukraine's Zaporizhzhia region over 24 hours, killing five people and injuring 40. The attacks included air strikes, drones and artillery, with 403 reports of damage. A drone strike in Zaporizhzhia city also hit people near a Christmas tree in a central square, injuring children.",
+  "caption_es": "El funcionario regional Iván Fedorov dijo que Rusia realizó 724 ataques contra 57 localidades de la región ucraniana de Zaporiyia en 24 horas, con cinco muertos y 40 heridos. Los ataques incluyeron bombardeos aéreos, drones y artillería, con 403 reportes de daños. Un ataque con dron en la ciudad de Zaporiyia también alcanzó a personas junto a un árbol de Navidad en una plaza céntrica e hirió a niños.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
+    "https://en.lb.ua/news/2026/12/06/53074_five_killed_40_injured_russia.html"
+  ],
+  "source_names": ["Euronews", "LB.ua"],
+  "hashtags": ["#MATRIX24", "#Ukraine", "#Ucrania", "#Zaporizhzhia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "724 ataques contra 57 localidades en 24 horas, según autoridades regionales. Un dron alcanzó a personas junto a un árbol de Navidad.",
+  "summary_en": "724 strikes on 57 settlements in 24 hours, regional officials say. A drone hit people near a Christmas tree.",
+  "highlight_es": "Zaporiyia",
+  "highlight_en": "Zaporizhzhia",
+  "visual_label": "Zaporiyia",
+  "image_prompt": "Damaged apartment block windows in a wintry Eastern European city at dusk, a decorated Christmas tree standing in an empty square in the foreground, wide cinematic view, no people, no text",
+  "map": {"focus": ["Ukraine"], "marker": {"lat": 47.84, "lon": 35.14, "label": "Zaporiyia"}, "labels": {"Ukraine": "Ucrania"}}
+}

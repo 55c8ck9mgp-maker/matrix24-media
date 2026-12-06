@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-israel-says-it-killed-hamas-military-chief",
+  "status": "draft",
+  "created_at": "2026-12-06T12:50:04Z",
+  "category": "Security / Geopolitics",
+  "headline": "Israel says it killed Nafez Sabih, head of Hamas's military wing, in a Gaza City strike",
+  "headline_es": "Israel dice que mató a Nafez Sabih, jefe del brazo armado de Hamás, en Ciudad de Gaza",
+  "caption_en": "Israel says an air strike on a residential building in Gaza City on Sunday killed Nafez Sabih, head of Hamas's military wing, the fifth person in that role it says it has killed since October 2023. At least four people were killed in the strike, according to Palestinian sources. A senior Hamas official said Sabih was killed along with other leaders.",
+  "caption_es": "Israel afirma que un ataque aéreo contra un edificio residencial en Ciudad de Gaza el domingo mató a Nafez Sabih, jefe del brazo armado de Hamás, la quinta persona en ese cargo que dice haber matado desde octubre de 2023. Al menos cuatro personas murieron en el ataque, según fuentes palestinas. Un alto dirigente de Hamás dijo que Sabih murió junto con otros líderes.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+    "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
+  ],
+  "source_names": ["Al Jazeera", "The Times of Israel"],
+  "hashtags": ["#MATRIX24", "#Gaza", "#Israel", "#Hamas"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Israel dice que Sabih era el quinto jefe del brazo armado de Hamás que mata desde 2023. Al menos cuatro muertos en el ataque.",
+  "summary_en": "Israel says Sabih was the fifth Hamas military chief it has killed since 2023. At least four people died in the strike.",
+  "highlight_es": "jefe del brazo armado de Hamás",
+  "highlight_en": "head of Hamas's military wing",
+  "visual_label": "Gaza",
+  "image_prompt": "Dense grey city skyline of concrete high-rise apartment blocks at dawn, a thin column of smoke rising in the distance, overcast sky, wide cinematic view, no people, no text",
+  "map": {"focus": ["Palestine", "Israel"], "marker": {"lat": 31.52, "lon": 34.45, "label": "Ciudad de Gaza"}, "labels": {"Palestine": "Palestina", "Israel": "Israel"}}
+}
