@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-us-army-executes-fort-hood-gunman",
+  "status": "draft",
+  "created_at": "2026-12-06T00:50:38Z",
+  "category": "World",
+  "headline": "US Army executes Fort Hood gunman Nidal Hasan by firing squad, its first execution since 1961",
+  "headline_es": "El Ejército de EE.UU. ejecuta por fusilamiento a Nidal Hasan, autor del ataque de Fort Hood",
+  "caption_en": "Former Army Major Nidal Hasan, who killed 13 people in a 2009 shooting at Fort Hood, Texas, was executed by a military firing squad at the base on Saturday. He was pronounced dead at 1:17 p.m. local time. It was the first execution carried out by the US military since 1961 and the first by an Army firing squad since 1945.",
+  "caption_es": "El exmayor del Ejército Nidal Hasan, que mató a 13 personas en un tiroteo en 2009 en Fort Hood, Texas, fue ejecutado el sábado por un pelotón de fusilamiento militar en esa base. Fue declarado muerto a las 13:17 hora local. Es la primera ejecución realizada por el ejército de Estados Unidos desde 1961 y el primer fusilamiento del Ejército desde 1945.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+    "https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/"
+  ],
+  "source_names": ["Al Jazeera", "Military Times"],
+  "hashtags": ["#MATRIX24", "#FortHood", "#USA", "#Justicia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Hasan fue condenado a muerte en 2013 por el ataque de 2009 en Fort Hood. Es la primera ejecución militar en EE.UU. desde 1961.",
+  "summary_en": "Hasan was sentenced to death in 2013 for the 2009 Fort Hood attack. It is the first US military execution since 1961.",
+  "highlight_es": "Nidal Hasan",
+  "highlight_en": "Nidal Hasan",
+  "visual_label": "Fort Hood",
+  "image_prompt": "Empty military base entrance gate under an overcast Texas sky, flat grassland and low buildings in the background, wide cinematic view, muted tones, no people, no text or insignia",
+  "map": {"focus": ["United States of America"], "marker": {"lat": 31.14, "lon": -97.78, "label": "Fort Hood"}, "labels": {"United States of America": "Estados Unidos"}}
+}

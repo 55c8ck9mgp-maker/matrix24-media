@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-iran-says-five-tankers-ablaze-in-hormuz",
+  "status": "draft",
+  "created_at": "2026-12-06T00:50:38Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran's Revolutionary Guards say five oil tankers exploded and caught fire in the Strait of Hormuz",
+  "headline_es": "La Guardia Revolucionaria de Irán dice que cinco petroleros explotaron y ardieron en Ormuz",
+  "caption_en": "The naval arm of Iran's Revolutionary Guards said on Saturday that five oil tankers suffered explosions and fires in the eastern Strait of Hormuz. It accused the ships of violations, including moving crude illicitly, using unauthorised routes and switching off tracking to transfer oil to larger vessels. It did not name the ships or give casualty figures, and the account was not independently confirmed.",
+  "caption_es": "La rama naval de la Guardia Revolucionaria de Irán afirmó el sábado que cinco petroleros sufrieron explosiones e incendios en la parte oriental del estrecho de Ormuz. Acusó a los buques de infracciones, como transportar crudo de forma ilícita, usar rutas no autorizadas y apagar sus sistemas de rastreo para trasvasar petróleo a buques más grandes. No identificó los barcos ni informó de víctimas, y su versión no fue confirmada de forma independiente.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+  ],
+  "source_names": ["Al Jazeera / AFP", "Geo News / Reuters"],
+  "hashtags": ["#MATRIX24", "#Hormuz", "#Iran", "#Petróleo"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Irán acusa a los petroleros de navegar con el rastreo apagado y trasvasar crudo por rutas no autorizadas. No hubo confirmación independiente.",
+  "summary_en": "Iran accuses the tankers of sailing with tracking off and transferring crude on unauthorised routes. There was no independent confirmation.",
+  "highlight_es": "cinco petroleros",
+  "highlight_en": "five oil tankers",
+  "visual_label": "Ormuz",
+  "image_prompt": "Several large oil tankers at anchor on a dark sea at dusk, an orange glow and thick smoke rising from the distant horizon, arid mountains faintly visible, wide cinematic view, no markings or flags",
+  "map": {"focus": ["Iran", "Oman"], "marker": {"lat": 26.57, "lon": 56.25, "label": "Estrecho de Ormuz"}, "labels": {"Iran": "Irán", "Oman": "Omán"}}
+}
