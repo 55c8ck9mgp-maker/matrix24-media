@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-dozens-killed-in-nigeria-plateau-attacks",
+  "status": "draft",
+  "created_at": "2026-12-06T18:50:00Z",
+  "category": "World",
+  "headline": "Dozens killed in gun attacks on villages in Nigeria's Plateau state",
+  "headline_es": "Decenas de muertos en ataques armados contra aldeas del estado nigeriano de Plateau",
+  "caption_en": "Gunmen killed dozens of people in attacks on communities in Nigeria's central Plateau state in recent days. Amnesty International put the toll at at least 72, while a local Red Cross worker told AFP at least 64 had died; local groups say more than 1,000 homes were destroyed. It is not clear who carried out the attacks, and Governor Caleb Mutfwang has visited people displaced by the violence.",
+  "caption_es": "Hombres armados mataron a decenas de personas en ataques contra comunidades del estado de Plateau, en el centro de Nigeria, en los últimos días. Amnistía Internacional cifró los muertos en al menos 72, mientras que un trabajador local de la Cruz Roja dijo a AFP que habían muerto al menos 64; grupos locales afirman que más de 1.000 viviendas fueron destruidas. No está claro quién perpetró los ataques, y el gobernador Caleb Mutfwang visitó a personas desplazadas por la violencia.",
+  "source_urls": [
+    "https://www.ksat.com/news/world/2026/12/06/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria/",
+    "https://www.arabnews.com/world/death-toll-from-central-nigeria-attacks-rises-to-at-least-64-red-cross-3015434"
+  ],
+  "source_names": ["Associated Press", "AFP / Arab News"],
+  "hashtags": ["#MATRIX24", "#Nigeria", "#Plateau", "#Africa"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Amnistía Internacional habla de al menos 72 muertos y la Cruz Roja local de al menos 64. No se sabe quién está detrás de los ataques.",
+  "summary_en": "Amnesty International reports at least 72 dead and a local Red Cross worker at least 64. It is unclear who was behind the attacks.",
+  "highlight_es": "Decenas de muertos",
+  "highlight_en": "Dozens killed",
+  "visual_label": "Plateau",
+  "image_prompt": "Quiet rural highland landscape at dusk with scattered empty farmsteads, rocky hills and grey sky, a dirt road leading into the distance, sombre muted colours, wide cinematic view, no people, no text, no logos",
+  "map": {"focus": ["Nigeria"], "marker": {"lat": 9.53, "lon": 8.89, "label": "Plateau"}, "labels": {"Nigeria": "Nigeria"}}
+}

@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-verstappen-wins-abu-dhabi-season-finale",
+  "status": "draft",
+  "created_at": "2026-12-06T18:50:00Z",
+  "category": "Sports",
+  "headline": "Max Verstappen wins the Abu Dhabi Grand Prix to close the 2026 F1 season",
+  "headline_es": "Max Verstappen gana el Gran Premio de Abu Dabi y cierra la temporada 2026 de F1",
+  "caption_en": "Red Bull's Max Verstappen won the season-ending Abu Dhabi Grand Prix on Sunday, passing McLaren's Oscar Piastri on the penultimate lap and finishing under two seconds ahead. Mercedes' Kimi Antonelli, this year's champion, completed the podium. Pole sitter Isack Hadjar dropped back after early damage and finished eighth.",
+  "caption_es": "Max Verstappen, de Red Bull, ganó el domingo el Gran Premio de Abu Dabi, última carrera de la temporada, tras adelantar a Oscar Piastri, de McLaren, en la penúltima vuelta y terminar a menos de dos segundos por delante. Kimi Antonelli, de Mercedes y campeón de este año, completó el podio. Isack Hadjar, que salía desde la pole, retrocedió tras sufrir daños al inicio y terminó octavo.",
+  "source_urls": [
+    "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+    "https://www.espn.com/f1/story/_/id/50673285/max-verstappen-abu-dhabi-grand-prix-formula-1"
+  ],
+  "source_names": ["Sky Sports", "ESPN"],
+  "hashtags": ["#MATRIX24", "#F1", "#AbuDhabiGP", "#Verstappen"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Verstappen superó a Piastri en la penúltima vuelta. Antonelli fue tercero y Hadjar, que partía primero, acabó octavo.",
+  "summary_en": "Verstappen passed Piastri on the penultimate lap. Antonelli was third and pole sitter Hadjar finished eighth.",
+  "highlight_es": "Max Verstappen gana",
+  "highlight_en": "Max Verstappen wins",
+  "visual_label": "Yas Marina",
+  "image_prompt": "Unbranded open-wheel racing car crossing a finish line on a floodlit desert circuit at night, chequered pattern on the track surface, marina lights and illuminated grandstand roof in the background, motion blur, wide cinematic view, no logos, no text",
+  "map": {"focus": ["United Arab Emirates"], "marker": {"lat": 24.47, "lon": 54.60, "label": "Yas Marina"}, "labels": {"United Arab Emirates": "Emiratos Árabes Unidos"}}
+}

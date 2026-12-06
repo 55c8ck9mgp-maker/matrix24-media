@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-barrow-wins-third-term-in-gambia",
+  "status": "draft",
+  "created_at": "2026-12-06T18:50:00Z",
+  "category": "World",
+  "headline": "Gambia's Adama Barrow wins a third term with about 39% of the vote",
+  "headline_es": "Adama Barrow gana un tercer mandato en Gambia con cerca del 39% de los votos",
+  "caption_en": "Gambia's electoral commission declared President Adama Barrow the winner of Saturday's presidential election on Sunday, with about 39% of the vote. Opposition leader Ousainou Darboe of the United Democratic Party came second with about 34%. Barrow had been criticized for seeking a third term after earlier pledging to serve only two.",
+  "caption_es": "La comisión electoral de Gambia declaró el domingo al presidente Adama Barrow ganador de las elecciones presidenciales del sábado, con cerca del 39% de los votos. El líder opositor Ousainou Darboe, del Partido Democrático Unido, quedó segundo con alrededor del 34%. Barrow había sido criticado por buscar un tercer mandato tras haber prometido antes gobernar solo dos.",
+  "source_urls": [
+    "https://www.click2houston.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/",
+    "https://www.premiumtimesng.com/news/headlines/930529-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html"
+  ],
+  "source_names": ["Associated Press", "Premium Times"],
+  "hashtags": ["#MATRIX24", "#Gambia", "#Elecciones", "#Africa"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Barrow obtuvo cerca del 39% frente al 34% de Ousainou Darboe. En Gambia gana quien más votos obtiene, sin necesidad de mayoría absoluta.",
+  "summary_en": "Barrow took about 39% against Ousainou Darboe's 34%. In Gambia the candidate with the most votes wins, with no absolute majority required.",
+  "highlight_es": "tercer mandato",
+  "highlight_en": "third term",
+  "visual_label": "Banjul",
+  "image_prompt": "Empty polling station table with wooden ballot drums and a stack of voter registers in warm afternoon light, palm trees visible through an open doorway, wide cinematic view, no text, no logos, no people",
+  "map": {"focus": ["Gambia"], "marker": {"lat": 13.45, "lon": -16.58, "label": "Banjul"}, "labels": {"Gambia": "Gambia"}}
+}
