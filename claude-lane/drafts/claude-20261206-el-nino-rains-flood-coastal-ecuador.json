@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-el-nino-rains-flood-coastal-ecuador",
+  "status": "draft",
+  "created_at": "2026-12-06T06:50:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "El Niño rains flood Ecuador's coast, leaving dead and missing in Manabí",
+  "headline_es": "Lluvias de El Niño inundan la costa de Ecuador y dejan muertos y desaparecidos en Manabí",
+  "caption_en": "Heavy rain linked to El Niño caused floods across coastal Ecuador on Saturday, with at least one person killed and others missing, according to authorities. More than 100 homes were affected and the armed forces carried out boat evacuations. Dozens of people have died in rain-related disasters in Ecuador since August.",
+  "caption_es": "Fuertes lluvias asociadas a El Niño provocaron inundaciones en la costa de Ecuador el sábado, con al menos una persona fallecida y otras desaparecidas, según las autoridades. Más de 100 viviendas resultaron afectadas y las Fuerzas Armadas realizaron evacuaciones en bote. Decenas de personas han muerto en desastres por lluvias en Ecuador desde agosto.",
+  "summary_es": "Las lluvias de El Niño inundaron la costa ecuatoriana el sábado: hay al menos un muerto, desaparecidos y más de 100 casas afectadas. Desde agosto, las lluvias han causado decenas de muertes.",
+  "summary_en": "El Niño rains flooded coastal Ecuador on Saturday, killing at least one person and affecting over 100 homes. Dozens have died in rain disasters since August.",
+  "highlight_es": "inundan la costa de Ecuador",
+  "highlight_en": "flood Ecuador's coast",
+  "visual_label": "El Niño",
+  "image_prompt": "Flooded coastal town street with muddy brown water reaching parked cars, small rescue boat moving between low houses, heavy grey rain clouds and palm trees, wide cinematic view",
+  "map": {
+    "focus": ["Ecuador"],
+    "marker": {"lat": -0.6, "lon": -80.4, "label": "Manabí"},
+    "labels": {"Ecuador": "Ecuador"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies",
+    "https://www.infobae.com/america/america-latina/2026/12/06/las-intensas-lluvias-en-el-centro-de-ecuador-provocaron-inundaciones-que-dejaron-al-menos-dos-muertos-y-danos-en-mas-de-400-casas/"
+  ],
+  "source_names": ["Al Jazeera", "Infobae"],
+  "hashtags": ["#MATRIX24", "#Ecuador", "#ElNiño", "#Inundaciones", "#Clima"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

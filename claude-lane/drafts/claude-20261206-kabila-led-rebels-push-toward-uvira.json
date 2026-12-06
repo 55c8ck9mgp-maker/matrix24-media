@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261206-kabila-led-rebels-push-toward-uvira",
+  "status": "draft",
+  "created_at": "2026-12-06T06:50:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Kabila-led FRN rebels push toward Congo's Uvira near the Burundi border",
+  "headline_es": "Rebeldes del FRN de Kabila avanzan hacia Uvira, en Congo, junto a Burundi",
+  "caption_en": "Fighting between Congo's army and the Front for the Refoundation of the Nation (FRN), a rebel movement led by former president Joseph Kabila, is moving across South Kivu's Ruzizi Plain toward the city of Uvira. The rebels have seized the town of Luvungi, roughly 60 km north of Uvira, near the border with Burundi. M23 fighters briefly took Uvira in December 2025 before withdrawing.",
+  "caption_es": "Los combates entre el ejército de Congo y el Frente para la Refundación de la Nación (FRN), un movimiento rebelde liderado por el expresidente Joseph Kabila, avanzan por la llanura de Ruzizi, en Kivu del Sur, hacia la ciudad de Uvira. Los rebeldes tomaron la localidad de Luvungi, a unos 60 km al norte de Uvira, cerca de la frontera con Burundi. Combatientes del M23 ocuparon brevemente Uvira en diciembre de 2025 antes de retirarse.",
+  "summary_es": "El FRN, liderado por Joseph Kabila, tomó Luvungi y avanza hacia Uvira, ciudad del este de Congo junto a la frontera con Burundi.",
+  "summary_en": "The Kabila-led FRN has seized Luvungi and is advancing toward Uvira, an eastern Congo city on the Burundi border.",
+  "highlight_es": "avanzan hacia Uvira",
+  "highlight_en": "push toward Congo's Uvira",
+  "visual_label": "Uvira",
+  "image_prompt": "Dirt road crossing a green river plain toward a lakeside town under hazy hills, a few military trucks parked by the roadside, smoke on the distant horizon, wide cinematic view",
+  "map": {
+    "focus": ["Dem. Rep. Congo", "Burundi"],
+    "marker": {"lat": -3.4, "lon": 29.14, "label": "Uvira"},
+    "labels": {"Dem. Rep. Congo": "R. D. del Congo", "Burundi": "Burundi"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+    "https://dailytrust.com/dr-congo-anti-government-fighters-advance-threatening-strategic-city/"
+  ],
+  "source_names": ["Al Jazeera", "Daily Trust (AFP)"],
+  "hashtags": ["#MATRIX24", "#Congo", "#Uvira", "#Burundi", "#Africa"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
