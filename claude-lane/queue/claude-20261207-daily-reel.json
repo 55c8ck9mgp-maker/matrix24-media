@@ -1,0 +1,74 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-07T01:08:18.598Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-07",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-07",
+  "caption_es": "Resumen del día:\n1️⃣ Decenas de muertos en ataques armados contra aldeas del estado nigeriano de Plateau\n2️⃣ Lluvias de El Niño inundan la costa de Ecuador y dejan muertos y desaparecidos en Manabí\n3️⃣ La mayoría del Supremo de Brasil respalda una ley que podría reducir la condena de 27 años de Bolsonaro\n4️⃣ Un dron hutí impacta la emblemática torre Al Faisaliah de Riad y causa daños menores",
+  "caption_en": "Today's summary:\n1️⃣ Dozens killed in gun attacks on villages in Nigeria's Plateau state\n2️⃣ El Niño rains flood Ecuador's coast, leaving dead and missing in Manabí\n3️⃣ Majority of Brazil's top court backs law that could cut Bolsonaro's 27-year sentence\n4️⃣ Houthi drone strikes Riyadh's landmark Faisaliah Tower, causing minor damage",
+  "source_urls": [
+    "https://www.ksat.com/news/world/2026/12/06/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria/",
+    "https://www.arabnews.com/world/death-toll-from-central-nigeria-attacks-rises-to-at-least-64-red-cross-3015434",
+    "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies",
+    "https://www.infobae.com/america/america-latina/2026/12/06/las-intensas-lluvias-en-el-centro-de-ecuador-provocaron-inundaciones-que-dejaron-al-menos-dos-muertos-y-danos-en-mas-de-400-casas/",
+    "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/majority-of-brazil-s-top-court-backs-law-that-could-reduce-ex-president-bolsonaro-s-prison-term",
+    "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+    "https://www.hngn.com/articles/274061/20261206/houthi-drone-hits-riyadhs-faisaliah-tower-day-after-threat.htm",
+    "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+  ],
+  "source_names": [
+    "Associated Press",
+    "AFP / Arab News",
+    "Al Jazeera",
+    "Infobae",
+    "Reuters (via Internazionale)",
+    "HNGN",
+    "Reuters (via Al-Monitor)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Nigeria",
+    "#Plateau",
+    "#Africa",
+    "#Ecuador",
+    "#ElNiño",
+    "#Inundaciones",
+    "#Clima",
+    "#Brasil",
+    "#Bolsonaro",
+    "#STF",
+    "#Riad",
+    "#ArabiaSaudí"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261207-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261207-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261206-dozens-killed-in-nigeria-plateau-attacks",
+      "claude-20261206-el-nino-rains-flood-coastal-ecuador",
+      "claude-20261207-brazil-court-majority-backs-dosimetry-law",
+      "claude-20261207-houthi-drone-hits-riyadh-faisaliah-tower"
+    ],
+    "total_seconds": 70
+  },
+  "publish_attempt_id": "2f620e00-e252-4537-a993-48d8c07bb0a4",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-07T01:09:10.726Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-07T01:09:10.726Z",
+      "event": "reserved",
+      "publish_attempt_id": "2f620e00-e252-4537-a993-48d8c07bb0a4"
+    }
+  ],
+  "reserved_at": "2026-12-07T01:09:10.726Z"
+}
