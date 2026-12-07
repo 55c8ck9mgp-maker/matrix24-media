@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-lufthansa-denies-new-binding-tap-bid",
+  "status": "draft",
+  "created_at": "2026-12-07T19:05:00Z",
+  "category": "Economy",
+  "headline": "Portugal says €2.55 billion is on the table for all of TAP; Lufthansa denies a new binding bid",
+  "headline_es": "Portugal dice que hay 2.550 millones de euros por toda TAP; Lufthansa niega oferta vinculante",
+  "caption_en": "Portugal's infrastructure secretary of state, Hugo Espírito Santo, said €2.552 billion is available now for 100% of TAP Air Portugal and urged full privatisation. Lufthansa told Reuters it has not made a binding offer for the remaining shares, saying the reports likely refer to its non-binding October proposal. Lufthansa won the first round in October, beating Air France-KLM for a minority stake; opposition parties in Portugal are demanding explanations.",
+  "caption_es": "El secretario de Estado de Infraestructuras de Portugal, Hugo Espírito Santo, dijo que hay 2.552 millones de euros disponibles ya por el 100% de TAP Air Portugal y pidió la privatización total. Lufthansa dijo a Reuters que no ha hecho una oferta vinculante por el resto de las acciones y que las informaciones probablemente se refieren a su propuesta no vinculante de octubre. Lufthansa ganó la primera ronda en octubre frente a Air France-KLM por una participación minoritaria; la oposición portuguesa exige explicaciones.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio",
+    "https://airlinegeeks.com/2026/12/07/lufthansa-denies-new-binding-bid-to-acquire-100-of-tap-air-portugal/"
+  ],
+  "source_names": ["Euronews", "AirlineGeeks"],
+  "hashtags": ["#MATRIX24", "#TAP", "#Lufthansa", "#Portugal", "#Economía"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Portugal asegura que hay 2.552 millones de euros listos por el 100% de TAP. Lufthansa responde que no ha presentado una nueva oferta vinculante.",
+  "summary_en": "Portugal says €2.552 billion is ready for 100% of TAP. Lufthansa says it has not made a new binding offer.",
+  "highlight_es": "toda TAP",
+  "highlight_en": "all of TAP",
+  "visual_label": "TAP",
+  "image_prompt": "Commercial passenger jets parked at a sunny airport apron beside a modern terminal, river and hills of a southern European city in the distance, wide cinematic view, no logos, no text, no flags",
+  "map": {
+    "focus": ["Portugal", "Germany"],
+    "marker": {"lat": 38.7223, "lon": -9.1393, "label": "Lisboa"},
+    "labels": {"Portugal": "Portugal", "Germany": "Alemania"}
+  }
+}
