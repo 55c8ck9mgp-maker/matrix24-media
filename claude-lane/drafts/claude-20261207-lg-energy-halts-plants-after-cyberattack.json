@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-lg-energy-halts-plants-after-cyberattack",
+  "status": "draft",
+  "created_at": "2026-12-07T06:51:38Z",
+  "category": "Technology",
+  "headline": "Cyberattack forces LG Energy Solution to halt battery production at all its plants worldwide",
+  "headline_es": "Un ciberataque obliga a LG Energy Solution a detener la producción en todas sus plantas",
+  "caption_en": "South Korean battery maker LG Energy Solution said on Monday it suspended production at all its factories at home and abroad after detecting an external cyberattack early on Sunday. The company, a supplier to Tesla and General Motors, said it shut down its network systems preemptively and will resume operations after security checks, without giving a timeline.",
+  "caption_es": "El fabricante surcoreano de baterías LG Energy Solution informó el lunes que suspendió la producción en todas sus fábricas, dentro y fuera del país, tras detectar un ciberataque externo en la madrugada del domingo. La empresa, proveedora de Tesla y General Motors, dijo que apagó de forma preventiva sus sistemas de red y que reanudará las operaciones tras controles de seguridad, sin fijar un plazo.",
+  "summary_es": "LG Energy Solution apagó sus sistemas de forma preventiva tras detectar un ciberataque externo. No hay fecha para reanudar la producción.",
+  "summary_en": "LG Energy Solution took its systems offline after detecting an external cyberattack. No date has been set to resume production.",
+  "highlight_es": "ciberataque",
+  "highlight_en": "Cyberattack",
+  "visual_label": "Baterías",
+  "image_prompt": "Silent modern battery cell factory with idle robotic arms and conveyor lines under dim lighting, glowing red warning lights on control screens with abstract code patterns, wide cinematic view",
+  "map": {
+    "focus": ["South Korea"],
+    "marker": {"lat": 36.71, "lon": 127.43, "label": "Ochang"},
+    "labels": {"South Korea": "Corea del Sur"}
+  },
+  "source_urls": [
+    "https://abcnews.com/Technology/wireStory/south-korean-battery-maker-lg-energy-solution-shuts-138714283",
+    "https://www.business-standard.com/world-news/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-126120700056_1.html"
+  ],
+  "source_names": ["AP (via ABC News)", "Reuters (via Business Standard)"],
+  "hashtags": ["#MATRIX24", "#Ciberseguridad", "#LGEnergySolution", "#CoreaDelSur", "#Baterías"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
