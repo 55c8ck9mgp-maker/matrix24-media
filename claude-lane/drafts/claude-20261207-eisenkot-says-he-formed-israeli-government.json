@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-eisenkot-says-he-formed-israeli-government",
+  "status": "draft",
+  "created_at": "2026-12-07T00:51:24Z",
+  "category": "World",
+  "headline": "Eisenkot tells Israel's president he has formed a minority government to replace Netanyahu",
+  "headline_es": "Eisenkot informa al presidente de Israel que formó un gobierno en minoría para reemplazar a Netanyahu",
+  "caption_en": "Gadi Eisenkot told President Isaac Herzog on Sunday evening that he had formed a government, less than three hours before his mandate expired. His bloc holds 47 of the Knesset's 120 seats, and the Arab-majority parties Ra'am and the Joint List, with 19 seats, are expected to back it from outside. The government still needs to win a confidence vote in the Knesset.",
+  "caption_es": "Gadi Eisenkot comunicó el domingo por la noche al presidente Isaac Herzog que había formado un gobierno, a menos de tres horas de que venciera su mandato. Su bloque tiene 47 de los 120 escaños de la Knéset, y los partidos de mayoría árabe Ra'am y la Lista Conjunta, con 19 escaños, apoyarían desde fuera. El gobierno aún debe superar un voto de confianza en la Knéset.",
+  "summary_es": "Eisenkot anunció un gobierno en minoría con 47 escaños y apoyo externo de partidos árabes. Falta el voto de confianza en la Knéset.",
+  "summary_en": "Eisenkot announced a 47-seat minority government with outside backing from Arab-majority parties. A Knesset confidence vote is still to come.",
+  "highlight_es": "gobierno en minoría",
+  "highlight_en": "minority government",
+  "visual_label": "Knéset",
+  "image_prompt": "Modern parliament building on a hill at dusk with empty stone plaza and warm lights in its windows, olive trees in the foreground, wide cinematic view",
+  "map": {
+    "focus": ["Israel"],
+    "marker": {"lat": 31.777, "lon": 35.205, "label": "Jerusalén"},
+    "labels": {"Israel": "Israel"}
+  },
+  "source_urls": [
+    "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu",
+    "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu"
+  ],
+  "source_names": ["The Times of Israel", "TIME"],
+  "hashtags": ["#MATRIX24", "#Israel", "#Eisenkot", "#Knesset"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

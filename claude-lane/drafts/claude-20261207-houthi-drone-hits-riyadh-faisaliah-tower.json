@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-houthi-drone-hits-riyadh-faisaliah-tower",
+  "status": "draft",
+  "created_at": "2026-12-07T00:51:24Z",
+  "category": "Security / Geopolitics",
+  "headline": "Houthi drone strikes Riyadh's landmark Faisaliah Tower, causing minor damage",
+  "headline_es": "Un dron hutí impacta la emblemática torre Al Faisaliah de Riad y causa daños menores",
+  "caption_en": "A drone launched by Yemen's Houthis hit Riyadh's Al Faisaliah Tower on Sunday, causing minor damage and no injuries, according to Saudi civil defence and the Saudi-led coalition. Houthi spokesman Yahya Saree claimed the attack, a day after the group threatened the tower following coalition strikes on a fuel facility in Sanaa.",
+  "caption_es": "Un dron lanzado por los hutíes de Yemen impactó el domingo la torre Al Faisaliah de Riad y causó daños menores sin heridos, según la defensa civil saudí y la coalición liderada por Arabia Saudí. El portavoz hutí Yahya Saree reivindicó el ataque, un día después de que el grupo amenazara la torre tras bombardeos de la coalición contra una instalación de combustible en Saná.",
+  "summary_es": "Los hutíes reivindicaron el ataque con dron contra la torre Al Faisaliah. La defensa civil saudí reportó daños menores y ningún herido.",
+  "summary_en": "The Houthis claimed the drone strike on Al Faisaliah Tower. Saudi civil defence reported minor damage and no injuries.",
+  "highlight_es": "torre Al Faisaliah",
+  "highlight_en": "Faisaliah Tower",
+  "visual_label": "Riad",
+  "image_prompt": "Tall modern glass skyscraper with a pointed top rising over a desert city skyline at night, a small drone silhouette in the dark sky, city lights below, wide cinematic view",
+  "map": {
+    "focus": ["Saudi Arabia", "Yemen"],
+    "marker": {"lat": 24.69, "lon": 46.685, "label": "Riad"},
+    "labels": {"Saudi Arabia": "Arabia Saudí", "Yemen": "Yemen"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+    "https://www.hngn.com/articles/274061/20261206/houthi-drone-hits-riyadhs-faisaliah-tower-day-after-threat.htm",
+    "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+  ],
+  "source_names": ["Al Jazeera", "HNGN", "Reuters (via Al-Monitor)"],
+  "hashtags": ["#MATRIX24", "#Riad", "#ArabiaSaudí", "#Yemen"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

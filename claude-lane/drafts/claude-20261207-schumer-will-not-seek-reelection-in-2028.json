@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-schumer-will-not-seek-reelection-in-2028",
+  "status": "draft",
+  "created_at": "2026-12-07T00:51:24Z",
+  "category": "World",
+  "headline": "US Senate Democratic leader Chuck Schumer says he will not seek re-election in 2028",
+  "headline_es": "El líder demócrata del Senado de EE. UU., Chuck Schumer, no buscará la reelección en 2028",
+  "caption_en": "Chuck Schumer, 76, announced in New York on Sunday that he will not run again in 2028, ending a congressional career of nearly five decades. Schumer, re-elected Senate Democratic leader last week, says he will keep the post for his remaining two years, until his term ends in January 2029.",
+  "caption_es": "Chuck Schumer, de 76 años, anunció el domingo en Nueva York que no se presentará de nuevo en 2028, poniendo fin a casi cinco décadas en el Congreso. Schumer, reelegido la semana pasada como líder demócrata del Senado, seguirá en el cargo sus dos años restantes, hasta que termine su mandato en enero de 2029.",
+  "summary_es": "Schumer, de 76 años y líder demócrata del Senado, anunció que no buscará otro mandato en 2028 tras casi cinco décadas en el Congreso.",
+  "summary_en": "Schumer, 76, the Senate Democratic leader, says he will not seek another term in 2028 after nearly five decades in Congress.",
+  "highlight_es": "no buscará la reelección",
+  "highlight_en": "will not seek re-election",
+  "visual_label": "Senado EE. UU.",
+  "image_prompt": "Domed capitol building in Washington at golden hour seen across a quiet tree-lined lawn, an empty wooden lectern with microphones in the foreground, wide cinematic view",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029",
+    "https://www.amny.com/politics/im-not-going-to-be-lifer-says-chuck-schumer/"
+  ],
+  "source_names": ["Al Jazeera (AP)", "amNY"],
+  "hashtags": ["#MATRIX24", "#Schumer", "#SenadoEEUU", "#USPolitics"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261207-brazil-court-majority-backs-dosimetry-law",
+  "status": "draft",
+  "created_at": "2026-12-07T00:51:24Z",
+  "category": "Colombia / Latin America",
+  "headline": "Majority of Brazil's top court backs law that could cut Bolsonaro's 27-year sentence",
+  "headline_es": "La mayoría del Supremo de Brasil respalda una ley que podría reducir la condena de 27 años de Bolsonaro",
+  "caption_en": "Six justices of Brazil's Supreme Court, including Alexandre de Moraes, voted on Sunday to uphold the so-called Dosimetry Law, which changes how sentences are calculated for coup and anti-democratic crimes. It is unclear how much it could shorten former president Jair Bolsonaro's 27-year sentence; Moraes has said any reductions will be decided case by case. Bolsonaro is under house arrest.",
+  "caption_es": "Seis magistrados del Supremo Tribunal Federal de Brasil, entre ellos Alexandre de Moraes, votaron el domingo a favor de mantener la llamada Ley de Dosimetría, que cambia el cálculo de las penas por golpe de Estado y delitos contra la democracia. No está claro cuánto podría reducir la condena de 27 años del expresidente Jair Bolsonaro; Moraes dijo que cualquier reducción se decidirá caso por caso. Bolsonaro está en prisión domiciliaria.",
+  "summary_es": "Seis jueces del Supremo de Brasil avalaron la Ley de Dosimetría, que podría rebajar penas por delitos contra la democracia, incluida la de Bolsonaro.",
+  "summary_en": "Six Brazilian Supreme Court justices upheld the Dosimetry Law, which could lower sentences for anti-democratic crimes, including Bolsonaro's.",
+  "highlight_es": "reducir la condena",
+  "highlight_en": "cut Bolsonaro's 27-year sentence",
+  "visual_label": "Supremo",
+  "image_prompt": "Modernist white courthouse with slender curved columns on a wide open plaza under a clear blue sky, a statue-like symbolic scale of justice in the foreground, wide cinematic view",
+  "map": {
+    "focus": ["Brazil"],
+    "marker": {"lat": -15.80, "lon": -47.86, "label": "Brasilia"},
+    "labels": {"Brazil": "Brasil"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/majority-of-brazil-s-top-court-backs-law-that-could-reduce-ex-president-bolsonaro-s-prison-term"
+  ],
+  "source_names": ["Al Jazeera", "Reuters (via Internazionale)"],
+  "hashtags": ["#MATRIX24", "#Brasil", "#Bolsonaro", "#STF"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
