@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-07T12:50:58Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261207-arms-makers-revenue-hits-record",
+  "category": "Security / Geopolitics",
+  "headline": "Top 100 arms makers' revenue hits record $766 billion, with AI firms growing fastest",
+  "headline_es": "Ingresos de los 100 mayores fabricantes de armas alcanzan un récord de 766.000 millones",
+  "caption_en": "Arms revenues of the world's 100 largest weapons producers rose 7.7% in 2025 to a record $766 billion, the Stockholm International Peace Research Institute (SIPRI) said on Monday. AI-focused newcomers Anduril and Palantir grew fastest, all 27 European firms on the list increased sales, and the US share of the total fell to a record low of 46%.",
+  "caption_es": "Los ingresos por armas de los 100 mayores productores del mundo subieron un 7,7 % en 2025 hasta un récord de 766.000 millones de dólares, informó el lunes el Instituto Internacional de Estudios para la Paz de Estocolmo (SIPRI). Las recién llegadas Anduril y Palantir, centradas en IA, crecieron más rápido; las 27 empresas europeas de la lista aumentaron sus ventas y la cuota de EE. UU. cayó a un mínimo histórico del 46 %.",
+  "summary_es": "Las dos empresas rusas de la lista sumaron 45.500 millones de dólares, un 21 % más. Las tres israelíes subieron un 12 %.",
+  "summary_en": "The two Russian firms on the list earned $45.5 billion, up 21%. The three Israeli firms rose 12%.",
+  "highlight_es": "récord",
+  "highlight_en": "record $766 billion",
+  "visual_label": "SIPRI",
+  "image_prompt": "Long modern defense factory hall with rows of unmarked armored vehicle hulls and robotic welding arms, cool industrial lighting, abstract rising bar chart glowing in the background, wide cinematic view",
+  "map": {
+    "focus": [
+      "Sweden"
+    ],
+    "marker": {
+      "lat": 59.33,
+      "lon": 18.07,
+      "label": "Estocolmo"
+    },
+    "labels": {
+      "Sweden": "Suecia"
+    }
+  },
+  "source_urls": [
+    "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+    "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/07/global-arms-industry-revenues-reach-record-high-with-military-ai-companies-growing-fastest/"
+  ],
+  "source_names": [
+    "SIPRI",
+    "AP (via BNN Bloomberg)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#SIPRI",
+    "#Defensa",
+    "#IndustriaArmamentista"
+  ]
+}

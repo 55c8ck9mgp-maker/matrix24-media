@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-07T12:50:58Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261207-pro-unification-party-wins-north-cyprus-vote",
+  "category": "World",
+  "headline": "Pro-reunification CTP wins most seats in Turkish Cypriot election, one short of majority",
+  "headline_es": "El CTP, favorable a la reunificación, gana las elecciones en el norte de Chipre",
+  "caption_en": "The Republican Turkish Party (CTP) won about 40% of the vote and 25 of 50 seats in Sunday's parliamentary election in the Turkish Cypriot north of Cyprus, one short of a majority. Outgoing premier Unal Ustel's National Unity Party, which backed Ankara's two-state stance, took 18 seats and will go into opposition. CTP leader Sila Usar Incirli said the party would start work on forming a government on Monday.",
+  "caption_es": "El Partido Republicano Turco (CTP) obtuvo cerca del 40 % de los votos y 25 de los 50 escaños en las elecciones parlamentarias del domingo en el norte turcochipriota de Chipre, a uno de la mayoría. El Partido de Unidad Nacional del primer ministro saliente Unal Ustel, que respaldaba la postura de dos Estados de Ankara, logró 18 escaños y pasará a la oposición. La líder del CTP, Sila Usar Incirli, dijo que el partido comenzaría el lunes a trabajar para formar gobierno.",
+  "summary_es": "El norte de Chipre solo es reconocido por Turquía. El 10 de diciembre habrá una reunión en Nueva York con el jefe de la ONU sobre la isla.",
+  "summary_en": "The north is recognized only by Turkey. UN chief Guterres meets both Cypriot leaders in New York on December 10.",
+  "highlight_es": "CTP",
+  "highlight_en": "CTP",
+  "visual_label": "Chipre",
+  "image_prompt": "Ballot box on a wooden table in a sunlit Mediterranean town hall, whitewashed walls and arched windows overlooking a coastline, wide cinematic view",
+  "map": {
+    "focus": [
+      "N. Cyprus",
+      "Cyprus"
+    ],
+    "marker": {
+      "lat": 35.19,
+      "lon": 33.36,
+      "label": "Nicosia"
+    },
+    "labels": {
+      "N. Cyprus": "Norte de Chipre",
+      "Cyprus": "Chipre"
+    }
+  },
+  "source_urls": [
+    "https://www.arabnews.com/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3015497",
+    "https://www.trtworld.com/article/1791bf6ee91c"
+  ],
+  "source_names": [
+    "AFP (via Arab News)",
+    "Anadolu (via TRT World)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Chipre",
+    "#Elecciones",
+    "#Cyprus"
+  ]
+}

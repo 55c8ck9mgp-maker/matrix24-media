@@ -1,0 +1,37 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-07T12:50:58Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261207-malaysia-resumes-search-for-mh370",
+  "category": "World",
+  "headline": "Malaysia resumes deep-sea search for missing flight MH370, more than 12 years on",
+  "headline_es": "Malasia reanuda la búsqueda submarina del vuelo MH370, desaparecido hace más de 12 años",
+  "caption_en": "Malaysia's transport ministry said on Monday that the search for Malaysia Airlines flight MH370 has resumed in the southern Indian Ocean, to run intermittently over a cumulative 60 days. Ocean Infinity's vessel Armada 86-05 is scanning the area judged most likely to hold the wreck. The Boeing 777 vanished on March 8, 2014, en route from Kuala Lumpur to Beijing with 239 people aboard.",
+  "caption_es": "El Ministerio de Transporte de Malasia informó el lunes que se reanudó la búsqueda del vuelo MH370 de Malaysia Airlines en el sur del océano Índico, de forma intermitente durante un total de 60 días. El buque Armada 86-05 de Ocean Infinity rastrea la zona considerada con mayor probabilidad de albergar los restos. El Boeing 777 desapareció el 8 de marzo de 2014 en ruta de Kuala Lumpur a Pekín con 239 personas a bordo.",
+  "summary_es": "Ocean Infinity cobrará 70 millones de dólares solo si encuentra los restos. Búsquedas anteriores no hallaron el avión.",
+  "summary_en": "Ocean Infinity is paid $70 million only if the wreckage is found. Earlier searches failed to locate the plane.",
+  "highlight_es": "vuelo MH370",
+  "highlight_en": "flight MH370",
+  "visual_label": "MH370",
+  "image_prompt": "Deep-sea search vessel on a calm grey southern ocean at dawn, an autonomous underwater vehicle being lowered by crane from the stern, vast empty horizon, wide cinematic view",
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/malaysia-resumes-search-missing-mh370-airliner-138716145",
+    "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
+    "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+  ],
+  "source_names": [
+    "AP (via ABC News)",
+    "AFP (via CBS News)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#MH370",
+    "#Malasia",
+    "#Aviación"
+  ]
+}
