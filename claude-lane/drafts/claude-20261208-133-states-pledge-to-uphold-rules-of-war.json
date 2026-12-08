@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T06:51:01Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-133-states-pledge-to-uphold-rules-of-war",
+  "category": "World",
+  "headline": "133 states pledge in Jordan to tie support for warring parties to respect for the laws of war",
+  "headline_es": "133 Estados se comprometen en Jordania a defender las leyes de la guerra",
+  "caption_en": "At a conference at Jordan's Dead Sea on Sunday, the 133 states in a global initiative on international humanitarian law adopted a declaration on preserving humanity in war. They pledged to review support for warring parties based on compliance with the law, consistently in all conflicts, to fight impunity and to keep military AI under human control. The initiative was launched in 2024 by Jordan, Brazil, China, France, Kazakhstan, South Africa and the ICRC.",
+  "caption_es": "En una conferencia celebrada el domingo en el mar Muerto, en Jordania, los 133 Estados de una iniciativa global sobre derecho internacional humanitario adoptaron una declaración para preservar la humanidad en la guerra. Se comprometieron a revisar su apoyo a las partes en conflicto según su respeto de ese derecho, de forma coherente en todos los conflictos, a combatir la impunidad y a mantener la IA militar bajo control humano. La iniciativa fue lanzada en 2024 por Jordania, Brasil, China, Francia, Kazajistán, Sudáfrica y el CICR.",
+  "summary_es": "La declaración también pide proteger al personal humanitario y rechazar el discurso deshumanizante.",
+  "summary_en": "The declaration also calls for protecting humanitarian workers and rejecting dehumanizing rhetoric.",
+  "highlight_es": "leyes de la guerra",
+  "highlight_en": "laws of war",
+  "visual_label": "Mar Muerto",
+  "image_prompt": "Conference hall overlooking the Dead Sea at sunset, long table with empty chairs and microphones, desert hills across calm water, wide cinematic view",
+  "map": {
+    "focus": [
+      "Jordan"
+    ],
+    "marker": {
+      "lat": 31.72,
+      "lon": 35.59,
+      "label": "Mar Muerto"
+    },
+    "labels": {
+      "Jordan": "Jordania"
+    }
+  },
+  "source_urls": [
+    "https://www.icrc.org/en/statement/declaration-preserving-humanity-in-war",
+    "https://english.news.cn/20261208/608cfabde4b142c59be05f51f3501ace/c.html"
+  ],
+  "source_names": [
+    "ICRC",
+    "Xinhua"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#DerechoHumanitario",
+    "#Jordania",
+    "#ICRC"
+  ]
+}

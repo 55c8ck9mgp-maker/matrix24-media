@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T06:51:01Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-pakistani-air-strike-hits-afghanistan-nimroz",
+  "category": "Security / Geopolitics",
+  "headline": "Pakistani air strike in Afghanistan's Nimroz province kills three, wounds four",
+  "headline_es": "Ataque aéreo paquistaní en la provincia afgana de Nimroz deja tres muertos",
+  "caption_en": "A Pakistani air strike early on Tuesday hit Afghanistan's southwestern Nimroz province, killing three people and wounding four, according to Afghan officials. Accounts differ on the target, described as an intelligence building or a checkpoint. Pakistan did not immediately comment on the attack, the latest in a series of cross-border strikes this year.",
+  "caption_es": "Un ataque aéreo paquistaní alcanzó la madrugada del martes la provincia de Nimroz, en el suroeste de Afganistán, y dejó tres muertos y cuatro heridos, según autoridades afganas. Los relatos difieren sobre el objetivo, descrito como un edificio de inteligencia o un puesto de control. Pakistán no comentó de inmediato el ataque, el más reciente de una serie de bombardeos transfronterizos este año.",
+  "summary_es": "Nimroz limita con Irán y Pakistán. Las relaciones entre ambos países están tensas desde los choques de febrero.",
+  "summary_en": "Nimroz borders Iran and Pakistan. Ties between the two neighbours have been strained since clashes in February.",
+  "highlight_es": "Nimroz",
+  "highlight_en": "Nimroz",
+  "visual_label": "Nimroz",
+  "image_prompt": "Two fighter jets flying high over a vast arid desert landscape with distant rugged mountains, hazy dawn light, wide cinematic view",
+  "map": {
+    "focus": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "marker": {
+      "lat": 30.96,
+      "lon": 61.86,
+      "label": "Zaranj, Nimroz"
+    },
+    "labels": {
+      "Afghanistan": "Afganistán",
+      "Pakistan": "Pakistán"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+    "https://www.khaama.com/pakistan-airstrike-nimroz-three-taliban-killed/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Khaama Press"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Afganistán",
+    "#Pakistán",
+    "#Nimroz"
+  ]
+}

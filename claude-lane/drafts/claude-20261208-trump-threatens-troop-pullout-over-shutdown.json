@@ -1,0 +1,45 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T06:51:01Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-trump-threatens-troop-pullout-over-shutdown",
+  "category": "Security / Geopolitics",
+  "headline": "Trump threatens to pull US troops abroad and halt Ukraine aid if government shuts down",
+  "headline_es": "Trump amenaza con retirar tropas en el exterior y cortar la ayuda a Ucrania si hay cierre",
+  "caption_en": "US President Donald Trump said in a social media post on Monday that if Congress fails to avert a government shutdown, troops would be moved out of regions around the world and foreign aid, including to Ukraine, would stop. Current federal funding runs out at the end of Friday, December 11. A Pentagon official said the administration was serious about cutting off support to Ukraine.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, dijo el lunes en redes sociales que, si el Congreso no evita un cierre del gobierno, las tropas serían retiradas de regiones de todo el mundo y la ayuda exterior, incluida la destinada a Ucrania, se detendría. La financiación federal vigente vence al final del viernes 11 de diciembre. Un funcionario del Pentágono dijo que el gobierno habla en serio sobre cortar el apoyo a Ucrania.",
+  "summary_es": "La amenaza llega a días del plazo de financiación del 11 de diciembre. Trump mencionó tropas en Europa, Asia y África.",
+  "summary_en": "The threat comes days before the December 11 funding deadline. Trump cited troops in Europe, Asia and Africa.",
+  "highlight_es": "retirar tropas",
+  "highlight_en": "pull US troops",
+  "visual_label": "Cierre EE. UU.",
+  "image_prompt": "Rows of military transport aircraft parked on a wide airbase runway at dusk, cargo ramps open, grey winter sky, wide cinematic view",
+  "map": {
+    "focus": [
+      "United States of America",
+      "Ukraine"
+    ],
+    "labels": {
+      "United States of America": "Estados Unidos",
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
+    "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
+  ],
+  "source_names": [
+    "ABC News",
+    "USA Today (via Yahoo News)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#EEUU",
+    "#Ucrania",
+    "#Shutdown"
+  ]
+}
