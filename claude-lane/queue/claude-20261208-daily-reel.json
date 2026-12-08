@@ -1,0 +1,74 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261208-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-08T03:29:15.738Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-08",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-08",
+  "caption_es": "Resumen del día:\n1️⃣ Reino Unido enviará a Ucrania un nuevo paquete de misiles Storm Shadow desde enero\n2️⃣ Un ciberataque obliga a LG Energy Solution a detener la producción en todas sus plantas\n3️⃣ Tesla y SpaceX ponen fin a sus negociaciones de fusión por no acordar la valoración\n4️⃣ Ingresos de los 100 mayores fabricantes de armas alcanzan un récord de 766.000 millones",
+  "caption_en": "Today's summary:\n1️⃣ UK to send Ukraine a new package of Storm Shadow missiles from January\n2️⃣ Cyberattack forces LG Energy Solution to halt battery production at all its plants worldwide\n3️⃣ Tesla and SpaceX end merger talks after failing to agree on valuation\n4️⃣ Top 100 arms makers' revenue hits record $766 billion, with AI firms growing fastest",
+  "source_urls": [
+    "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+    "https://www.irishtimes.com/world/uk/2026/12/07/zelenskiy-says-russia-wants-to-destroy-londons-financial-centre/",
+    "https://abcnews.com/Technology/wireStory/south-korean-battery-maker-lg-energy-solution-shuts-138714283",
+    "https://www.business-standard.com/world-news/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-126120700056_1.html",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "https://www.yahoo.com/news/articles/tesla-spacex-fail-agree-terms-182625977.html",
+    "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+    "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/07/global-arms-industry-revenues-reach-record-high-with-military-ai-companies-growing-fastest/"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "The Irish Times",
+    "AP (via ABC News)",
+    "Reuters (via Business Standard)",
+    "TechCrunch",
+    "Austin American-Statesman",
+    "SIPRI",
+    "AP (via BNN Bloomberg)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Ucrania",
+    "#Ukraine",
+    "#ReinoUnido",
+    "#StormShadow",
+    "#Ciberseguridad",
+    "#LGEnergySolution",
+    "#CoreaDelSur",
+    "#Baterías",
+    "#Tesla",
+    "#SpaceX",
+    "#Tecnología",
+    "#SIPRI"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261208-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261208-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261208-uk-to-send-ukraine-new-storm-shadows",
+      "claude-20261207-lg-energy-halts-plants-after-cyberattack",
+      "claude-20261208-tesla-and-spacex-end-merger-talks",
+      "claude-20261207-arms-makers-revenue-hits-record"
+    ],
+    "total_seconds": 71
+  },
+  "publish_attempt_id": "f2bb2376-1d19-46ca-b3e5-3e6fc1421a1c",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-08T03:30:08.480Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-08T03:30:08.480Z",
+      "event": "reserved",
+      "publish_attempt_id": "f2bb2376-1d19-46ca-b3e5-3e6fc1421a1c"
+    }
+  ],
+  "reserved_at": "2026-12-08T03:30:08.480Z"
+}
