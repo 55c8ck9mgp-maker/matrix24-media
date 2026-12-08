@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261208-uk-to-send-ukraine-new-storm-shadows",
+  "status": "draft",
+  "created_at": "2026-12-08T00:52:09Z",
+  "category": "Security / Geopolitics",
+  "headline": "UK to send Ukraine a new package of Storm Shadow missiles from January",
+  "headline_es": "Reino Unido enviará a Ucrania un nuevo paquete de misiles Storm Shadow desde enero",
+  "caption_en": "British Prime Minister Andy Burnham announced on Monday, during Volodymyr Zelensky's visit to London, that the UK will deliver a significant package of Storm Shadow long-range cruise missiles to Ukraine starting next month. The number of missiles was not disclosed. Zelensky also asked partners for more Patriot interceptors as Russia steps up air attacks.",
+  "caption_es": "El primer ministro británico, Andy Burnham, anunció el lunes, durante la visita de Volodímir Zelenski a Londres, que el Reino Unido entregará a Ucrania un paquete significativo de misiles de crucero de largo alcance Storm Shadow a partir del próximo mes. No se reveló el número de misiles. Zelenski también pidió a sus socios más interceptores Patriot ante el aumento de los ataques aéreos rusos.",
+  "source_urls": [
+    "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+    "https://www.irishtimes.com/world/uk/2026/12/07/zelenskiy-says-russia-wants-to-destroy-londons-financial-centre/"
+  ],
+  "source_names": ["The Kyiv Independent", "The Irish Times"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#ReinoUnido", "#StormShadow"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Londres entregará a Kiev un paquete significativo de misiles de largo alcance Storm Shadow desde enero. No se precisó la cantidad.",
+  "summary_en": "London will deliver a significant package of long-range Storm Shadow missiles to Kyiv from January. No number was given.",
+  "highlight_es": "misiles Storm Shadow",
+  "highlight_en": "Storm Shadow missiles",
+  "visual_label": "Storm Shadow",
+  "image_prompt": "Grey military jet on a misty airbase runway at dawn with sleek cruise missiles on loading carts nearby, wide cinematic view, no insignia, no flags, no text, no people",
+  "map": {
+    "focus": ["United Kingdom", "Ukraine"],
+    "marker": {"lat": 51.5074, "lon": -0.1278, "label": "Londres"},
+    "labels": {"United Kingdom": "Reino Unido", "Ukraine": "Ucrania"}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261208-tesla-and-spacex-end-merger-talks",
+  "status": "draft",
+  "created_at": "2026-12-08T00:52:09Z",
+  "category": "Technology",
+  "headline": "Tesla and SpaceX end merger talks after failing to agree on valuation",
+  "headline_es": "Tesla y SpaceX ponen fin a sus negociaciones de fusión por no acordar la valoración",
+  "caption_en": "Tesla said in a regulatory filing on Monday that merger talks with SpaceX ended after the two companies' special committees could not agree on price and other terms. Tesla is dissolving the special committee it formed in October. Tesla shares fell about 10% to roughly $368 in Monday trading; Elon Musk sits on both boards.",
+  "caption_es": "Tesla informó el lunes en un documento regulatorio que las negociaciones de fusión con SpaceX terminaron después de que los comités especiales de ambas empresas no lograran acordar el precio y otros términos. Tesla disuelve el comité especial que creó en octubre. Las acciones de Tesla cayeron cerca de un 10%, hasta unos 368 dólares, en la sesión del lunes; Elon Musk forma parte de ambos consejos.",
+  "source_urls": [
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "https://www.yahoo.com/news/articles/tesla-spacex-fail-agree-terms-182625977.html"
+  ],
+  "source_names": ["TechCrunch", "Austin American-Statesman"],
+  "hashtags": ["#MATRIX24", "#Tesla", "#SpaceX", "#Tecnología"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Tesla y SpaceX cancelan su fusión tras no ponerse de acuerdo en precio y términos. Las acciones de Tesla cayeron cerca de un 10%.",
+  "summary_en": "Tesla and SpaceX called off their merger after failing to agree on price and terms. Tesla shares fell about 10%.",
+  "highlight_es": "fusión",
+  "highlight_en": "end merger talks",
+  "visual_label": "Tesla-SpaceX",
+  "image_prompt": "A sleek electric car parked on a desert road at dusk with a tall rocket on a distant launch pad under a purple sky, wide cinematic view, no logos, no text, no people"
+}
