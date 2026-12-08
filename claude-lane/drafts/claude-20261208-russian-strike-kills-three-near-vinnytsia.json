@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261208-russian-strike-kills-three-near-vinnytsia",
+  "status": "draft",
+  "created_at": "2026-12-08T18:50:54Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian attack kills three near Vinnytsia as strikes also hit Poltava and Zaporizhzhia",
+  "headline_es": "Ataque ruso mata a tres cerca de Vínnytsia; los bombardeos también golpean Poltava y Zaporiyia",
+  "caption_en": "A Russian attack on a civilian infrastructure facility on the outskirts of Vinnytsia, in central Ukraine, killed three people on Tuesday, local authorities said. Overnight and morning strikes also hit an apartment building in Poltava and targets in Zaporizhzhia as Russia keeps up its air campaign.",
+  "caption_es": "Un ataque ruso contra una instalación de infraestructura civil en las afueras de Vínnytsia, en el centro de Ucrania, mató a tres personas el martes, según las autoridades locales. Los bombardeos de la noche y la mañana también alcanzaron un edificio residencial en Poltava y objetivos en Zaporiyia, mientras Rusia mantiene su campaña aérea.",
+  "source_urls": [
+    "https://www.rte.ie/news/ukraine/2026/1208/1602077-ukraine-russia/",
+    "https://www.kyivpost.com/post/92394"
+  ],
+  "source_names": ["RTÉ News", "Kyiv Post"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#Rusia", "#Vinnytsia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Tres personas murieron en un ataque ruso contra una instalación civil en las afueras de Vínnytsia. También hubo impactos en Poltava y Zaporiyia.",
+  "summary_en": "Three people were killed in a Russian attack on a civilian facility outside Vinnytsia. Strikes also hit Poltava and Zaporizhzhia.",
+  "highlight_es": "mata a tres",
+  "highlight_en": "kills three",
+  "visual_label": "Vínnytsia",
+  "image_prompt": "Industrial facility on the edge of a snowy Eastern European town at dusk, thin smoke rising into a grey winter sky, empty road in the foreground, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["Ukraine"],
+    "marker": {"lat": 49.2331, "lon": 28.4682, "label": "Vínnytsia"},
+    "labels": {"Ukraine": "Ucrania"}
+  }
+}

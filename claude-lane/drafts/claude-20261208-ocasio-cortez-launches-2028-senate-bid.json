@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261208-ocasio-cortez-launches-2028-senate-bid",
+  "status": "draft",
+  "created_at": "2026-12-08T18:50:54Z",
+  "category": "World",
+  "headline": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer's US Senate seat in 2028",
+  "headline_es": "Alexandria Ocasio-Cortez anuncia que buscará el escaño de Chuck Schumer en el Senado en 2028",
+  "caption_en": "New York Democratic Rep. Alexandria Ocasio-Cortez announced on Tuesday, in a video posted on social media, that she will run for the US Senate in 2028. The seat is held by Senate Democratic leader Chuck Schumer, who said days earlier that he will not seek re-election. She said the campaign will be officially launched in the new year.",
+  "caption_es": "La congresista demócrata de Nueva York Alexandria Ocasio-Cortez anunció el martes, en un video publicado en redes sociales, que se presentará al Senado de Estados Unidos en 2028. El escaño lo ocupa el líder demócrata del Senado, Chuck Schumer, quien dijo días antes que no buscará la reelección. Ella afirmó que la campaña se lanzará oficialmente el próximo año.",
+  "source_urls": [
+    "https://www.aol.com/articles/rep-alexandria-ocasio-cortez-says-131603000.html",
+    "https://www.yahoo.com/news/politics/articles/york-rep-alexandria-ocasio-cortez-132305279.html"
+  ],
+  "source_names": ["Yahoo News", "FOX 5 New York"],
+  "hashtags": ["#MATRIX24", "#EEUU", "#USA", "#Senado", "#NuevaYork"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La congresista demócrata anunció en un video que competirá por el Senado en 2028, tras la decisión de Schumer de no buscar la reelección.",
+  "summary_en": "The Democratic congresswoman announced in a video that she will run for the Senate in 2028, after Schumer said he will not seek re-election.",
+  "highlight_es": "Senado en 2028",
+  "highlight_en": "US Senate seat",
+  "visual_label": "Senado EE.UU.",
+  "image_prompt": "Neoclassical domed capitol building at dusk under a dramatic sky, empty marble steps, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 40.7128, "lon": -74.006, "label": "Nueva York"},
+    "labels": {"United States of America": "Estados Unidos"}
+  }
+}

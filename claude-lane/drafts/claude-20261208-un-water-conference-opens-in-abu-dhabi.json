@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261208-un-water-conference-opens-in-abu-dhabi",
+  "status": "draft",
+  "created_at": "2026-12-08T18:50:54Z",
+  "category": "Climate",
+  "headline": "UN Water Conference opens in Abu Dhabi as 2.1 billion people lack safe drinking water",
+  "headline_es": "Abre en Abu Dabi la Conferencia de la ONU sobre el Agua; 2.100 millones carecen de agua potable segura",
+  "caption_en": "The UN Water Conference opened on Tuesday in Abu Dhabi, only the third UN conference devoted to water in about half a century. UN Secretary-General António Guterres warned that 2.1 billion people lack safely managed drinking water, while leaders at the opening said 3.4 billion lack safe sanitation.",
+  "caption_es": "La Conferencia de la ONU sobre el Agua se inauguró el martes en Abu Dabi, apenas la tercera conferencia de la ONU dedicada al agua en cerca de medio siglo. El secretario general de la ONU, António Guterres, advirtió que 2.100 millones de personas carecen de agua potable gestionada de forma segura, mientras que líderes en la apertura señalaron que 3.400 millones no tienen saneamiento seguro.",
+  "source_urls": [
+    "https://news.un.org/en/story/2026/12/1168952",
+    "https://www.democracynow.org/2026/12/8/headlines/un_conference_on_water_opens_today_amid_concerns_over_water_shortages_around_the_world"
+  ],
+  "source_names": ["UN News", "Democracy Now!"],
+  "hashtags": ["#MATRIX24", "#Agua", "#Water", "#ONU", "#AbuDabi"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La tercera conferencia de la ONU sobre el agua arrancó en Abu Dabi. Guterres alertó que 2.100 millones de personas no tienen agua potable segura.",
+  "summary_en": "The third UN water conference began in Abu Dhabi. Guterres warned 2.1 billion people lack safe drinking water.",
+  "highlight_es": "Conferencia de la ONU sobre el Agua",
+  "highlight_en": "UN Water Conference",
+  "visual_label": "Agua",
+  "image_prompt": "Clear water flowing from a simple tap into a clay jar on dry cracked earth, desert city skyline faint in the background, warm light, wide cinematic view, no people, no text, no logos",
+  "map": {
+    "focus": ["United Arab Emirates"],
+    "marker": {"lat": 24.4539, "lon": 54.3773, "label": "Abu Dabi"},
+    "labels": {"United Arab Emirates": "Emiratos Árabes Unidos"}
+  }
+}
