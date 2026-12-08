@@ -1,0 +1,43 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T12:51:35Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-uk-sets-may-start-for-under-16-social-ban",
+  "category": "Technology",
+  "headline": "UK to bar under-16s from social media from May 26, with fines up to 10% of revenue",
+  "headline_es": "Reino Unido prohibirá las redes sociales a menores de 16 años desde el 26 de mayo",
+  "caption_en": "Britain's government set out rules to keep children under 16 off platforms such as Instagram, TikTok, YouTube, X and Snapchat from May 26, 2027. Companies must run age checks, and regulator Ofcom can fine them up to £18 million or 10% of worldwide revenue, whichever is greater. Messaging apps and educational services are exempt.",
+  "caption_es": "El Gobierno británico presentó normas para impedir que los menores de 16 años usen plataformas como Instagram, TikTok, YouTube, X y Snapchat a partir del 26 de mayo de 2027. Las empresas deberán verificar la edad, y el regulador Ofcom podrá multarlas con hasta 18 millones de libras o el 10 % de sus ingresos mundiales, la cifra que sea mayor. Las apps de mensajería y los servicios educativos quedan exentos.",
+  "summary_es": "Ofcom publicará en mayo la lista final de plataformas afectadas. Australia fue el primer país con una prohibición similar.",
+  "summary_en": "Ofcom will publish the final list of affected platforms in May. Australia was the first country with a similar ban.",
+  "highlight_es": "menores de 16 años",
+  "highlight_en": "under-16s",
+  "visual_label": "Redes sociales",
+  "image_prompt": "Smartphone lying on a school desk with a blank glowing screen, backpack and notebooks nearby, soft classroom light, shallow depth of field",
+  "map": {
+    "focus": [
+      "United Kingdom"
+    ],
+    "labels": {
+      "United Kingdom": "Reino Unido"
+    }
+  },
+  "source_urls": [
+    "https://www.wapt.com/article/britain-online-ban-teens-may-2027/74638258",
+    "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+  ],
+  "source_names": [
+    "Associated Press (via WAPT)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ReinoUnido",
+    "#RedesSociales",
+    "#Ofcom"
+  ]
+}

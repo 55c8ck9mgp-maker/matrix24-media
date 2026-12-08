@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T12:51:35Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-qatari-lng-tanker-hit-in-hormuz",
+  "category": "Security / Geopolitics",
+  "headline": "Qatari LNG tanker hit in Strait of Hormuz; Qatar condemns 'hostile act'",
+  "headline_es": "Un metanero qatarí es alcanzado en el estrecho de Ormuz; Qatar condena el ataque",
+  "caption_en": "The Qatari liquefied natural gas carrier Umm Salal, owned by Nakilat, was struck late on Monday in the Strait of Hormuz, and its crew was reported safe. Qatar's Foreign Ministry condemned the attack as a hostile act and an escalation, urging Iran to stop. Iran's navy said a tanker caught fire after hitting a naval mine, without naming the vessel.",
+  "caption_es": "El metanero qatarí Umm Salal, propiedad de Nakilat, fue alcanzado el lunes por la noche en el estrecho de Ormuz, y su tripulación está a salvo, según los reportes. El Ministerio de Exteriores de Qatar condenó el ataque como un acto hostil y una escalada, y pidió a Irán que se detenga. La Armada iraní dijo que un petrolero se incendió tras chocar con una mina naval, sin nombrar el buque.",
+  "summary_es": "Qatar se reserva el derecho de tomar todas las medidas necesarias. Ormuz es una ruta clave para el gas y el petróleo.",
+  "summary_en": "Qatar says it reserves the right to take all necessary measures. Hormuz is a key route for oil and gas shipments.",
+  "highlight_es": "metanero qatarí",
+  "highlight_en": "Qatari LNG tanker",
+  "visual_label": "Ormuz",
+  "image_prompt": "Large LNG carrier ship with spherical tanks sailing through a narrow strait at dusk, distant smoke on the horizon, wide cinematic view",
+  "map": {
+    "focus": [
+      "Qatar",
+      "Iran"
+    ],
+    "marker": {
+      "lat": 26.35,
+      "lon": 56.4,
+      "label": "Estrecho de Ormuz"
+    },
+    "labels": {
+      "Qatar": "Qatar",
+      "Iran": "Irán"
+    }
+  },
+  "source_urls": [
+    "https://www.arabnews.pk/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3009317",
+    "https://africa.dailynewsegypt.com/qatar-lng-tanker-hormuz/"
+  ],
+  "source_names": [
+    "Arab News (Reuters)",
+    "Daily News Egypt"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Qatar",
+    "#Ormuz",
+    "#Irán"
+  ]
+}

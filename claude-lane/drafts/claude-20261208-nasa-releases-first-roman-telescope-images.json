@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T12:51:35Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-nasa-releases-first-roman-telescope-images",
+  "category": "Science",
+  "headline": "NASA releases first images from its $4.3 billion Roman Space Telescope",
+  "headline_es": "La NASA publica las primeras imágenes de su telescopio espacial Roman",
+  "caption_en": "NASA unveiled the first science images from the Nancy Grace Roman Space Telescope on Monday at the American Geophysical Union meeting in San Francisco. The views include the Carina and Orion nebulas and the core of the Milky Way. The $4.3 billion telescope launched on August 30 and orbits about 1.5 million km from Earth.",
+  "caption_es": "La NASA presentó el lunes las primeras imágenes científicas del telescopio espacial Nancy Grace Roman en la reunión de la Unión Geofísica Estadounidense en San Francisco. Las vistas incluyen las nebulosas de Carina y Orión y el centro de la Vía Láctea. El telescopio, de 4.300 millones de dólares, despegó el 30 de agosto y orbita a unos 1,5 millones de km de la Tierra.",
+  "summary_es": "El telescopio tiene una cámara infrarroja de 300 megapíxeles. Las operaciones científicas completas comenzarán en enero.",
+  "summary_en": "The telescope carries a 300-megapixel infrared camera. Full science operations are due to begin in January.",
+  "highlight_es": "telescopio espacial Roman",
+  "highlight_en": "Roman Space Telescope",
+  "visual_label": "Roman",
+  "image_prompt": "Space telescope with a large solar shield floating in deep space, colorful glowing nebula and dense star field behind it, wide cinematic view",
+  "source_urls": [
+    "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/",
+    "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
+  ],
+  "source_names": [
+    "CBS News",
+    "Spaceflight Now"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#NASA",
+    "#Roman",
+    "#Astronomía"
+  ]
+}

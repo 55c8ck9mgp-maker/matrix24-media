@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-08T12:51:35Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261208-indonesia-airlifts-civilians-from-riot-hit-wamena",
+  "category": "World",
+  "headline": "Indonesia airlifts thousands of civilians out of riot-hit Wamena in Papua",
+  "headline_es": "Indonesia evacúa por aire a miles de civiles de Wamena, en Papúa, tras disturbios",
+  "caption_en": "Indonesia's military has flown civilians out of Wamena in Papua province on air force planes after deadly riots in which rioters torched buildings and vehicles. The unrest followed reports of an attack on Papuan students in Sulawesi, amplified by false claims online, and more than 60 people have been killed, according to police.",
+  "caption_es": "El Ejército de Indonesia evacuó en aviones de la fuerza aérea a civiles de Wamena, en la provincia de Papúa, tras disturbios mortales en los que se incendiaron edificios y vehículos. La violencia siguió a informes de un ataque contra estudiantes papúes en Célebes, amplificados por noticias falsas en internet, y más de 60 personas han muerto, según la policía.",
+  "summary_es": "Los evacuados fueron trasladados a otras zonas de Papúa y a islas como Célebes. La policía señaló a sospechosos de difundir desinformación.",
+  "summary_en": "Evacuees were flown to other parts of Papua and to islands including Sulawesi. Police have named suspects accused of spreading misinformation.",
+  "highlight_es": "Wamena",
+  "highlight_en": "Wamena",
+  "visual_label": "Wamena",
+  "image_prompt": "Military cargo plane on a small airstrip in a green mountain valley, low clouds over the highlands, wide cinematic view",
+  "map": {
+    "focus": [
+      "Indonesia"
+    ],
+    "marker": {
+      "lat": -4.1,
+      "lon": 138.95,
+      "label": "Wamena"
+    },
+    "labels": {
+      "Indonesia": "Indonesia"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/hundreds-of-civilians-evacuated-from-riot-hit-papuan-cities"
+  ],
+  "source_names": [
+    "Al Jazeera (Reuters)",
+    "The Star (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Indonesia",
+    "#Papúa",
+    "#Wamena"
+  ]
+}
