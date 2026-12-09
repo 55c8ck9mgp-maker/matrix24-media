@@ -1,0 +1,43 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261209-china-inflation-slows-to-0-6-percent",
+  "status": "draft",
+  "created_at": "2026-12-09T06:52:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "category": "Economy",
+  "headline": "China's consumer inflation slows to 0.6% in November as oil prices ease",
+  "headline_es": "La inflación de China se modera al 0,6% en noviembre por la caída del petróleo",
+  "caption_en": "China's consumer prices rose 0.6% year on year in November, down from 0.7% in October, official data showed on Wednesday. Producer prices grew 5.3%, slowing from 5.7%, as crude oil posted its first monthly decline since June. Food prices fell 3.7%, while core inflation held at 0.8%.",
+  "caption_es": "Los precios al consumidor en China subieron un 0,6% interanual en noviembre, frente al 0,7% de octubre, según datos oficiales publicados el miércoles. Los precios al productor crecieron un 5,3%, por debajo del 5,7%, mientras el crudo registró su primera caída mensual desde junio. Los alimentos bajaron un 3,7% y la inflación subyacente se mantuvo en el 0,8%.",
+  "summary_es": "Los precios al productor crecieron un 5,3%, frente al 5,7% de octubre. Los alimentos bajaron un 3,7%.",
+  "summary_en": "Producer prices rose 5.3%, down from 5.7% in October. Food prices fell 3.7%.",
+  "highlight_es": "0,6%",
+  "highlight_en": "0.6%",
+  "visual_label": "IPC China",
+  "image_prompt": "Busy fresh produce market stalls with vegetables and price boards without readable text, a modern city skyline in the background, morning light, wide cinematic view",
+  "map": {
+    "focus": [
+      "China"
+    ],
+    "labels": {
+      "China": "China"
+    }
+  },
+  "source_urls": [
+    "https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html",
+    "https://www.investing.com/news/economic-indicators/chinas-producer-price-inflation-eases-in-november-5075197"
+  ],
+  "source_names": [
+    "Xinhua",
+    "Reuters (via Investing.com)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#China",
+    "#Inflación",
+    "#Economía"
+  ]
+}

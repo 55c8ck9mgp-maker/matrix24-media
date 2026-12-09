@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261209-houthi-strike-injures-13-at-kingdom-tower",
+  "status": "draft",
+  "created_at": "2026-12-09T06:52:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "category": "Security / Geopolitics",
+  "headline": "Houthi strike damages Riyadh's Kingdom Tower, injuring 13 people",
+  "headline_es": "Un ataque hutí daña la Kingdom Tower de Riad y deja 13 heridos",
+  "caption_en": "A projectile launched by Yemen's Houthis hit Riyadh's Kingdom Centre tower early on Wednesday, injuring 13 people, seven Saudis and six foreign residents, Saudi civil defence said. The Saudi-led coalition said it intercepted missiles and that a tower sustained material damage. The Houthis had issued an evacuation warning for the building on Tuesday, calling it a legitimate target.",
+  "caption_es": "Un proyectil lanzado por los hutíes de Yemen impactó la madrugada del miércoles la torre Kingdom Centre de Riad y dejó 13 heridos, siete saudíes y seis residentes extranjeros, según la defensa civil saudí. La coalición liderada por Arabia Saudí dijo que interceptó misiles y que una torre sufrió daños materiales. Los hutíes habían emitido el martes una advertencia de evacuación del edificio, al que calificaron de objetivo legítimo.",
+  "summary_es": "La defensa civil saudí informó de 13 heridos tras el impacto en la torre. Los hutíes habían ordenado evacuar el edificio un día antes.",
+  "summary_en": "Saudi civil defence reported 13 injured after the strike on the tower. The Houthis had ordered the building evacuated a day earlier.",
+  "highlight_es": "Kingdom Tower",
+  "highlight_en": "Kingdom Tower",
+  "visual_label": "Riad",
+  "image_prompt": "Tall modern skyscraper with a distinctive arch-shaped opening at its top rising over a desert city at night, faint haze in the sky, city lights below, wide cinematic view",
+  "map": {
+    "focus": [
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "marker": {
+      "lat": 24.711,
+      "lon": 46.674,
+      "label": "Riad"
+    },
+    "labels": {
+      "Saudi Arabia": "Arabia Saudí",
+      "Yemen": "Yemen"
+    }
+  },
+  "source_urls": [
+    "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
+    "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/"
+  ],
+  "source_names": [
+    "Reuters (via Dawn)",
+    "The National"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Riad",
+    "#ArabiaSaudí",
+    "#Yemen"
+  ]
+}

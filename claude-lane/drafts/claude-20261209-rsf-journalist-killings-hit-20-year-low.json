@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261209-rsf-journalist-killings-hit-20-year-low",
+  "status": "draft",
+  "created_at": "2026-12-09T06:52:12Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "category": "World",
+  "headline": "RSF: 35 journalists killed in 2026, the lowest toll in 20 years",
+  "headline_es": "RSF: 35 periodistas asesinados en 2026, la cifra más baja en 20 años",
+  "caption_en": "Reporters Without Borders said 35 journalists were killed for their work in the 12 months to December 1, the lowest toll in two decades. Latin America accounted for 18 of the deaths, with Mexico the deadliest country at nine. RSF said the drop partly reflects fewer deaths in Gaza, while 474 journalists remain detained and 16 are held hostage.",
+  "caption_es": "Reporteros Sin Fronteras informó que 35 periodistas fueron asesinados por su trabajo en los 12 meses hasta el 1 de diciembre, la cifra más baja en dos décadas. América Latina concentró 18 de las muertes y México fue el país más letal, con nueve. RSF dijo que la caída refleja en parte menos muertes en Gaza, mientras 474 periodistas siguen detenidos y 16 permanecen como rehenes.",
+  "summary_es": "América Latina concentró 18 de las 35 muertes y México fue el país más letal. Hay 474 periodistas detenidos en el mundo.",
+  "summary_en": "Latin America accounted for 18 of the 35 deaths, with Mexico the deadliest country. 474 journalists are detained worldwide.",
+  "highlight_es": "35 periodistas",
+  "highlight_en": "35 journalists",
+  "visual_label": "Prensa",
+  "image_prompt": "Professional video camera and microphone on a tripod in an empty city street at dusk, a press vest folded on a crate beside it, soft moody light, wide cinematic view",
+  "source_urls": [
+    "https://www.yahoo.com/news/articles/deadly-attacks-journalists-fall-worldwide-050256098.html",
+    "https://www.lessentiel.lu/fr/story/en-2026-quels-sont-les-pays-les-plus-dangereux-pour-les-journalistes-103681918"
+  ],
+  "source_names": [
+    "Reuters (via Yahoo News)",
+    "L'essentiel (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#RSF",
+    "#LibertadDePrensa",
+    "#México"
+  ]
+}
