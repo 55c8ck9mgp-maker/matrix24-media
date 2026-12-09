@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261209-us-charges-three-over-nvidia-servers-to-china",
+  "status": "draft",
+  "created_at": "2026-12-09T00:58:00Z",
+  "category": "Technology",
+  "headline": "US charges three over alleged scheme to divert Nvidia-powered servers to China via Megaspeed",
+  "headline_es": "EE. UU. acusa a tres personas de desviar servidores con tecnología Nvidia a China vía Megaspeed",
+  "caption_en": "US federal prosecutors in Manhattan charged three people on Tuesday with conspiring to divert computer servers containing Nvidia AI technology to China in breach of export controls. The case links the alleged scheme to Megaspeed, a Singapore-based cloud computing company. Charges are accusations and the defendants are presumed innocent.",
+  "caption_es": "Fiscales federales de EE. UU. en Manhattan acusaron el martes a tres personas de conspirar para desviar a China servidores con tecnología de inteligencia artificial de Nvidia, violando los controles de exportación. El caso vincula el presunto esquema con Megaspeed, una empresa de computación en la nube con sede en Singapur. Las acusaciones no son condenas y los acusados se presumen inocentes.",
+  "source_urls": [
+    "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/",
+    "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715",
+    "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+  ],
+  "source_names": ["Fortune", "ABC News", "U.S. Department of Justice"],
+  "hashtags": ["#MATRIX24", "#Nvidia", "#China", "#ExportControls", "#AI"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Tres acusados de conspirar para enviar a China servidores con chips de IA de Nvidia, en un caso ligado a la firma Megaspeed de Singapur.",
+  "summary_en": "Three people charged with conspiring to send servers with Nvidia AI chips to China, in a case tied to Singapore-based Megaspeed.",
+  "highlight_es": "servidores con tecnología Nvidia",
+  "highlight_en": "Nvidia-powered servers",
+  "visual_label": "Chips de IA",
+  "image_prompt": "Rows of rack-mounted computer servers with glowing green status lights being loaded into shipping crates at a dim cargo warehouse, a container port visible through an open door at dusk, cinematic wide view",
+  "map": {
+    "focus": ["United States of America", "China"],
+    "marker": {"lat": 40.7128, "lon": -74.006, "label": "Nueva York"},
+    "labels": {"United States of America": "Estados Unidos", "China": "China"}
+  }
+}
