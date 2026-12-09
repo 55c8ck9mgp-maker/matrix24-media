@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-09T18:50:37Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261209-bank-of-canada-raises-rate-to-2-75",
+  "category": "Economy",
+  "headline": "Bank of Canada raises its key interest rate to 2.75%, its second hike in a row",
+  "headline_es": "El Banco de Canadá sube su tasa de interés clave al 2,75%, segunda alza seguida",
+  "caption_en": "The Bank of Canada raised its policy rate by 25 basis points to 2.75% on Wednesday, its second consecutive increase. Inflation reached 3.1% in October, above the bank's 1% to 3% target range, driven mainly by energy costs. The bank said higher producer and import prices are expected to push consumer prices up further.",
+  "caption_es": "El Banco de Canadá subió el miércoles su tasa de referencia en 25 puntos básicos, hasta el 2,75%, su segundo aumento consecutivo. La inflación llegó al 3,1% en octubre, por encima del rango meta del 1% al 3%, impulsada sobre todo por los costos de la energía. El banco indicó que el alza de los precios al productor y de importación presionará aún más los precios al consumidor.",
+  "summary_es": "La inflación llegó al 3,1% en octubre, por encima del rango meta del 1% al 3%, sobre todo por la energía.",
+  "summary_en": "Inflation hit 3.1% in October, above the 1%-3% target range, mainly because of energy costs.",
+  "highlight_es": "2,75%",
+  "highlight_en": "2.75%",
+  "visual_label": "Tasas Canadá",
+  "image_prompt": "Modern central bank building with stone columns on a cold winter day, snow on the steps, city street in front, wide cinematic view, no text",
+  "map": {
+    "focus": [
+      "Canada"
+    ],
+    "marker": {
+      "lat": 45.4215,
+      "lon": -75.6972,
+      "label": "Ottawa"
+    },
+    "labels": {
+      "Canada": "Canadá"
+    }
+  },
+  "source_urls": [
+    "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/",
+    "https://www.cp24.com/news/money/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/"
+  ],
+  "source_names": [
+    "Reuters (via BNN Bloomberg)",
+    "The Canadian Press (via CP24)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Canadá",
+    "#TasasDeInterés",
+    "#Economía"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-09T18:50:37Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261209-colombia-bombing-kills-gulf-clan-members",
+  "category": "Colombia / Latin America",
+  "headline": "Colombian military bombing kills at least 10 alleged Gulf Clan members in Antioquia",
+  "headline_es": "Bombardeo militar en Colombia deja al menos 10 presuntos miembros del Clan del Golfo muertos",
+  "caption_en": "A Colombian military bombing killed at least 10 alleged members of the Gulf Clan armed group in the northern department of Antioquia. The strike hit the area between the municipalities of Ituango and Valdivia.",
+  "caption_es": "Un bombardeo militar en Colombia mató al menos a 10 presuntos miembros del grupo armado Clan del Golfo en el departamento de Antioquia, en el norte del país. El ataque golpeó la zona entre los municipios de Ituango y Valdivia.",
+  "summary_es": "El ataque golpeó la zona entre los municipios de Ituango y Valdivia, en el norte de Antioquia.",
+  "summary_en": "The strike hit the area between the municipalities of Ituango and Valdivia in northern Antioquia.",
+  "highlight_es": "Clan del Golfo",
+  "highlight_en": "Gulf Clan",
+  "visual_label": "Antioquia",
+  "image_prompt": "Dense green Andean mountains covered in jungle under low clouds, a river winding through a deep valley, aerial wide cinematic view, no people",
+  "map": {
+    "focus": [
+      "Colombia"
+    ],
+    "marker": {
+      "lat": 7.17,
+      "lon": -75.76,
+      "label": "Ituango"
+    },
+    "labels": {
+      "Colombia": "Colombia"
+    }
+  },
+  "source_urls": [
+    "https://ca.news.yahoo.com/military-bombing-kills-least-10-181337692.html",
+    "https://www.democrata.es/en/international/extension-at-least-ten-gulf-clan-members-die-in-an-army-bombing-in-northern-colombia/"
+  ],
+  "source_names": [
+    "Reuters (via Yahoo News)",
+    "Demócrata"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Colombia",
+    "#Antioquia",
+    "#ClanDelGolfo"
+  ]
+}

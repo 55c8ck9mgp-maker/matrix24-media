@@ -1,0 +1,37 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-09T18:50:37Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261209-christian-eriksen-retires-at-34",
+  "category": "Sports",
+  "headline": "Denmark's Christian Eriksen retires from football at 34",
+  "headline_es": "El danés Christian Eriksen se retira del fútbol a los 34 años",
+  "caption_en": "Christian Eriksen announced his retirement from professional football at 34, saying the decision was entirely his own. The Danish midfielder played for Tottenham, Inter Milan, Brentford and Manchester United and ended his club career at Germany's Wolfsburg. He suffered two on-pitch collapses while playing for Denmark, the first in 2021.",
+  "caption_es": "Christian Eriksen anunció su retiro del fútbol profesional a los 34 años y afirmó que la decisión fue enteramente suya. El mediocampista danés jugó en el Tottenham, el Inter de Milán, el Brentford y el Manchester United, y cerró su carrera de clubes en el Wolfsburgo alemán. Sufrió dos desmayos en el campo jugando con Dinamarca, el primero en 2021.",
+  "summary_es": "Jugó en Tottenham, Inter, Brentford y Manchester United, y cerró su carrera en el Wolfsburgo.",
+  "summary_en": "He played for Tottenham, Inter, Brentford and Manchester United, finishing at Wolfsburg.",
+  "highlight_es": "Christian Eriksen",
+  "highlight_en": "Christian Eriksen",
+  "visual_label": "Retiro",
+  "image_prompt": "Empty football stadium at dusk with floodlights on, a single pair of football boots resting on the grass near the centre circle, wide cinematic view, no text or logos",
+  "source_urls": [
+    "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
+    "https://www.tottenhamhotspur.com/news/1270563/christian-eriksen-announces-retirement",
+    "https://sports.yahoo.com/soccer/articles/christian-eriksen-retires-six-months-155603508.html"
+  ],
+  "source_names": [
+    "ESPN",
+    "Tottenham Hotspur",
+    "All Out Soccer (via Yahoo Sports)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Eriksen",
+    "#Fútbol",
+    "#Dinamarca"
+  ]
+}
