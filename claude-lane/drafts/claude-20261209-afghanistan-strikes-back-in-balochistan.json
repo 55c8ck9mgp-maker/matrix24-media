@@ -1,0 +1,45 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-09T12:51:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261209-afghanistan-strikes-back-in-balochistan",
+  "category": "Security / Geopolitics",
+  "headline": "Afghanistan says retaliatory strikes in Pakistan's Balochistan killed or wounded 24",
+  "headline_es": "Afganistán dice que sus ataques en Baluchistán, Pakistán, dejaron 24 bajas",
+  "caption_en": "Afghanistan's defence ministry said its forces struck intelligence and military sites in Pakistan's Balochistan province overnight, in retaliation for Pakistani air strikes on Monday night. It said preliminary reports showed 24 Pakistani officers killed or wounded. Pakistan's military did not immediately respond, and the claims could not be independently verified.",
+  "caption_es": "El Ministerio de Defensa de Afganistán afirmó que sus fuerzas atacaron durante la noche instalaciones militares y de inteligencia en la provincia paquistaní de Baluchistán, en represalia por bombardeos de Pakistán el lunes por la noche. Según informes preliminares, 24 oficiales paquistaníes murieron o resultaron heridos. El Ejército de Pakistán no respondió de inmediato y las cifras no pudieron verificarse de forma independiente.",
+  "summary_es": "Pakistán había bombardeado Afganistán tras el ataque contra la mina Reko Diq, que dejó ocho muertos, entre ellos tres extranjeros.",
+  "summary_en": "Pakistan had struck Afghanistan after an attack on the Reko Diq mine that killed eight people, including three foreigners.",
+  "highlight_es": "Baluchistán",
+  "highlight_en": "Balochistan",
+  "visual_label": "Baluchistán",
+  "image_prompt": "Rugged arid mountain border region at dusk with a lone military watchtower and dust in the air, wide cinematic view",
+  "map": {
+    "focus": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "labels": {
+      "Afghanistan": "Afganistán",
+      "Pakistan": "Pakistán"
+    }
+  },
+  "source_urls": [
+    "https://www.al-monitor.com/originals/2026/12/afghanistan-says-retaliatory-strikes-pakistan-intelligence-site-killed-or-wounded",
+    "https://www.malaymail.com/news/world/2026/12/09/afghanistan-launches-retaliatory-strikes-on-pakistans-balochistan-claims-24-killed-or-wounded/246502"
+  ],
+  "source_names": [
+    "Al-Monitor (Reuters)",
+    "Malay Mail (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Afganistán",
+    "#Pakistán",
+    "#Baluchistán"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-09T12:51:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261209-macron-announces-eight-new-nuclear-reactors",
+  "category": "Economy",
+  "headline": "Macron announces eight new nuclear reactors at four sites across France",
+  "headline_es": "Macron anuncia ocho nuevos reactores nucleares en cuatro sitios de Francia",
+  "caption_en": "French President Emmanuel Macron said on Tuesday that France will build eight more nuclear reactors at four sites, on top of six already planned by state utility EDF. He also asked EDF to examine a further six reactors by 2030. Nuclear power supplies roughly 70% of French electricity, though critics point to high upfront costs.",
+  "caption_es": "El presidente francés, Emmanuel Macron, anunció el martes que Francia construirá ocho reactores nucleares más en cuatro emplazamientos, además de los seis ya previstos por la eléctrica estatal EDF. También pidió a EDF estudiar otros seis reactores para 2030. La energía nuclear aporta cerca del 70% de la electricidad francesa, aunque los críticos señalan sus altos costos iniciales.",
+  "summary_es": "Francia tiene 57 reactores en funcionamiento. Los seis primeros nuevos reactores de EDF están previstos a partir de 2038.",
+  "summary_en": "France operates 57 reactors. EDF plans to start building its first six new reactors from 2038 onwards.",
+  "highlight_es": "ocho nuevos reactores",
+  "highlight_en": "eight new nuclear reactors",
+  "visual_label": "Nuclear",
+  "image_prompt": "Nuclear power plant cooling towers releasing white steam beside a calm river at sunrise, green countryside, wide cinematic view",
+  "map": {
+    "focus": [
+      "France"
+    ],
+    "labels": {
+      "France": "Francia"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion",
+    "https://www.thestar.com.my/news/world/2026/12/08/macron-announces-eight-more-french-nuclear-reactors-despite-cost-climate-concerns"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "The Star (Reuters)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Francia",
+    "#EnergíaNuclear",
+    "#Macron"
+  ]
+}

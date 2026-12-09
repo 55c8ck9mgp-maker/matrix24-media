@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-09T12:51:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261209-afd-takes-power-in-saxony-anhalt",
+  "category": "World",
+  "headline": "Far-right AfD takes power in a German state for the first time as Siegmund elected premier",
+  "headline_es": "La ultraderecha AfD gobierna por primera vez un estado alemán con Siegmund al frente",
+  "caption_en": "Ulrich Siegmund of the far-right AfD was elected premier of the eastern German state of Saxony-Anhalt on Tuesday, winning 44 of 83 votes in a secret ballot. It is the first time the party will lead a state government. Chancellor Friedrich Merz called it a turning point for Germany, and protesters gathered in Magdeburg.",
+  "caption_es": "Ulrich Siegmund, de la ultraderechista AfD, fue elegido el martes jefe de gobierno del estado alemán oriental de Sajonia-Anhalt, con 44 de 83 votos en votación secreta. Es la primera vez que el partido dirigirá un gobierno regional. El canciller Friedrich Merz lo calificó de punto de inflexión para Alemania, y hubo protestas en Magdeburgo.",
+  "summary_es": "Siegmund obtuvo cinco votos más que los escaños de la AfD, en votación secreta. La AfD ganó las elecciones regionales de septiembre sin mayoría absoluta.",
+  "summary_en": "Siegmund won five more votes than the AfD holds seats, in a secret ballot. The AfD won September's state election but fell short of a majority.",
+  "highlight_es": "AfD",
+  "highlight_en": "AfD",
+  "visual_label": "Sajonia-Anhalt",
+  "image_prompt": "Empty modern parliament chamber with rows of blue seats and a wooden lectern under soft overhead light, wide cinematic view",
+  "map": {
+    "focus": [
+      "Germany"
+    ],
+    "marker": {
+      "lat": 52.13,
+      "lon": 11.63,
+      "label": "Magdeburgo"
+    },
+    "labels": {
+      "Germany": "Alemania"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+    "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "RTÉ"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Alemania",
+    "#AfD",
+    "#SajoniaAnhalt"
+  ]
+}
