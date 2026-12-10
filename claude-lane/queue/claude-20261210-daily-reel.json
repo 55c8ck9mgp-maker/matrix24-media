@@ -1,0 +1,73 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261210-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-10T05:00:58.139Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-10",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-10",
+  "caption_es": "Resumen del día:\n1️⃣ Afganistán dice que sus ataques en Baluchistán, Pakistán, dejaron 24 bajas\n2️⃣ RSF: 35 periodistas asesinados en 2026, la cifra más baja en 20 años\n3️⃣ El Banco Central de Brasil mantiene la tasa Selic en 13,75% por segunda vez seguida\n4️⃣ Bombardeo militar en Colombia deja al menos 10 presuntos miembros del Clan del Golfo muertos",
+  "caption_en": "Today's summary:\n1️⃣ Afghanistan says retaliatory strikes in Pakistan's Balochistan killed or wounded 24\n2️⃣ RSF: 35 journalists killed in 2026, the lowest toll in 20 years\n3️⃣ Brazil's central bank holds Selic rate at 13.75% for a second straight meeting\n4️⃣ Colombian military bombing kills at least 10 alleged Gulf Clan members in Antioquia",
+  "source_urls": [
+    "https://www.al-monitor.com/originals/2026/12/afghanistan-says-retaliatory-strikes-pakistan-intelligence-site-killed-or-wounded",
+    "https://www.malaymail.com/news/world/2026/12/09/afghanistan-launches-retaliatory-strikes-on-pakistans-balochistan-claims-24-killed-or-wounded/246502",
+    "https://www.yahoo.com/news/articles/deadly-attacks-journalists-fall-worldwide-050256098.html",
+    "https://www.lessentiel.lu/fr/story/en-2026-quels-sont-les-pays-les-plus-dangereux-pour-les-journalistes-103681918",
+    "https://kfgo.com/2026/12/09/brazil-holds-rates-steady-again-keeps-cautious-tone/",
+    "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
+    "https://ca.news.yahoo.com/military-bombing-kills-least-10-181337692.html",
+    "https://www.democrata.es/en/international/extension-at-least-ten-gulf-clan-members-die-in-an-army-bombing-in-northern-colombia/"
+  ],
+  "source_names": [
+    "Al-Monitor (Reuters)",
+    "Malay Mail (AFP)",
+    "Reuters (via Yahoo News)",
+    "L'essentiel (AFP)",
+    "Reuters (via KFGO)",
+    "Suno Notícias",
+    "Demócrata"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Afganistán",
+    "#Pakistán",
+    "#Baluchistán",
+    "#RSF",
+    "#LibertadDePrensa",
+    "#México",
+    "#Brasil",
+    "#Selic",
+    "#Economia",
+    "#Copom",
+    "#Colombia",
+    "#Antioquia"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261210-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261210-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261209-afghanistan-strikes-back-in-balochistan",
+      "claude-20261209-rsf-journalist-killings-hit-20-year-low",
+      "claude-20261210-brazil-holds-selic-at-13-75",
+      "claude-20261209-colombia-bombing-kills-gulf-clan-members"
+    ],
+    "total_seconds": 68
+  },
+  "publish_attempt_id": "0d27dde1-bb1c-4d0d-9e72-53cf6c588617",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-10T05:02:08.004Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-10T05:02:08.004Z",
+      "event": "reserved",
+      "publish_attempt_id": "0d27dde1-bb1c-4d0d-9e72-53cf6c588617"
+    }
+  ],
+  "reserved_at": "2026-12-10T05:02:08.004Z"
+}
