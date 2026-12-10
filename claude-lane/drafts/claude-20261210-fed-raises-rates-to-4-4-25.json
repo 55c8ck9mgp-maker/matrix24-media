@@ -1,0 +1,29 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261210-fed-raises-rates-to-4-4-25",
+  "status": "draft",
+  "created_at": "2026-12-10T00:55:14Z",
+  "category": "Economy",
+  "headline": "US Federal Reserve raises rates by a quarter point to 4%-4.25%, its second hike of 2026",
+  "headline_es": "La Reserva Federal de EE.UU. sube los tipos un cuarto de punto, al 4%-4,25%",
+  "caption_en": "The US Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 4% to 4.25% at its final meeting of 2026. Policymakers voted 12-0 for the move, the Fed's second hike this year after September. The decision came despite President Donald Trump's public calls for lower rates.",
+  "caption_es": "La Reserva Federal de EE.UU. subió su tasa de interés de referencia 25 puntos básicos, a un rango objetivo de entre el 4% y el 4,25%, en su última reunión de 2026. Los responsables votaron 12 a 0 a favor, la segunda subida del año tras la de septiembre. La decisión llega pese a los llamados públicos del presidente Donald Trump a bajar los tipos.",
+  "source_urls": [
+    "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+    "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+    "https://finance.yahoo.com/economy/policy/articles/fed-hikes-interest-rates-second-190734441.html"
+  ],
+  "source_names": ["Al Jazeera", "Fox Business", "NorthJersey.com via Yahoo Finance"],
+  "hashtags": ["#MATRIX24", "#FederalReserve", "#Economia", "#InterestRates", "#Fed"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La Fed subió los tipos 25 puntos básicos, al 4%-4,25%, por unanimidad (12-0). Es su segunda subida de 2026, pese a la presión de Trump para bajarlos.",
+  "summary_en": "The Fed lifted rates 25 basis points to 4%-4.25% in a 12-0 vote, its second hike of 2026, despite Trump's calls for cuts.",
+  "highlight_es": "Reserva Federal",
+  "highlight_en": "raises rates",
+  "visual_label": "Fed",
+  "image_prompt": "Neoclassical central bank building with stone columns at dusk, a rising line chart glowing faintly in the sky above, wide cinematic view, muted blue and gold tones",
+  "map": {"focus": ["United States of America"], "marker": {"lat": 38.8929, "lon": -77.0459, "label": "Washington"}, "labels": {"United States of America": "Estados Unidos"}}
+}
