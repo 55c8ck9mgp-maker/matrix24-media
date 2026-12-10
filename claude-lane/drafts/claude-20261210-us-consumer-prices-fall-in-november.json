@@ -1,0 +1,44 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261210-us-consumer-prices-fall-in-november",
+  "status": "draft",
+  "created_at": "2026-12-10T18:54:49Z",
+  "category": "Economy",
+  "headline": "US consumer prices fall 0.1% in November as gasoline drops; annual inflation at 3.7%",
+  "headline_es": "Los precios al consumidor en EE.UU. bajan un 0,1% en noviembre; la inflación anual, en 3,7%",
+  "caption_en": "US consumer prices fell 0.1% in November from October, pulled down by a sharp drop in gasoline, leaving annual inflation at 3.7%, in line with forecasts. Core inflation, which excludes food and energy, rose to 2.9% from a year earlier. The report came a day after the Federal Reserve raised rates to a 4%-4.25% range and signaled more hikes in 2027.",
+  "caption_es": "Los precios al consumidor en EE.UU. bajaron un 0,1% en noviembre respecto a octubre, arrastrados por una fuerte caída de la gasolina, y la inflación anual quedó en el 3,7%, en línea con lo previsto. La inflación subyacente, que excluye alimentos y energía, subió al 2,9% interanual. El dato llegó un día después de que la Reserva Federal elevara los tipos al rango del 4%-4,25% y anticipara más subidas en 2027.",
+  "source_urls": [
+    "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+    "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+  ],
+  "source_names": [
+    "CBS News",
+    "CoinDesk"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Inflation",
+    "#Inflacion",
+    "#Economia",
+    "#CPI"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El IPC de EE.UU. cayó un 0,1% mensual por el abaratamiento de la gasolina; la tasa anual quedó en 3,7% y la subyacente subió al 2,9%.",
+  "summary_en": "US CPI fell 0.1% on the month as gasoline got cheaper; annual inflation stood at 3.7% and core rose to 2.9%.",
+  "highlight_es": "inflación anual",
+  "highlight_en": "annual inflation",
+  "visual_label": "IPC EE.UU.",
+  "image_prompt": "Supermarket aisle with shopping cart beside a gas station price sign at dusk, a downward-sloping line chart glowing faintly in the sky, wide cinematic view, muted tones",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  }
+}

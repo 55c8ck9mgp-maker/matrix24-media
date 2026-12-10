@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261210-navi-pillay-receives-nobel-peace-prize",
+  "status": "draft",
+  "created_at": "2026-12-10T18:54:49Z",
+  "category": "World",
+  "headline": "Navi Pillay receives Nobel Peace Prize in Oslo, calls US and Russian attacks on ICC disgraceful",
+  "headline_es": "Navi Pillay recibe el Nobel de la Paz en Oslo y califica de vergonzosos los ataques a la CPI",
+  "caption_en": "South African jurist Navi Pillay, 85, received the 2026 Nobel Peace Prize at Oslo City Hall on Thursday, honored for her efforts to promote peace and international law. In her Nobel lecture she called US sanctions on the International Criminal Court and Russia's in-absentia convictions of ICC judges 'disgraceful'.",
+  "caption_es": "La jurista sudafricana Navi Pillay, de 85 años, recibió el jueves el Premio Nobel de la Paz 2026 en el Ayuntamiento de Oslo, distinguida por sus esfuerzos para promover la paz y el derecho internacional. En su conferencia Nobel calificó de 'vergonzosas' las sanciones de EE.UU. contra la Corte Penal Internacional y las condenas en ausencia de jueces de la CPI dictadas por Rusia.",
+  "source_urls": [
+    "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+    "https://m.thewire.in/article/world/disgraceful-nobel-laureate-navi-pillay-slams-us-russia-over-attacks-on-icc",
+    "https://www.democracynow.org/2026/12/10/nobel_peace_prize_navi_pillay"
+  ],
+  "source_names": [
+    "Euronews",
+    "The Wire (AP)",
+    "Democracy Now!"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#NobelPeacePrize",
+    "#NaviPillay",
+    "#DerechoInternacional",
+    "#ICC"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La jurista sudafricana, de 85 años, recibió el Nobel de la Paz en Oslo y criticó con dureza las sanciones de EE.UU. y las condenas rusas contra jueces de la Corte Penal Internacional.",
+  "summary_en": "The 85-year-old South African jurist accepted the Peace Prize in Oslo and condemned US sanctions and Russian convictions targeting International Criminal Court judges.",
+  "highlight_es": "Nobel de la Paz",
+  "highlight_en": "Nobel Peace Prize",
+  "visual_label": "Nobel Paz",
+  "image_prompt": "Grand city hall ceremony hall with tall murals, an empty lectern with a gold medal and a diploma folder resting on a table, soft warm lighting, wide cinematic view, no people",
+  "map": {
+    "focus": [
+      "Norway"
+    ],
+    "marker": {
+      "lat": 59.9117,
+      "lon": 10.7341,
+      "label": "Oslo"
+    },
+    "labels": {
+      "Norway": "Noruega"
+    }
+  }
+}
