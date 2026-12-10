@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T12:56:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-putin-vows-kaliningrad-military-boost",
+  "category": "Security / Geopolitics",
+  "headline": "Putin says Russia will deploy new military assets to Kaliningrad at year-end news conference",
+  "headline_es": "Putin anuncia que Rusia desplegará nuevos medios militares en Kaliningrado",
+  "caption_en": "At his annual year-end news conference and call-in show in Moscow, Vladimir Putin said Russia will strengthen its military presence in the Baltic exclave of Kaliningrad, which borders Poland and Lithuania, to deter any attempt to annex it. He claimed Russian forces gained about 8,000 square kilometres in Ukraine this year, but gave no date for the end of the war.",
+  "caption_es": "En su rueda de prensa anual de fin de año y programa de preguntas en Moscú, Vladímir Putin dijo que Rusia reforzará su presencia militar en el enclave báltico de Kaliningrado, que limita con Polonia y Lituania, para disuadir cualquier intento de anexionarlo. Afirmó que las fuerzas rusas ganaron unos 8.000 kilómetros cuadrados en Ucrania este año, pero no dio fecha para el fin de la guerra.",
+  "summary_es": "El enclave limita con Polonia y Lituania. Putin afirmó avances de unos 8.000 km² en Ucrania este año, sin fecha para el fin de la guerra.",
+  "summary_en": "The exclave borders Poland and Lithuania. Putin claimed gains of about 8,000 sq km in Ukraine this year but gave no end date for the war.",
+  "highlight_es": "Kaliningrado",
+  "highlight_en": "Kaliningrad",
+  "visual_label": "Kaliningrado",
+  "image_prompt": "Coastal Baltic port at dusk with grey naval vessels moored at a pier, radar towers and air-defense launchers silhouetted on a low hill, overcast cold sky, wide cinematic view",
+  "map": {
+    "focus": [
+      "Russia"
+    ],
+    "marker": {
+      "lat": 54.71,
+      "lon": 20.51,
+      "label": "Kaliningrado"
+    },
+    "labels": {
+      "Russia": "Rusia"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
+    "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "The Moscow Times"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Rusia",
+    "#Kaliningrado",
+    "#Ucrania"
+  ]
+}

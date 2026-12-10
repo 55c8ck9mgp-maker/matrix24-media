@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T12:56:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-maldives-declares-emergency-over-cyclone-kaani",
+  "category": "Climate",
+  "headline": "Maldives declares national emergency as Cyclone Kaani nears, the first to cross it since 1878",
+  "headline_es": "Maldivas declara emergencia nacional ante el ciclón Kaani, el primero que la cruza desde 1878",
+  "caption_en": "The Maldives shut schools and halted diving, excursions and water sports as Cyclone Kaani approached, with the storm expected to cross the country by Friday. The weather service says no cyclone has crossed directly over the island nation since 1878. President Mohamed Muizzu declared a state of national emergency on Thursday.",
+  "caption_es": "Maldivas cerró escuelas y suspendió el buceo, las excursiones y los deportes acuáticos ante la llegada del ciclón Kaani, que se espera cruce el país a más tardar el viernes. El servicio meteorológico indica que ningún ciclón ha cruzado directamente el país insular desde 1878. El presidente Mohamed Muizzu declaró el jueves el estado de emergencia nacional.",
+  "summary_es": "Escuelas cerradas y deportes acuáticos suspendidos. Se espera que Kaani cruce el archipiélago a más tardar el viernes.",
+  "summary_en": "Schools are closed and water sports halted. Kaani is expected to cross the archipelago by Friday.",
+  "highlight_es": "emergencia nacional",
+  "highlight_en": "national emergency",
+  "visual_label": "Ciclón Kaani",
+  "image_prompt": "Small tropical coral island with palm trees bending in strong wind, dark spiralling storm clouds over a rough turquoise ocean, empty beach, wide cinematic view",
+  "map": {
+    "focus": [
+      "Maldives"
+    ],
+    "marker": {
+      "lat": 4.18,
+      "lon": 73.51,
+      "label": "Malé"
+    },
+    "labels": {
+      "Maldives": "Maldivas"
+    }
+  },
+  "source_urls": [
+    "https://maldivesindependent.com/environment/cyclone-kaani-what-to-expect-on-friday-and-how-to-prepare-545b",
+    "https://iol.co.za/news/world/2026-12-10-maldives-readies-for-first-cyclone-in-nearly-150-years/"
+  ],
+  "source_names": [
+    "Maldives Independent",
+    "AFP (via IOL)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Maldivas",
+    "#Kaani",
+    "#Ciclón"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T12:56:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-nab-outage-caused-by-cyberattack",
+  "category": "Technology",
+  "headline": "Australia's NAB blames cyberattack for outage as hacks also hit Woolworths and Australia Post",
+  "headline_es": "El banco australiano NAB atribuye su caída a un ciberataque en una semana de hackeos",
+  "caption_en": "National Australia Bank said a distributed denial-of-service (DDoS) attack caused Wednesday's outage of its online services, adding there is no evidence customer data was compromised. The attack comes as Woolworths and Australia Post have also been hit by cyber incidents.",
+  "caption_es": "National Australia Bank (NAB) dijo que un ataque de denegación de servicio distribuido (DDoS) causó la caída de sus servicios en línea el miércoles, y añadió que no hay pruebas de que se comprometieran datos de clientes. El ataque llega mientras Woolworths y Australia Post también han sufrido incidentes cibernéticos.",
+  "summary_es": "NAB dice que no hay pruebas de robo de datos de clientes. Woolworths y Australia Post también sufrieron incidentes.",
+  "summary_en": "NAB says there is no evidence customer data was compromised. Woolworths and Australia Post were also hit.",
+  "highlight_es": "ciberataque",
+  "highlight_en": "cyberattack",
+  "visual_label": "DDoS",
+  "image_prompt": "Dark server room with rows of racks glowing red warning lights, streams of abstract digital data lines converging on a padlock symbol, no text, cinematic",
+  "map": {
+    "focus": [
+      "Australia"
+    ],
+    "marker": {
+      "lat": -37.81,
+      "lon": 144.96,
+      "label": "Melbourne"
+    },
+    "labels": {
+      "Australia": "Australia"
+    }
+  },
+  "source_urls": [
+    "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+    "https://www.forbes.com.au/news/innovation/nab-outages-no-data-breach-ddos-attack/"
+  ],
+  "source_names": [
+    "ABC News (Australia)",
+    "Forbes Australia"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Australia",
+    "#Ciberseguridad",
+    "#NAB"
+  ]
+}
