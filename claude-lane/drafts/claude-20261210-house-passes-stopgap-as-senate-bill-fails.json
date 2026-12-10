@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T06:55:54Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-house-passes-stopgap-as-senate-bill-fails",
+  "category": "World",
+  "headline": "US House passes stopgap to avert shutdown as Senate funding package fails 45-50",
+  "headline_es": "La Cámara de EE.UU. aprueba un plan para evitar el cierre y el Senado rechaza su paquete 45-50",
+  "caption_en": "The US House voted 344-74 for a stopgap bill extending government funding through March 19, while a procedural vote on the Senate's broader year-end package failed 45-50. Current funding expires on Friday, December 11, raising the risk of a government shutdown.",
+  "caption_es": "La Cámara de Representantes de EE.UU. aprobó por 344 votos contra 74 un proyecto provisional que extiende la financiación del gobierno hasta el 19 de marzo, mientras que una votación de procedimiento sobre el paquete más amplio del Senado fracasó por 45 a 50. La financiación actual vence el viernes 11 de diciembre, lo que eleva el riesgo de un cierre del gobierno.",
+  "summary_es": "La financiación actual vence el viernes 11 de diciembre. El plan de la Cámara la extiende hasta el 19 de marzo.",
+  "summary_en": "Current funding expires Friday, December 11. The House bill extends it through March 19.",
+  "highlight_es": "evitar el cierre",
+  "highlight_en": "avert shutdown",
+  "visual_label": "Capitolio",
+  "image_prompt": "Domed government capitol building at dusk under a dramatic cloudy sky, empty plaza and steps in front, wide cinematic view, no people, no flags",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 38.89,
+      "lon": -77.01,
+      "label": "Washington"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+    "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+  ],
+  "source_names": [
+    "Reuters (via Yahoo News)",
+    "The Fiscal Times"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#USA",
+    "#Shutdown",
+    "#Congress"
+  ]
+}

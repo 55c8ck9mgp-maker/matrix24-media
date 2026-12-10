@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T06:55:54Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-storm-kills-11-in-paraguay",
+  "category": "Colombia / Latin America",
+  "headline": "Violent storm kills at least 11 in Paraguay and knocks out power across Asunción",
+  "headline_es": "Violenta tormenta deja al menos 11 muertos en Paraguay y apaga gran parte de Asunción",
+  "caption_en": "A violent overnight storm with winds above 100 km/h killed at least 11 people in Paraguay, with deaths in Asunción and the Central and Cordillera departments. About 80% of the Asunción metropolitan area lost power, and the outages disrupted drinking water supplies.",
+  "caption_es": "Una violenta tormenta nocturna con vientos de más de 100 km/h mató al menos a 11 personas en Paraguay, con víctimas en Asunción y en los departamentos Central y Cordillera. Cerca del 80 % del área metropolitana de Asunción se quedó sin electricidad, y los cortes afectaron el suministro de agua potable.",
+  "summary_es": "Hubo víctimas en Asunción, Central y Cordillera. Cerca del 80 % del área metropolitana quedó sin luz y se afectó el agua potable.",
+  "summary_en": "Deaths were reported in Asunción, Central and Cordillera. About 80% of the metro area lost power and drinking water was disrupted.",
+  "highlight_es": "11 muertos",
+  "highlight_en": "kills at least 11",
+  "visual_label": "Asunción",
+  "image_prompt": "Fallen tree branches and downed power lines across a wet empty city street at dusk under dark storm clouds, rain puddles, no people, wide view",
+  "map": {
+    "focus": [
+      "Paraguay"
+    ],
+    "marker": {
+      "lat": -25.28,
+      "lon": -57.63,
+      "label": "Asunción"
+    },
+    "labels": {
+      "Paraguay": "Paraguay"
+    }
+  },
+  "source_urls": [
+    "https://www.deccanherald.com/world/rest-of-world/storm-kills-11-in-paraguay-leaves-thousands-without-power-water-4248469",
+    "https://www.euronews.com/2026/12/09/violent-storm-kills-at-least-11-as-winds-wreak-havoc-across-paraguay"
+  ],
+  "source_names": [
+    "Reuters (via Deccan Herald)",
+    "Euronews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Paraguay",
+    "#Asunción",
+    "#Tormenta"
+  ]
+}

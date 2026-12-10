@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T06:55:54Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-real-madrid-beat-arsenal-4-2",
+  "category": "Sports",
+  "headline": "Mbappé scores twice as Real Madrid beat Arsenal 4-2 in the Champions League",
+  "headline_es": "Mbappé marca dos goles y el Real Madrid vence 4-2 al Arsenal en la Champions",
+  "caption_en": "Kylian Mbappé scored twice as Real Madrid won 4-2 at Arsenal's Emirates Stadium, with Yan Diomande and Jude Bellingham also scoring; Martin Ødegaard and Viktor Gyökeres replied for Arsenal. Mbappé broke Lionel Messi's record for Champions League goals before age 28, and Madrid have won all six league-phase games.",
+  "caption_es": "Kylian Mbappé marcó dos goles en la victoria 4-2 del Real Madrid en el Emirates Stadium del Arsenal, con tantos también de Yan Diomande y Jude Bellingham; Martin Ødegaard y Viktor Gyökeres anotaron para el Arsenal. Mbappé superó el récord de Lionel Messi de goles en la Champions antes de los 28 años, y el Madrid ganó sus seis partidos de la fase liga.",
+  "summary_es": "Mbappé superó el récord de Messi de goles en la Champions antes de los 28 años. El Madrid suma seis victorias en seis partidos.",
+  "summary_en": "Mbappé broke Messi's record for Champions League goals before 28. Madrid have won all six league-phase games.",
+  "highlight_es": "Real Madrid",
+  "highlight_en": "Real Madrid",
+  "visual_label": "Champions",
+  "image_prompt": "Floodlit football stadium at night seen from high in the stands, green pitch glowing, ball resting near the goal line, wide cinematic view, no identifiable people",
+  "map": {
+    "focus": [
+      "United Kingdom"
+    ],
+    "marker": {
+      "lat": 51.555,
+      "lon": -0.108,
+      "label": "Londres"
+    },
+    "labels": {
+      "United Kingdom": "Reino Unido"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal",
+    "https://www.sportsmole.co.uk/football/arsenal/champions-league/result/kylian-mbappe-stars-in-thriller-as-real-madrid-beat-arsenal-4-2_610849.html"
+  ],
+  "source_names": [
+    "Al Jazeera (AP)",
+    "Sports Mole"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ChampionsLeague",
+    "#RealMadrid",
+    "#Mbappé"
+  ]
+}

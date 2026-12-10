@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T06:55:54Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-november-first-month-above-2c",
+  "category": "Climate",
+  "headline": "November 2026 becomes the first month on record to exceed 2°C above pre-industrial levels",
+  "headline_es": "Noviembre de 2026, primer mes registrado que supera los 2 °C sobre la era preindustrial",
+  "caption_en": "November 2026 averaged 2.05°C above pre-industrial levels, the first month on record to pass the 2°C mark, according to the EU's Copernicus Climate Change Service. Scientists link the record to long-term human-caused warming combined with an exceptionally strong El Niño.",
+  "caption_es": "Noviembre de 2026 registró una temperatura media 2,05 °C superior a la de la era preindustrial, el primer mes del que se tiene registro que supera la marca de 2 °C, según el Servicio de Cambio Climático Copernicus de la UE. Los científicos vinculan el récord al calentamiento de origen humano sumado a un El Niño excepcionalmente fuerte.",
+  "summary_es": "La media del mes fue 2,05 °C superior a la preindustrial, según Copernicus. Los científicos lo atribuyen al calentamiento humano y a un El Niño muy fuerte.",
+  "summary_en": "The month averaged 2.05°C above pre-industrial levels, Copernicus said, driven by human-caused warming and a very strong El Niño.",
+  "highlight_es": "supera los 2 °C",
+  "highlight_en": "exceed 2°C",
+  "visual_label": "+2,05 °C",
+  "image_prompt": "Globe seen from space glowing with warm orange and red heat tones over the oceans, sun on the horizon, scientific visualization style, wide cinematic view",
+  "source_urls": [
+    "https://www.eco-business.com/news/november-becomes-first-month-to-exceed-2c-above-pre-industrial-levels-copernicus/",
+    "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/"
+  ],
+  "source_names": [
+    "Eco-Business",
+    "Engadget"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Climate",
+    "#Copernicus",
+    "#ElNiño"
+  ]
+}

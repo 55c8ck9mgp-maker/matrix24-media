@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-10T06:55:54Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261210-eu-agrees-digital-euro-rules",
+  "category": "Economy",
+  "headline": "EU Council and Parliament reach deal on digital euro rules and cash protections",
+  "headline_es": "Consejo y Parlamento de la UE pactan las reglas del euro digital y la protección del efectivo",
+  "caption_en": "EU governments and the European Parliament reached a political agreement on the legal framework for a digital euro, usable online and offline, with basic services free for consumers. The ECB would set holding limits within a cap fixed by member states. A parallel rule bars businesses from refusing cash. The deal still needs formal adoption.",
+  "caption_es": "Los gobiernos de la UE y el Parlamento Europeo alcanzaron un acuerdo político sobre el marco legal del euro digital, utilizable en línea y sin conexión, con servicios básicos gratuitos para los consumidores. El BCE fijaría los límites de tenencia dentro de un tope establecido por los Estados miembros. Una norma paralela prohíbe a los comercios rechazar el efectivo. El acuerdo aún requiere adopción formal.",
+  "summary_es": "Funcionará en línea y sin conexión, con servicios básicos gratuitos. Los comercios no podrán rechazar el efectivo. Falta la adopción formal.",
+  "summary_en": "It will work online and offline with free basic services. Businesses may not refuse cash. Formal adoption is still pending.",
+  "highlight_es": "euro digital",
+  "highlight_en": "digital euro",
+  "visual_label": "Euro digital",
+  "image_prompt": "Euro banknotes and coins beside a smartphone showing an abstract payment screen with a glowing euro symbol, on a modern desk, soft blue lighting, close-up",
+  "map": {
+    "focus": [
+      "Belgium"
+    ],
+    "marker": {
+      "lat": 50.85,
+      "lon": 4.35,
+      "label": "Bruselas"
+    },
+    "labels": {
+      "Belgium": "Bélgica"
+    }
+  },
+  "source_urls": [
+    "https://www.timeslive.co.za/news/world/2026-12-10-eu-institutions-agree-on-legal-framework-for-digital-euro/",
+    "https://eualive.net/parliament-and-council-agree-on-digital-euro-rules-to-boost-sovereignty-privacy-and-stability/"
+  ],
+  "source_names": [
+    "Reuters (via TimesLIVE)",
+    "EUalive"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#DigitalEuro",
+    "#EuroDigital",
+    "#EU"
+  ]
+}
