@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T18:55:44Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-russian-strike-on-zaporizhzhia-bus-kills-20",
+  "category": "Security / Geopolitics",
+  "headline": "Russian strike on a bus in Zaporizhzhia kills 20 and wounds 11, including a child",
+  "headline_es": "Un ataque ruso contra un autobús en Zaporiyia mata a 20 personas y hiere a 11",
+  "caption_en": "A Russian attack on a bus in the Ukrainian city of Zaporizhzhia on Friday killed 20 people and wounded 11, including a child, regional head Mykhailo Semikin said. Five more people were killed in a separate strike on a minibus in the same city. President Volodymyr Zelenskyy called the bus attack absolutely insane.",
+  "caption_es": "Un ataque ruso contra un autobús en la ciudad ucraniana de Zaporiyia mató el viernes a 20 personas e hirió a 11, entre ellas un niño, según el jefe regional Mykhailo Semikin. Otras cinco personas murieron en un ataque distinto contra un minibús en la misma ciudad. El presidente Volodímir Zelenski calificó el ataque al autobús de absolutamente demencial.",
+  "summary_es": "El jefe regional Mykhailo Semikin informó de 20 muertos y 11 heridos. Otro ataque contra un minibús mató a cinco personas en la misma ciudad.",
+  "summary_en": "Regional head Mykhailo Semikin reported 20 dead and 11 wounded. A separate strike on a minibus killed five more in the same city.",
+  "highlight_es": "autobús en Zaporiyia",
+  "highlight_en": "bus in Zaporizhzhia",
+  "visual_label": "Zaporiyia",
+  "image_prompt": "Empty city bus stop on a wide boulevard in an eastern European industrial city on a cold grey winter day, bare trees, distant smoke in the sky, wide cinematic view, no people, no text or logos",
+  "map": {
+    "focus": ["Ukraine"],
+    "marker": {"lat": 47.838, "lon": 35.139, "label": "Zaporiyia"},
+    "labels": {"Ukraine": "Ucrania"}
+  },
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20",
+    "https://www.irishexaminer.com/world/arid-41949301.html",
+    "https://uk.news.yahoo.com/25-dead-bus-blasts-general-174013089.html"
+  ],
+  "source_names": ["PBS NewsHour (AP)", "Irish Examiner", "The Independent"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#Zaporizhzhia"]
+}

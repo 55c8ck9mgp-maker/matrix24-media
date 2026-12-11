@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T18:55:44Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-eu-envoys-agree-22nd-russia-sanctions-package",
+  "category": "Security / Geopolitics",
+  "headline": "EU ambassadors agree 22nd Russia sanctions package and extend sanctions for 36 months",
+  "headline_es": "Embajadores de la UE acuerdan el paquete 22 de sanciones contra Rusia",
+  "caption_en": "EU ambassadors agreed on Friday on a 22nd package of sanctions against Russia and on extending existing sanctions for 36 months instead of renewing them every year. The package covers more shadow fleet vessels, crypto transactions, visa restrictions, Russian participation in sporting events and new listings linked to the military industry. Foreign ministers are due to address it on Monday, December 14.",
+  "caption_es": "Los embajadores de la UE acordaron el viernes un paquete 22 de sanciones contra Rusia y prorrogar las sanciones vigentes durante 36 meses en lugar de renovarlas cada año. El paquete incluye más buques de la flota en la sombra, transacciones con criptoactivos, restricciones de visado, la participación rusa en eventos deportivos y nuevas listas vinculadas a la industria militar. Los ministros de Exteriores lo abordarán el lunes 14 de diciembre.",
+  "summary_es": "Incluye más buques de la flota en la sombra, criptoactivos, visados y deporte. Las sanciones vigentes se prorrogan 36 meses.",
+  "summary_en": "It targets more shadow fleet vessels, crypto, visas and sport. Existing sanctions are extended for 36 months.",
+  "highlight_es": "paquete 22 de sanciones",
+  "highlight_en": "22nd Russia sanctions package",
+  "visual_label": "Sanciones UE",
+  "image_prompt": "Modern glass conference building in Brussels at dusk, rows of empty chairs around a large round meeting table seen through the windows, oil tanker silhouette on a distant grey sea in a symbolic double exposure, wide cinematic view, no people, no text, logos or flags",
+  "source_urls": [
+    "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+    "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
+  ],
+  "source_names": ["The Kyiv Independent", "Eunews"],
+  "hashtags": ["#MATRIX24", "#UE", "#Rusia", "#Sanctions"]
+}

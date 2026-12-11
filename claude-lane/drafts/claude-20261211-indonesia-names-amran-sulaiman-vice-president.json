@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T18:55:44Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-indonesia-names-amran-sulaiman-vice-president",
+  "category": "World",
+  "headline": "Indonesian lawmakers pick Agriculture Minister Amran Sulaiman as new vice president",
+  "headline_es": "Indonesia elige al ministro de Agricultura Amran Sulaiman como nuevo vicepresidente",
+  "caption_en": "Indonesian lawmakers on Friday chose Agriculture Minister Andi Amran Sulaiman, a candidate put forward by President Prabowo Subianto, as the country's new vice president. He replaces Gibran Rakabuming Raka, son of former president Joko Widodo, who resigned on November 12 amid challenges over his educational credentials.",
+  "caption_es": "Los legisladores de Indonesia eligieron el viernes al ministro de Agricultura, Andi Amran Sulaiman, candidato propuesto por el presidente Prabowo Subianto, como nuevo vicepresidente del país. Sustituye a Gibran Rakabuming Raka, hijo del expresidente Joko Widodo, quien renunció el 12 de noviembre en medio de cuestionamientos sobre sus credenciales académicas.",
+  "summary_es": "Amran fue propuesto por el presidente Prabowo. Sustituye a Gibran Rakabuming Raka, que renunció el 12 de noviembre por dudas sobre sus estudios.",
+  "summary_en": "Prabowo put Amran forward. He replaces Gibran Rakabuming Raka, who resigned on November 12 over questions about his credentials.",
+  "highlight_es": "nuevo vicepresidente",
+  "highlight_en": "new vice president",
+  "visual_label": "Yakarta",
+  "image_prompt": "Large modern parliament complex with a green curved roof under a tropical sky in Jakarta, palm trees in the foreground, empty plaza, wide cinematic view, no people, no text, logos or flags",
+  "map": {
+    "focus": ["Indonesia"],
+    "marker": {"lat": -6.21, "lon": 106.8, "label": "Yakarta"},
+    "labels": {"Indonesia": "Indonesia"}
+  },
+  "source_urls": [
+    "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration",
+    "https://en.antaranews.com/news/449395/amran-sulaiman-set-to-be-inaugurated-as-indonesias-vice-president"
+  ],
+  "source_names": ["South China Morning Post (AP)", "ANTARA News"],
+  "hashtags": ["#MATRIX24", "#Indonesia", "#Prabowo"]
+}
