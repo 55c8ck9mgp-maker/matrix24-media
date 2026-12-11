@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T12:54:41Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-car-explosion-kills-four-in-central-kyiv",
+  "category": "Security / Geopolitics",
+  "headline": "Car explosion kills at least four people in central Kyiv; police investigating",
+  "headline_es": "Explosión de un coche mata al menos a cuatro personas en el centro de Kiev",
+  "caption_en": "A car exploded in central Kyiv on Friday, killing at least four people, Mayor Vitali Klitschko said. Ukrainian authorities say the circumstances of the blast are under investigation, and no cause or suspects have been named so far.",
+  "caption_es": "Un coche explotó el viernes en el centro de Kiev y mató al menos a cuatro personas, según el alcalde Vitali Klitschko. Las autoridades ucranianas investigan las circunstancias de la explosión y por ahora no se ha señalado ninguna causa ni sospechosos.",
+  "summary_es": "El alcalde Vitali Klitschko confirmó las muertes. Las autoridades investigan las circunstancias y aún no hay causa ni sospechosos.",
+  "summary_en": "Mayor Vitali Klitschko confirmed the deaths. Authorities are investigating; no cause or suspects have been named.",
+  "highlight_es": "Explosión de un coche",
+  "highlight_en": "Car explosion",
+  "visual_label": "Kiev",
+  "image_prompt": "Empty city street in an old European capital on a grey winter day, police cordon tape across the road, emergency vehicle lights reflecting on wet pavement, wide cinematic view, no people, no text or logos",
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 50.453,
+      "lon": 30.506,
+      "label": "Kiev"
+    },
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
+    "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4"
+  ],
+  "source_names": [
+    "CBS News",
+    "The Kyiv Independent"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Kiev",
+    "#Ucrania",
+    "#Ukraine"
+  ]
+}

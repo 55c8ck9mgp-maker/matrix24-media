@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T12:54:41Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-us-south-korea-restart-nuclear-sub-talks",
+  "category": "Security / Geopolitics",
+  "headline": "US and South Korea agree to restart stalled talks on nuclear submarines and nuclear fuel",
+  "headline_es": "EE. UU. y Corea del Sur reanudarán las negociaciones sobre submarinos nucleares",
+  "caption_en": "South Korea's national security adviser Wi Sung-lac said in Washington that Seoul and the US agreed to resume stalled talks on its plans for nuclear-powered submarines and on uranium enrichment and spent-fuel reprocessing. Wi met Secretary of State Marco Rubio; the next round will be held in Washington, but no date has been set. The first round took place in Seoul in June.",
+  "caption_es": "El asesor de seguridad nacional de Corea del Sur, Wi Sung-lac, afirmó en Washington que Seúl y EE. UU. acordaron reanudar las negociaciones estancadas sobre sus planes de submarinos de propulsión nuclear y sobre el enriquecimiento de uranio y el reprocesamiento de combustible gastado. Wi se reunió con el secretario de Estado, Marco Rubio; la próxima ronda se celebrará en Washington, aún sin fecha. La primera ronda tuvo lugar en Seúl en junio.",
+  "summary_es": "El asesor de seguridad Wi Sung-lac se reunió con Marco Rubio. La próxima ronda será en Washington, todavía sin fecha.",
+  "summary_en": "Security adviser Wi Sung-lac met Marco Rubio. The next round will be in Washington, with no date set yet.",
+  "highlight_es": "submarinos nucleares",
+  "highlight_en": "nuclear submarines",
+  "visual_label": "Submarino",
+  "image_prompt": "Dark nuclear-powered submarine surfacing in calm grey ocean water at dawn, mist on the horizon, wide cinematic view, no flags, no insignia, no text",
+  "map": {
+    "focus": [
+      "South Korea",
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 38.897,
+      "lon": -77.037,
+      "label": "Washington"
+    },
+    "labels": {
+      "South Korea": "Corea del Sur",
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks",
+    "https://www.koreajoongangdaily.com/korea/korea-us-agree-to-restart-stalled-talks-on-nuclear-subs-enrichment/13018090"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Korea JoongAng Daily"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#CoreaDelSur",
+    "#EEUU",
+    "#Submarinos"
+  ]
+}

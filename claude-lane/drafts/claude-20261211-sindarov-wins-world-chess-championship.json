@@ -1,0 +1,36 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T12:54:41Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-sindarov-wins-world-chess-championship",
+  "category": "Sports",
+  "headline": "Uzbekistan's Javokhir Sindarov, 21, beats Gukesh to win the World Chess Championship",
+  "headline_es": "El uzbeko Javokhir Sindarov, de 21 años, vence a Gukesh y gana el Mundial de ajedrez",
+  "caption_en": "Uzbekistan's Javokhir Sindarov won the World Chess Championship, clinching the title with a draw in game 13 of the 14-game match against India's Gukesh Dommaraju. Sindarov, who turned 21 this week, finished with 7.5 points to Gukesh's 5.5 and becomes the 19th undisputed world chess champion.",
+  "caption_es": "El uzbeko Javokhir Sindarov ganó el Campeonato Mundial de Ajedrez al asegurar el título con unas tablas en la partida 13 del duelo a 14 partidas contra el indio Gukesh Dommaraju. Sindarov, que cumplió 21 años esta semana, terminó con 7,5 puntos frente a 5,5 de Gukesh y se convierte en el 19.º campeón mundial indiscutido de ajedrez.",
+  "summary_es": "Selló el título con unas tablas en la partida 13 y terminó 7,5 a 5,5. Es el 19.º campeón mundial indiscutido.",
+  "summary_en": "He sealed the title with a draw in game 13, finishing 7.5 to 5.5. He is the 19th undisputed world champion.",
+  "highlight_es": "gana el Mundial de ajedrez",
+  "highlight_en": "World Chess Championship",
+  "visual_label": "Ajedrez",
+  "image_prompt": "Close-up of a wooden chessboard with a king piece standing in a spotlight, other pieces softly blurred, elegant dark hall background, cinematic lighting, no people, no text or logos",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+    "https://www.abc.net.au/news/2026-12-11/javokhir-sindarov-becomes-new-fide-world-chess-champion/107486836"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "ABC News (Australia)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ajedrez",
+    "#Chess",
+    "#Sindarov",
+    "#Uzbekistan"
+  ]
+}
