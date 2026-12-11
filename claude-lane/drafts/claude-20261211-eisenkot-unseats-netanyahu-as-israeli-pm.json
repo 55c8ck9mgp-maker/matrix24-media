@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261211-eisenkot-unseats-netanyahu-as-israeli-pm",
+  "status": "draft",
+  "created_at": "2026-12-11T00:54:50Z",
+  "category": "World",
+  "headline": "Gadi Eisenkot wins Knesset confidence vote, ending Netanyahu's time as Israel's prime minister",
+  "headline_es": "Gadi Eisenkot gana el voto de confianza en la Knéset y pone fin al gobierno de Netanyahu",
+  "caption_en": "Israel's parliament approved Gadi Eisenkot's new government by 58 votes to 50 on Thursday, making him prime minister and removing Benjamin Netanyahu, the country's longest-serving premier. Lawmakers from the Arab-led Joint List abstained, allowing the coalition to take office without an absolute majority of the 120-seat Knesset.",
+  "caption_es": "El Parlamento de Israel aprobó el jueves el nuevo gobierno de Gadi Eisenkot por 58 votos contra 50, lo que lo convierte en primer ministro y aparta a Benjamín Netanyahu, el jefe de gobierno con más tiempo en el cargo en la historia del país. Los diputados de la Lista Conjunta, de mayoría árabe, se abstuvieron, lo que permitió a la coalición asumir sin mayoría absoluta en la Knéset de 120 escaños.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+    "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/"
+  ],
+  "source_names": ["Al Jazeera", "The Times of Israel"],
+  "hashtags": ["#MATRIX24", "#Israel", "#Eisenkot", "#Netanyahu", "#Knesset"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La Knéset aprobó el gobierno de Eisenkot por 58 a 50. Netanyahu, el primer ministro con más años en el poder, pasa a la oposición.",
+  "summary_en": "The Knesset approved Eisenkot's government 58-50. Netanyahu, Israel's longest-serving prime minister, moves into opposition.",
+  "highlight_es": "Gadi Eisenkot",
+  "highlight_en": "Gadi Eisenkot",
+  "visual_label": "Knéset",
+  "image_prompt": "Modern parliament building on a hill at dusk, empty semicircular assembly hall with rows of seats visible through large windows, soft golden light, calm wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["Israel"],
+    "marker": {"lat": 31.7767, "lon": 35.2054, "label": "Jerusalén"},
+    "labels": {"Israel": "Israel"}
+  }
+}
