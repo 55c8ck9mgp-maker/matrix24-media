@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-11T06:55:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261211-kospi-plunges-on-ai-funding-fears",
+  "category": "Economy",
+  "headline": "South Korea's Kospi plunges over 4% as AI funding fears and Fed worries hit chip stocks",
+  "headline_es": "El Kospi surcoreano se desploma más de 4% por temores sobre financiación de la IA",
+  "caption_en": "South Korea's Kospi fell more than 4% on Friday, triggering a sell-side sidecar that briefly halted program trading after the open. SK hynix and Samsung Electronics led the losses after a sharp drop on Wall Street, as investors worried about AI funding, a halted AI data center project and the risk of further US rate hikes.",
+  "caption_es": "El índice Kospi de Corea del Sur cayó más de 4% el viernes y activó un mecanismo de freno que suspendió brevemente las órdenes programadas de venta tras la apertura. SK hynix y Samsung Electronics encabezaron las pérdidas después de una fuerte caída en Wall Street, ante la preocupación por la financiación de la inteligencia artificial, la suspensión de un proyecto de centro de datos de IA y el riesgo de nuevas subidas de tipos en EE. UU.",
+  "summary_es": "SK hynix y Samsung Electronics lideraron las pérdidas tras el desplome de Wall Street y los temores por nuevas subidas de tipos en EE. UU.",
+  "summary_en": "SK hynix and Samsung Electronics led losses after Wall Street's slide and fears of further US rate hikes.",
+  "highlight_es": "se desploma más de 4%",
+  "highlight_en": "plunges over 4%",
+  "visual_label": "Kospi",
+  "image_prompt": "Stock exchange trading screens glowing with red downward line charts in a dim trading room, close-up of a computer chip wafer in the foreground, no text or logos, cinematic",
+  "map": {
+    "focus": ["South Korea"],
+    "marker": {"lat": 37.52, "lon": 126.93, "label": "Seúl"},
+    "labels": {"South Korea": "Corea del Sur"}
+  },
+  "source_urls": [
+    "https://www.koreatimes.co.kr/economy/20261211/seoul-stocks-sharply-down-late-friday-morning-amid-woes-over-ai-funding-fed-rates",
+    "https://en.sedaily.com/market/2026/12/11/kospi-plunges-over-4-percent-in-early-trade-triggering-sell"
+  ],
+  "source_names": ["The Korea Times (Yonhap)", "Seoul Economic Daily"],
+  "hashtags": ["#MATRIX24", "#Kospi", "#CoreaDelSur", "#Bolsa", "#IA"]
+}
