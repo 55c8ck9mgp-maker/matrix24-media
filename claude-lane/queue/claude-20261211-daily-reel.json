@@ -1,0 +1,75 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261211-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-11T07:05:31.975Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-11",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-11",
+  "caption_es": "Resumen del día:\n1️⃣ Gadi Eisenkot gana el voto de confianza en la Knéset y pone fin al gobierno de Netanyahu\n2️⃣ Navi Pillay recibe el Nobel de la Paz en Oslo y califica de vergonzosos los ataques a la CPI\n3️⃣ Los precios al consumidor en EE.UU. bajan un 0,1% en noviembre; la inflación anual, en 3,7%\n4️⃣ Putin anuncia que Rusia desplegará nuevos medios militares en Kaliningrado",
+  "caption_en": "Today's summary:\n1️⃣ Gadi Eisenkot wins Knesset confidence vote, ending Netanyahu's time as Israel's prime minister\n2️⃣ Navi Pillay receives Nobel Peace Prize in Oslo, calls US and Russian attacks on ICC disgraceful\n3️⃣ US consumer prices fall 0.1% in November as gasoline drops; annual inflation at 3.7%\n4️⃣ Putin says Russia will deploy new military assets to Kaliningrad at year-end news conference",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+    "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/",
+    "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+    "https://m.thewire.in/article/world/disgraceful-nobel-laureate-navi-pillay-slams-us-russia-over-attacks-on-icc",
+    "https://www.democracynow.org/2026/12/10/nobel_peace_prize_navi_pillay",
+    "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+    "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+    "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
+    "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "The Times of Israel",
+    "Euronews",
+    "The Wire (AP)",
+    "Democracy Now!",
+    "CBS News",
+    "CoinDesk",
+    "The Moscow Times"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Israel",
+    "#Eisenkot",
+    "#Netanyahu",
+    "#Knesset",
+    "#NobelPeacePrize",
+    "#NaviPillay",
+    "#DerechoInternacional",
+    "#ICC",
+    "#Inflation",
+    "#Inflacion",
+    "#Economia",
+    "#CPI"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261211-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261211-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261211-eisenkot-unseats-netanyahu-as-israeli-pm",
+      "claude-20261210-navi-pillay-receives-nobel-peace-prize",
+      "claude-20261210-us-consumer-prices-fall-in-november",
+      "claude-20261210-putin-vows-kaliningrad-military-boost"
+    ],
+    "total_seconds": 77
+  },
+  "publish_attempt_id": "400e10d4-c959-4f93-8be1-230277db9db8",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-11T07:06:38.183Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-11T07:06:38.183Z",
+      "event": "reserved",
+      "publish_attempt_id": "400e10d4-c959-4f93-8be1-230277db9db8"
+    }
+  ],
+  "reserved_at": "2026-12-11T07:06:38.183Z"
+}
