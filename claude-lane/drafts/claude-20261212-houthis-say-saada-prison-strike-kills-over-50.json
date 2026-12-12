@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-12T19:02:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261212-houthis-say-saada-prison-strike-kills-over-50",
+  "category": "Security / Geopolitics",
+  "headline": "Houthis say strike on prison in Yemen's Saada killed more than 50, blame Saudi Arabia",
+  "headline_es": "Los hutíes dicen que un ataque contra una prisión en Saada, Yemen, mató a más de 50",
+  "caption_en": "Houthi health and media authorities say more than 50 people were killed and more than two dozen injured in Friday's airstrike on a Houthi-run security facility used as a prison in Saada, northern Yemen. The Houthis blamed Saudi Arabia, which did not immediately confirm or comment. The figures have not been independently verified.",
+  "caption_es": "Autoridades sanitarias y medios hutíes afirman que más de 50 personas murieron y más de dos docenas resultaron heridas en el bombardeo del viernes contra una instalación de seguridad hutí usada como prisión en Saada, en el norte de Yemen. Los hutíes culparon a Arabia Saudita, que no confirmó ni comentó de inmediato. Las cifras no han sido verificadas de forma independiente.",
+  "summary_es": "Los hutíes culpan a Arabia Saudita, que no confirmó el ataque. Las cifras no han sido verificadas de forma independiente.",
+  "summary_en": "The Houthis blame Saudi Arabia, which did not confirm the strike. The figures have not been independently verified.",
+  "highlight_es": "más de 50",
+  "highlight_en": "more than 50",
+  "visual_label": "Saada",
+  "image_prompt": "Arid mountain town in northern Yemen at dusk, stone buildings and a walled compound in the distance, hazy dust in the air, empty road in the foreground, wide cinematic view",
+  "map": {
+    "focus": ["Yemen"],
+    "marker": {"lat": 16.94, "lon": 43.76, "label": "Saada"},
+    "labels": {"Yemen": "Yemen"}
+  },
+  "source_urls": [
+    "https://www.2news.com/news/national/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/article_45effdd3-527b-5b13-9cb9-a49b20a7bde0.html",
+    "https://srnnews.com/houthi-run-media-says-55-killed-in-saudi-strikes-on-yemens-saada"
+  ],
+  "source_names": [
+    "Associated Press (via KTVN 2 News)",
+    "Reuters (via SRN News)"
+  ],
+  "hashtags": ["#MATRIX24", "#Yemen", "#Saada", "#Houthis"]
+}

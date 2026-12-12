@@ -1,0 +1,30 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-12T19:02:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261212-ryanair-data-breach-hits-500000-customers",
+  "category": "Technology",
+  "headline": "Ryanair says breach at a payment provider exposed data of about 500,000 customers",
+  "headline_es": "Ryanair dice que una brecha en un proveedor de pagos expuso datos de unos 500.000 clientes",
+  "caption_en": "Ryanair said personal data of about 500,000 customers was exposed in a breach at APEXX, a London-based third-party payment provider, adding that no payment information was leaked. Separately, Wizz Air said an unauthorized third party accessed email addresses linked to customer accounts.",
+  "caption_es": "Ryanair dijo que datos personales de unos 500.000 clientes quedaron expuestos en una brecha en APEXX, un proveedor externo de pagos con sede en Londres, y añadió que no se filtró información de pago. Por separado, Wizz Air dijo que un tercero no autorizado accedió a direcciones de correo vinculadas a cuentas de clientes.",
+  "summary_es": "Ryanair asegura que no se filtraron datos de pago. Wizz Air reportó un acceso no autorizado a correos de clientes.",
+  "summary_en": "Ryanair says no payment data leaked. Wizz Air separately reported unauthorized access to customer emails.",
+  "highlight_es": "500.000 clientes",
+  "highlight_en": "500,000 customers",
+  "visual_label": "Brecha",
+  "image_prompt": "Passenger jet parked at a night airport gate seen through a terminal window, overlay of abstract glowing digital data streams and an open padlock symbol, cool blue tones, no text, cinematic",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+    "https://www.whio.com/news/business/airlines-say-data/4K3VGIWDBY4S3NX3BX4EYV7VKQ/?outputType=amp"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Associated Press (via WHIO)"
+  ],
+  "hashtags": ["#MATRIX24", "#Ryanair", "#Ciberseguridad", "#DataBreach"]
+}
