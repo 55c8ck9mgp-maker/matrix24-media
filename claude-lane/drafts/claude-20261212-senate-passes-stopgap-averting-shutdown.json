@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-12T06:54:19Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261212-senate-passes-stopgap-averting-shutdown",
+  "category": "World",
+  "headline": "US Senate passes stopgap funding bill to avert a government shutdown, sends it to Trump",
+  "headline_es": "El Senado de EE.UU. aprueba una ley provisional para evitar el cierre del gobierno",
+  "caption_en": "The US Senate passed a stopgap bill late Friday, hours before the midnight deadline, keeping most federal agencies funded through March 19 and averting a government shutdown. The House had approved the measure on Wednesday by 344-74, and the bill now goes to President Trump for his signature.",
+  "caption_es": "El Senado de EE.UU. aprobó el viernes por la noche, horas antes del plazo de medianoche, una ley provisional que mantiene financiada a la mayoría de las agencias federales hasta el 19 de marzo y evita un cierre del gobierno. La Cámara de Representantes la había aprobado el miércoles por 344 votos contra 74, y ahora pasa al presidente Trump para su firma.",
+  "summary_es": "La ley financia a la mayoría de las agencias federales hasta el 19 de marzo. Ahora pasa a la firma del presidente Trump.",
+  "summary_en": "The bill funds most federal agencies through March 19. It now goes to President Trump for signature.",
+  "highlight_es": "evitar el cierre",
+  "highlight_en": "avert a government shutdown",
+  "visual_label": "Capitolio",
+  "image_prompt": "Domed government capitol building at night with lit windows, empty steps and plaza, clock-like full moon above, calm cinematic wide view, no people, no flags",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 38.89, "lon": -77.01, "label": "Washington"},
+    "labels": {"United States of America": "Estados Unidos"}
+  },
+  "source_urls": [
+    "https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447",
+    "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+  ],
+  "source_names": ["AP (via CP24)", "Anadolu Agency", "ABC News"],
+  "hashtags": ["#MATRIX24", "#USA", "#Shutdown", "#Congress"]
+}

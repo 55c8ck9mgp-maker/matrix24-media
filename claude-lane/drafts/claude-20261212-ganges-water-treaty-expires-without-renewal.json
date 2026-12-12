@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-12T06:54:19Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261212-ganges-water-treaty-expires-without-renewal",
+  "category": "Security / Geopolitics",
+  "headline": "India-Bangladesh Ganges water-sharing treaty expires after 30 years with no renewal deal",
+  "headline_es": "Expira sin renovación el tratado del Ganges entre India y Bangladés tras 30 años",
+  "caption_en": "The 1996 treaty under which India and Bangladesh share the Ganges' dry-season flow at the Farakka Barrage expires on December 12 after 30 years, with no renewal or interim arrangement announced. The deal set water allocations from January 1 to May 31; without a new agreement, India is no longer bound by its downstream release formula.",
+  "caption_es": "El tratado de 1996 con el que India y Bangladés reparten el caudal del Ganges en la estación seca en la presa de Farakka expira el 12 de diciembre tras 30 años, sin que se haya anunciado una renovación ni un acuerdo provisional. El pacto fijaba el reparto del agua del 1 de enero al 31 de mayo; sin un nuevo acuerdo, India ya no está obligada por su fórmula de caudales río abajo.",
+  "summary_es": "El pacto regulaba el reparto del agua en la estación seca, del 1 de enero al 31 de mayo. No se ha anunciado renovación ni acuerdo provisional.",
+  "summary_en": "The pact governed dry-season sharing from January 1 to May 31. No renewal or interim deal has been announced.",
+  "highlight_es": "tratado del Ganges",
+  "highlight_en": "Ganges water-sharing treaty",
+  "visual_label": "Ganges",
+  "image_prompt": "Long concrete river barrage with sluice gates spanning a wide, low muddy river in the dry season, exposed sandbanks, hazy sky, wide cinematic view, no people, no text",
+  "map": {
+    "focus": ["India", "Bangladesh"],
+    "marker": {"lat": 24.80, "lon": 87.92, "label": "Farakka"},
+    "labels": {"India": "India", "Bangladesh": "Bangladés"}
+  },
+  "source_urls": [
+    "https://www.geo.tv/latest/694251-india-bangladesh-water-treaty-vital-to-millions-nears-expiry",
+    "https://thefederal.com/the-federal-special/ganga-water-treaty-expires-after-30-years-of-missed-opportunities-265930",
+    "https://viewsbangladesh.com/30year-ganges-watersharing-treaty-expires"
+  ],
+  "source_names": ["AFP (via Geo News)", "The Federal", "Views Bangladesh"],
+  "hashtags": ["#MATRIX24", "#India", "#Bangladesh", "#Ganges"]
+}
