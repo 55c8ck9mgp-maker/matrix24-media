@@ -1,0 +1,72 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261212-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-12T07:02:53.800Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-12",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-12",
+  "caption_es": "Resumen del día:\n1️⃣ Indonesia elige al ministro de Agricultura Amran Sulaiman como nuevo vicepresidente\n2️⃣ Tiroteo en un centro islámico de Milwaukee deja un muerto; el presunto atacante también murió\n3️⃣ EE. UU. y Corea del Sur reanudarán las negociaciones sobre submarinos nucleares\n4️⃣ Explosión de un coche mata al menos a cuatro personas en el centro de Kiev",
+  "caption_en": "Today's summary:\n1️⃣ Indonesian lawmakers pick Agriculture Minister Amran Sulaiman as new vice president\n2️⃣ Shooting at Milwaukee Islamic center kills one person; suspected gunman also dead\n3️⃣ US and South Korea agree to restart stalled talks on nuclear submarines and nuclear fuel\n4️⃣ Car explosion kills at least four people in central Kyiv; police investigating",
+  "source_urls": [
+    "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration",
+    "https://en.antaranews.com/news/449395/amran-sulaiman-set-to-be-inaugurated-as-indonesias-vice-president",
+    "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter",
+    "https://abc7.com/story/1-dead-injured-shooting-islamic-center-milwaukee-gunman-believed-officials/20148528/",
+    "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks",
+    "https://www.koreajoongangdaily.com/korea/korea-us-agree-to-restart-stalled-talks-on-nuclear-subs-enrichment/13018090",
+    "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
+    "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4"
+  ],
+  "source_names": [
+    "South China Morning Post (AP)",
+    "ANTARA News",
+    "Fox News",
+    "ABC News",
+    "Al Jazeera",
+    "Korea JoongAng Daily",
+    "CBS News",
+    "The Kyiv Independent"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Indonesia",
+    "#Prabowo",
+    "#Milwaukee",
+    "#USA",
+    "#EEUU",
+    "#CoreaDelSur",
+    "#Submarinos",
+    "#Kiev",
+    "#Ucrania",
+    "#Ukraine"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261212-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261212-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261211-indonesia-names-amran-sulaiman-vice-president",
+      "claude-20261212-shooting-at-milwaukee-islamic-center",
+      "claude-20261211-us-south-korea-restart-nuclear-sub-talks",
+      "claude-20261211-car-explosion-kills-four-in-central-kyiv"
+    ],
+    "total_seconds": 70
+  },
+  "publish_attempt_id": "3656ce5f-3716-49fd-852d-b1ad7f79bfdb",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-12T07:03:45.146Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-12T07:03:45.146Z",
+      "event": "reserved",
+      "publish_attempt_id": "3656ce5f-3716-49fd-852d-b1ad7f79bfdb"
+    }
+  ],
+  "reserved_at": "2026-12-12T07:03:45.146Z"
+}
