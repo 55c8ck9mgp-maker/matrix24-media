@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261212-puigdemont-returns-to-spain-after-nine-years",
+  "status": "draft",
+  "created_at": "2026-12-12T12:53:55Z",
+  "category": "World",
+  "headline": "Catalan separatist Carles Puigdemont returns to Spain after nine years in Belgium",
+  "headline_es": "El independentista Carles Puigdemont regresa a España tras nueve años en Bélgica",
+  "caption_en": "Former Catalan leader Carles Puigdemont flew from Brussels to Barcelona on Saturday, with supporters awaiting him at the Catalan regional parliament. He had lived in Belgium since fleeing Spain in 2017 after the failed independence bid. His return follows a Spanish Supreme Court decision in November to apply the amnesty law to his case.",
+  "caption_es": "El expresidente catalán Carles Puigdemont voló el sábado de Bruselas a Barcelona, donde sus simpatizantes lo esperaban en el Parlamento de Cataluña. Vivía en Bélgica desde que huyó de España en 2017 tras el fallido intento de independencia. Su regreso se produce después de que el Tribunal Supremo aplicara en noviembre la ley de amnistía a su caso.",
+  "summary_es": "Puigdemont voló de Bruselas a Barcelona tras nueve años en Bélgica, gracias a la amnistía aplicada por el Supremo en noviembre.",
+  "summary_en": "Puigdemont flew from Brussels to Barcelona after nine years in Belgium, following a Supreme Court amnesty ruling in November.",
+  "highlight_es": "Carles Puigdemont regresa",
+  "highlight_en": "Carles Puigdemont returns",
+  "visual_label": "Barcelona",
+  "image_prompt": "Small passenger jet descending over a Mediterranean coastal city at morning, sunlit old stone government building with columns in the foreground, wide cinematic view",
+  "map": {"focus": ["Spain"], "marker": {"lat": 41.39, "lon": 2.17, "label": "Barcelona"}, "labels": {"Spain": "España"}},
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+    "https://sg.news.yahoo.com/puigdemont-returns-barcelona-free-man-083125726.html"
+  ],
+  "source_names": ["Al Jazeera", "Euronews"],
+  "hashtags": ["#MATRIX24", "#Puigdemont", "#Cataluña", "#Spain"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

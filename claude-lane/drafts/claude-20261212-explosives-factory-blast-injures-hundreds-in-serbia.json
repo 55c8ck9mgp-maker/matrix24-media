@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261212-explosives-factory-blast-injures-hundreds-in-serbia",
+  "status": "draft",
+  "created_at": "2026-12-12T12:53:55Z",
+  "category": "World",
+  "headline": "Huge blast at Serbian explosives factory injures hundreds; town of Baric evacuated",
+  "headline_es": "Gran explosión en una fábrica de explosivos en Serbia deja cientos de heridos",
+  "caption_en": "A powerful explosion tore through the Prva Iskra explosives factory in Baric, about 30 km from Belgrade, around 3:30 a.m. on Saturday, followed by further blasts. Hundreds of people were injured and authorities ordered the whole town evacuated. The factory's director said the first detonation set off a chain reaction.",
+  "caption_es": "Una potente explosión sacudió la fábrica de explosivos Prva Iskra en Baric, a unos 30 km de Belgrado, hacia las 3:30 de la madrugada del sábado, seguida de nuevas detonaciones. Cientos de personas resultaron heridas y las autoridades ordenaron evacuar todo el pueblo. El director de la fábrica dijo que la primera detonación desató una reacción en cadena.",
+  "summary_es": "Una explosión en la fábrica Prva Iskra de Baric, cerca de Belgrado, dejó cientos de heridos. Todo el pueblo fue evacuado.",
+  "summary_en": "A blast at the Prva Iskra factory in Baric, near Belgrade, injured hundreds. The entire town was evacuated.",
+  "highlight_es": "fábrica de explosivos",
+  "highlight_en": "explosives factory",
+  "visual_label": "Baric",
+  "image_prompt": "Industrial factory complex at dawn with a tall column of grey smoke rising into the sky, emergency vehicle lights glowing in the distance on an empty rural road, wide cinematic view",
+  "map": {"focus": ["Serbia"], "marker": {"lat": 44.65, "lon": 20.26, "label": "Barič"}, "labels": {"Serbia": "Serbia"}},
+  "source_urls": [
+    "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+    "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+  ],
+  "source_names": ["CBS News / AP", "ABC News (Australia)"],
+  "hashtags": ["#MATRIX24", "#Serbia", "#Serbia_Explosion", "#Belgrade"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
