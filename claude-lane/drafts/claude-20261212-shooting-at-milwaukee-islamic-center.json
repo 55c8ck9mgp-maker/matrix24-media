@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261212-shooting-at-milwaukee-islamic-center",
+  "status": "draft",
+  "created_at": "2026-12-12T00:58:00Z",
+  "category": "World",
+  "headline": "Shooting at Milwaukee Islamic center kills one person; suspected gunman also dead",
+  "headline_es": "Tiroteo en un centro islámico de Milwaukee deja un muerto; el presunto atacante también murió",
+  "caption_en": "A shooting at the Islamic Dawah Center on North Teutonia Avenue in Milwaukee, Wisconsin, on Friday killed one person, and the suspected gunman is also dead, according to officials cited by US media. The FBI is responding to the incident, and the motive remains under investigation.",
+  "caption_es": "Un tiroteo el viernes en el Centro Islámico Dawah, en la avenida North Teutonia de Milwaukee, Wisconsin, dejó un muerto, y el presunto atacante también murió, según autoridades citadas por medios estadounidenses. El FBI acudió al lugar y el móvil sigue bajo investigación.",
+  "summary_es": "Un tiroteo en el Centro Islámico Dawah de Milwaukee dejó un muerto y el presunto atacante también falleció. El FBI investiga el móvil.",
+  "summary_en": "A shooting at Milwaukee's Islamic Dawah Center killed one person; the suspected gunman is also dead. The FBI is responding and the motive is under investigation.",
+  "highlight_es": "centro islámico de Milwaukee",
+  "highlight_en": "Milwaukee Islamic center",
+  "visual_label": "Milwaukee",
+  "image_prompt": "Quiet residential avenue at dusk in an American Midwest city, a modest community building with warm lit windows, bare trees and streetlights, calm and somber mood, no people, wide cinematic view",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 43.11,
+      "lon": -87.95,
+      "label": "Milwaukee"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter",
+    "https://abc7.com/story/1-dead-injured-shooting-islamic-center-milwaukee-gunman-believed-officials/20148528/"
+  ],
+  "source_names": [
+    "Fox News",
+    "ABC News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Milwaukee",
+    "#USA",
+    "#EEUU"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
