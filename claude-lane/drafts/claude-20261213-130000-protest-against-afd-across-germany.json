@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-130000-protest-against-afd-across-germany",
+  "status": "draft",
+  "created_at": "2026-12-13T01:00:16Z",
+  "category": "World",
+  "headline": "Tens of thousands protest across Germany against first AfD-led state government",
+  "headline_es": "Decenas de miles protestan en Alemania contra el primer gobierno regional de la AfD",
+  "caption_en": "Tens of thousands of people rallied in cities across Germany on Saturday against the far-right AfD, days after its candidate Ulrich Siegmund was elected premier of Saxony-Anhalt. The campaign group Campact put turnout at about 130,000, while Berlin police counted around 8,000 in the capital. Protesters called for proceedings to ban the party.",
+  "caption_es": "Decenas de miles de personas se manifestaron el sábado en ciudades de toda Alemania contra la ultraderechista AfD, días después de que su candidato Ulrich Siegmund fuera elegido jefe de gobierno de Sajonia-Anhalt. El grupo Campact cifró la participación en unas 130.000 personas, mientras la policía de Berlín contó unas 8.000 en la capital. Los manifestantes pidieron iniciar un proceso para prohibir el partido.",
+  "summary_es": "Hubo marchas en Berlín, Hamburgo, Múnich y Düsseldorf. Los organizadores exigen un proceso de prohibición de la AfD.",
+  "summary_en": "Rallies took place in Berlin, Hamburg, Munich and Düsseldorf. Organizers demand proceedings to ban the AfD.",
+  "highlight_es": "protestan",
+  "highlight_en": "protest",
+  "visual_label": "Alemania",
+  "image_prompt": "Wide city square in winter dusk with hand-held blank placards and banners raised above a large crowd seen from behind at a distance, historic gate silhouette in background, cinematic view, no text",
+  "map": {
+    "focus": ["Germany"],
+    "marker": {"lat": 52.52, "lon": 13.40, "label": "Berlín"},
+    "labels": {"Germany": "Alemania"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+    "https://www.yahoo.com/news/world/articles/tens-thousands-protest-germany-against-203325599.html"
+  ],
+  "source_names": ["Al Jazeera", "dpa"],
+  "hashtags": ["#MATRIX24", "#Alemania", "#AfD", "#Germany"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

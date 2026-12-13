@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-drone-attack-kills-four-in-aden",
+  "status": "draft",
+  "created_at": "2026-12-13T01:00:16Z",
+  "category": "Security / Geopolitics",
+  "headline": "Drone attack on coastguard headquarters in Yemen's Aden kills at least four",
+  "headline_es": "Ataque con drones contra la sede de guardacostas en Adén, Yemen, deja al menos cuatro muertos",
+  "caption_en": "At least four people were killed on Saturday when suicide drones struck the coastguard headquarters in Aden, the seat of Yemen's internationally recognised government, according to Yemen's army. The attack came as Houthi fighters pressed their assault on the city of Taiz.",
+  "caption_es": "Al menos cuatro personas murieron el sábado cuando drones suicidas impactaron la sede de la guardia costera en Adén, sede del gobierno de Yemen reconocido internacionalmente, según el ejército yemení. El ataque se produjo mientras los combatientes hutíes intensificaban su ofensiva sobre la ciudad de Taiz.",
+  "summary_es": "El ejército yemení atribuye el ataque a drones suicidas. Los hutíes intensifican a la vez su ofensiva sobre Taiz.",
+  "summary_en": "Yemen's army says suicide drones were used. Houthi forces are meanwhile stepping up their assault on Taiz.",
+  "highlight_es": "Adén",
+  "highlight_en": "Aden",
+  "visual_label": "Adén",
+  "image_prompt": "Coastal port city at dusk with patrol boats moored by a harbour building, rugged volcanic hills behind, thin haze over the water, wide cinematic view",
+  "map": {
+    "focus": ["Yemen"],
+    "marker": {"lat": 12.79, "lon": 44.98, "label": "Adén"},
+    "labels": {"Yemen": "Yemen"}
+  },
+  "source_urls": [
+    "https://www.yahoo.com/news/world/articles/four-killed-drone-attack-coastguard-162737465.html",
+    "https://www.newarab.com/news/four-killed-drone-attack-aden-protests-tel-aviv"
+  ],
+  "source_names": ["Al Jazeera", "The New Arab"],
+  "hashtags": ["#MATRIX24", "#Yemen", "#Aden", "#Adén"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
