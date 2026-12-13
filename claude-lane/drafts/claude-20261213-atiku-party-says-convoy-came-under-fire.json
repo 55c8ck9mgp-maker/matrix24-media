@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-atiku-party-says-convoy-came-under-fire",
+  "status": "draft",
+  "created_at": "2026-12-13T18:53:41Z",
+  "category": "World",
+  "headline": "Nigeria's opposition says candidate Atiku Abubakar survived an attack on his convoy",
+  "headline_es": "El ADC de Nigeria dice que su candidato Atiku Abubakar sobrevivió a un ataque en Rivers",
+  "caption_en": "Nigeria's opposition ADC says its presidential candidate, former vice president Atiku Abubakar, survived an assassination attempt on Saturday during a campaign stop in Rivers State. The party says gunmen fired on his convoy and that two supporters were killed on their way to the rally; its claims have not been independently verified. Atiku faces President Bola Tinubu in the January 16 election.",
+  "caption_es": "El opositor ADC de Nigeria afirma que su candidato presidencial, el exvicepresidente Atiku Abubakar, sobrevivió el sábado a un intento de asesinato durante un acto de campaña en el estado de Rivers. El partido dice que hombres armados dispararon contra su caravana y que dos simpatizantes murieron cuando iban al mitin; sus afirmaciones no han sido verificadas de forma independiente. Atiku se enfrenta al presidente Bola Tinubu en las elecciones del 16 de enero.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+    "https://dailytrust.com/breaking-atiku-survived-assassination-attempt-in-rivers-says-adc-campaign/",
+    "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585755"
+  ],
+  "source_names": ["Al Jazeera", "Daily Trust", "Ahram Online (AFP)"],
+  "hashtags": ["#MATRIX24", "#Nigeria", "#Elecciones", "#Africa"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El partido ADC denuncia que hombres armados dispararon contra la caravana de Atiku Abubakar en Rivers y que dos simpatizantes murieron. Las elecciones son el 16 de enero.",
+  "summary_en": "The ADC says gunmen fired on Atiku Abubakar's convoy in Rivers State and two supporters were killed. Nigeria votes on January 16.",
+  "highlight_es": "Atiku Abubakar",
+  "highlight_en": "Atiku Abubakar",
+  "visual_label": "Nigeria",
+  "image_prompt": "Line of dark SUVs on a red dirt road lined with palm trees at dusk, campaign banners in the distance without readable text, tense atmosphere, wide cinematic view",
+  "map": {
+    "focus": ["Nigeria"],
+    "marker": {"lat": 4.82, "lon": 7.03, "label": "Port Harcourt"},
+    "labels": {"Nigeria": "Nigeria"}
+  }
+}

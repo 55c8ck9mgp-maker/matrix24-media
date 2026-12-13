@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-putin-to-join-miami-g20-by-video",
+  "status": "draft",
+  "created_at": "2026-12-13T18:53:41Z",
+  "category": "Security / Geopolitics",
+  "headline": "Trump says Putin will join the Miami G20 summit by video as Ukraine remains excluded",
+  "headline_es": "Trump dice que Putin participará por video en la cumbre del G20 en Miami, sin Ucrania",
+  "caption_en": "US President Donald Trump said Vladimir Putin will take part by video in the G20 summit on December 14-15 at Trump's Doral golf resort near Miami, after the Russian leader declined to attend in person. Foreign Minister Sergei Lavrov will represent Russia on site. Ukraine has not been invited, and President Volodymyr Zelensky criticised the exclusion.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, dijo que Vladímir Putin participará por video en la cumbre del G20 del 14 y 15 de diciembre en su complejo de golf de Doral, cerca de Miami, después de que el líder ruso declinara asistir en persona. El canciller Serguéi Lavrov representará a Rusia en el lugar. Ucrania no ha sido invitada y el presidente Volodímir Zelenski criticó la exclusión.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+    "https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/"
+  ],
+  "source_names": ["Al Jazeera", "The Kyiv Independent"],
+  "hashtags": ["#MATRIX24", "#G20", "#Miami", "#Ucrania"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Putin intervendrá por videoconferencia y Lavrov asistirá en persona a la cumbre del 14 y 15 de diciembre. Zelenski criticó que Ucrania no fuera invitada.",
+  "summary_en": "Putin will appear by video link and Lavrov will attend in person on December 14-15. Zelensky criticised Ukraine's exclusion.",
+  "highlight_es": "Putin participará por video",
+  "highlight_en": "join the Miami G20",
+  "visual_label": "G20 Miami",
+  "image_prompt": "Empty summit conference hall with a large round table and microphones, a big blank video screen on the wall, palm trees visible through tall windows, soft daylight, wide cinematic view",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 25.81, "lon": -80.34, "label": "Doral (Miami)"},
+    "labels": {"United States of America": "Estados Unidos"}
+  }
+}
