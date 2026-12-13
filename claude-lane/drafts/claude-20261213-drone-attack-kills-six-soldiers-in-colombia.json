@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-drone-attack-kills-six-soldiers-in-colombia",
+  "status": "draft",
+  "created_at": "2026-12-13T12:56:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "Explosive drone attack kills six Colombian soldiers in Catatumbo region",
+  "headline_es": "Ataque con drones explosivos mata a seis militares colombianos en el Catatumbo",
+  "caption_en": "Six Colombian soldiers were killed and four wounded in an attack with explosive-laden drones in the municipality of Ábrego, Norte de Santander, the army said on Sunday. The troops were carrying out security operations; the army called the attack a grave violation of human rights and international humanitarian law. No group has been named as responsible.",
+  "caption_es": "Seis militares colombianos murieron y cuatro resultaron heridos en un ataque con drones cargados de explosivos en el municipio de Ábrego, Norte de Santander, informó el Ejército el domingo. Las tropas realizaban operaciones de seguridad; el Ejército calificó el ataque como una grave violación a los derechos humanos y al derecho internacional humanitario. Ningún grupo ha sido señalado como responsable.",
+  "summary_es": "Los cuatro heridos fueron evacuados. La región del Catatumbo vive enfrentamientos entre grupos armados.",
+  "summary_en": "The four wounded soldiers were evacuated. The Catatumbo region has seen clashes between armed groups.",
+  "highlight_es": "seis militares",
+  "highlight_en": "six Colombian soldiers",
+  "visual_label": "Catatumbo",
+  "image_prompt": "Small quadcopter drone silhouetted against a misty green mountain valley in the Andes, dense forest and a dirt road below, overcast sky, wide cinematic view",
+  "map": {
+    "focus": ["Colombia"],
+    "marker": {"lat": 8.08, "lon": -73.22, "label": "Ábrego"},
+    "labels": {"Colombia": "Colombia"}
+  },
+  "source_urls": [
+    "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-acondicionados-con-explosivos-en-abrego-norte-de-santander-dejo-seis-militares-muertos-y-otros-cuatro-uniformados-heridos-3609003",
+    "https://www.infobae.com/america/agencias/2026/12/13/mueren-seis-militares-por-un-ataque-con-drones-en-region-colombiana/",
+    "https://www.elpais.com.co/colombia/seis-militares-muertos-y-cuatro-heridos-deja-ataque-con-drones-explosivos-en-abrego-norte-de-santander-1357.html"
+  ],
+  "source_names": ["El Tiempo", "EFE (Infobae)", "El País Cali"],
+  "hashtags": ["#MATRIX24", "#Colombia", "#Catatumbo", "#NorteDeSantander"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

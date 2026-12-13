@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-pope-leo-names-seven-new-cardinals",
+  "status": "draft",
+  "created_at": "2026-12-13T12:56:00Z",
+  "category": "World",
+  "headline": "Pope Leo XIV names his first seven new cardinals, to be created on February 22",
+  "headline_es": "El papa León XIV nombra a sus primeros siete nuevos cardenales, que serán creados el 22 de febrero",
+  "caption_en": "Pope Leo XIV announced at Sunday's Angelus that he will create seven new cardinals at a consistory on February 22, the first of his pontificate. They include the archbishops of New York, Paris, Westminster, Zagreb, Addis Ababa and Saurimo in Angola, plus Filippo Iannone, the Vatican's prefect for bishops.",
+  "caption_es": "El papa León XIV anunció durante el Ángelus del domingo que creará siete nuevos cardenales en un consistorio el 22 de febrero, los primeros de su pontificado. Entre ellos están los arzobispos de Nueva York, París, Westminster, Zagreb, Adís Abeba y Saurimo, en Angola, además de Filippo Iannone, prefecto vaticano para los obispos.",
+  "summary_es": "Los nombramientos incluyen arzobispos de Europa, Estados Unidos y África. El consistorio se celebrará el 22 de febrero en el Vaticano.",
+  "summary_en": "The picks include archbishops from Europe, the United States and Africa. The consistory will be held on February 22 at the Vatican.",
+  "highlight_es": "siete nuevos cardenales",
+  "highlight_en": "seven new cardinals",
+  "visual_label": "Vaticano",
+  "image_prompt": "Saint Peter's Square at midday seen from a high vantage point, colonnades and the basilica dome under a clear winter sky, pigeons in flight, wide cinematic view",
+  "map": {
+    "focus": ["Italy"],
+    "marker": {"lat": 41.9022, "lon": 12.4539, "label": "Vaticano"},
+    "labels": {"Italy": "Italia"}
+  },
+  "source_urls": [
+    "https://news.stv.tv/world/pope-leo-xiv-announces-his-first-new-cardinals",
+    "https://uk.lapresse.it/news-en/2026/12/13/pope-leo-xiv-at-the-forthcoming-consistory-on-22-february-i-shall-appoint-seven-new-cardinals/",
+    "https://thecatholicherald.com/article/pope-leo-to-create-his-first-cardinals-in-february"
+  ],
+  "source_names": ["STV News", "LaPresse", "The Catholic Herald"],
+  "hashtags": ["#MATRIX24", "#Vatican", "#PopeLeoXIV", "#Cardenales"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
