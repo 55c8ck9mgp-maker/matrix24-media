@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261213-haiti-evacuates-thousands-from-carrefour",
+  "status": "draft",
+  "created_at": "2026-12-13T06:54:44Z",
+  "category": "Colombia / Latin America",
+  "headline": "Haiti evacuates thousands from Carrefour as forces battle gangs near the capital",
+  "headline_es": "Haití evacúa a miles de personas de Carrefour mientras fuerzas combaten pandillas cerca de la capital",
+  "caption_en": "Haitian authorities evacuated thousands of people on Saturday from Carrefour, a city of about 500,000 next to Port-au-Prince, as forces fight the gangs that control it. Boats carried families from the small port of Kwawolli to the capital's main port, and evacuees are to be moved on to Léogâne, where schools are serving as shelters. Salvadoran troops landed in Carrefour a week earlier to drive out the gangs.",
+  "caption_es": "Las autoridades haitianas evacuaron el sábado a miles de personas de Carrefour, una ciudad de unos 500.000 habitantes junto a Puerto Príncipe, mientras fuerzas combaten a las pandillas que la controlan. Embarcaciones llevaron a las familias desde el pequeño puerto de Kwawolli hasta el puerto principal de la capital, y los evacuados serán trasladados a Léogâne, donde las escuelas sirven de refugio. Tropas salvadoreñas desembarcaron en Carrefour una semana antes para expulsar a las pandillas.",
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752",
+    "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+  ],
+  "source_names": [
+    "ABC News (AP)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Haití",
+    "#Haiti",
+    "#Carrefour"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Miles de personas salen en barco de Carrefour, ciudad de unos 500.000 habitantes junto a Puerto Príncipe, rumbo a refugios en Léogâne mientras se combate a las pandillas.",
+  "summary_en": "Thousands leave Carrefour, a city of about 500,000 next to Port-au-Prince, by boat for shelters in Léogâne as forces battle gangs.",
+  "highlight_es": "evacúa a miles",
+  "highlight_en": "evacuates thousands",
+  "visual_label": "Carrefour",
+  "image_prompt": "Small wooden passenger boats moored at a modest Caribbean harbor pier at dawn, coastal hills with dense low concrete houses behind, calm grey-blue bay, bundles and suitcases stacked on the dock, wide cinematic view, no people, no text, no flags, no insignia, no logos",
+  "map": {
+    "focus": ["Haiti"],
+    "marker": {"lat": 18.54, "lon": -72.4, "label": "Carrefour"},
+    "labels": {"Haiti": "Haití"}
+  }
+}
