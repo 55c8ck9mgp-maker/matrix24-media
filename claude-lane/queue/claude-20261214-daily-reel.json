@@ -1,0 +1,79 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261214-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-14T04:59:29.455Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-14",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-14",
+  "caption_es": "Resumen del día:\n1️⃣ El ADC de Nigeria dice que su candidato Atiku Abubakar sobrevivió a un ataque en Rivers\n2️⃣ Haití evacúa a miles de personas de Carrefour mientras fuerzas combaten pandillas cerca de la capital\n3️⃣ Ataque con drones explosivos mata a seis militares colombianos en el Catatumbo\n4️⃣ El papa León XIV nombra a sus primeros siete nuevos cardenales, que serán creados el 22 de febrero",
+  "caption_en": "Today's summary:\n1️⃣ Nigeria's opposition says candidate Atiku Abubakar survived an attack on his convoy\n2️⃣ Haiti evacuates thousands from Carrefour as forces battle gangs near the capital\n3️⃣ Explosive drone attack kills six Colombian soldiers in Catatumbo region\n4️⃣ Pope Leo XIV names his first seven new cardinals, to be created on February 22",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+    "https://dailytrust.com/breaking-atiku-survived-assassination-attempt-in-rivers-says-adc-campaign/",
+    "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585755",
+    "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752",
+    "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+    "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-acondicionados-con-explosivos-en-abrego-norte-de-santander-dejo-seis-militares-muertos-y-otros-cuatro-uniformados-heridos-3609003",
+    "https://www.infobae.com/america/agencias/2026/12/13/mueren-seis-militares-por-un-ataque-con-drones-en-region-colombiana/",
+    "https://www.elpais.com.co/colombia/seis-militares-muertos-y-cuatro-heridos-deja-ataque-con-drones-explosivos-en-abrego-norte-de-santander-1357.html",
+    "https://news.stv.tv/world/pope-leo-xiv-announces-his-first-new-cardinals",
+    "https://uk.lapresse.it/news-en/2026/12/13/pope-leo-xiv-at-the-forthcoming-consistory-on-22-february-i-shall-appoint-seven-new-cardinals/",
+    "https://thecatholicherald.com/article/pope-leo-to-create-his-first-cardinals-in-february"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Daily Trust",
+    "Ahram Online (AFP)",
+    "ABC News (AP)",
+    "El Tiempo",
+    "EFE (Infobae)",
+    "El País Cali",
+    "STV News",
+    "LaPresse",
+    "The Catholic Herald"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Nigeria",
+    "#Elecciones",
+    "#Africa",
+    "#Haití",
+    "#Haiti",
+    "#Carrefour",
+    "#Colombia",
+    "#Catatumbo",
+    "#NorteDeSantander",
+    "#Vatican",
+    "#PopeLeoXIV",
+    "#Cardenales"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261214-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261214-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261213-atiku-party-says-convoy-came-under-fire",
+      "claude-20261213-haiti-evacuates-thousands-from-carrefour",
+      "claude-20261213-drone-attack-kills-six-soldiers-in-colombia",
+      "claude-20261213-pope-leo-names-seven-new-cardinals"
+    ],
+    "total_seconds": 69
+  },
+  "publish_attempt_id": "58a05770-9a83-4892-a2d3-71475be3077d",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-14T05:00:22.514Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-14T05:00:22.514Z",
+      "event": "reserved",
+      "publish_attempt_id": "58a05770-9a83-4892-a2d3-71475be3077d"
+    }
+  ],
+  "reserved_at": "2026-12-14T05:00:22.514Z"
+}
