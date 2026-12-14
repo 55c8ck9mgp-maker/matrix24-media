@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261214-israel-to-restore-envoys-to-ireland-spain",
+  "status": "draft",
+  "created_at": "2026-12-14T06:54:25Z",
+  "category": "World",
+  "headline": "Israel's new government to reopen Dublin embassy and return ambassadors to Ireland and Spain",
+  "headline_es": "Nuevo gobierno de Israel reabrirá su embajada en Dublín y devolverá embajadores a Irlanda y España",
+  "caption_en": "Yair Lapid, foreign minister in Gadi Eisenkot's new Israeli government, said on Sunday that Israel will reopen its embassy in Dublin and send ambassadors back to Ireland and Spain, reversing steps taken under Benjamin Netanyahu. He spoke at a handover ceremony from his predecessor Gideon Sa'ar. Lapid also said a Palestinian state will not be established in the coming years.",
+  "caption_es": "Yair Lapid, canciller del nuevo gobierno israelí de Gadi Eisenkot, dijo el domingo que Israel reabrirá su embajada en Dublín y enviará de nuevo embajadores a Irlanda y España, revirtiendo medidas tomadas bajo Benjamín Netanyahu. Habló en la ceremonia de traspaso con su predecesor, Gideon Sa'ar. Lapid también afirmó que no se establecerá un Estado palestino en los próximos años.",
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/israels-new-fm-vows-to-fix-catastrophic-diplomacy-return-envoys-to-ireland-spain-3016308",
+    "https://www.israelhayom.com/2026/12/13/lapid-reopen-israel-embassy-ireland-ambassadors-spain/"
+  ],
+  "source_names": ["Arab News (AFP)", "Israel Hayom"],
+  "hashtags": ["#MATRIX24", "#Israel", "#Irlanda", "#España"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El canciller Yair Lapid anunció que Israel reabrirá su embajada en Irlanda y devolverá a su embajador a España, revirtiendo decisiones de la era Netanyahu.",
+  "summary_en": "Foreign Minister Yair Lapid said Israel will reopen its embassy in Ireland and return its ambassador to Spain, reversing Netanyahu-era decisions.",
+  "highlight_es": "reabrirá su embajada en Dublín",
+  "highlight_en": "reopen Dublin embassy",
+  "visual_label": "Diplomacia",
+  "image_prompt": "Elegant embassy building facade with closed iron gates and empty flagpoles on a rainy European street, soft morning light, wide cinematic view",
+  "map": {
+    "focus": ["Israel", "Ireland"],
+    "marker": {"lat": 53.35, "lon": -6.26, "label": "Dublín"},
+    "labels": {"Israel": "Israel", "Ireland": "Irlanda"}
+  }
+}

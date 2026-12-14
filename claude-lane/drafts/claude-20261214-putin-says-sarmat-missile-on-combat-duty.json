@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261214-putin-says-sarmat-missile-on-combat-duty",
+  "status": "draft",
+  "created_at": "2026-12-14T06:54:25Z",
+  "category": "Security / Geopolitics",
+  "headline": "Putin says Russia's new Sarmat nuclear-capable missile is now on combat duty",
+  "headline_es": "Putin dice que el nuevo misil nuclear Sarmat de Rusia ya está en servicio de combate",
+  "caption_en": "Russian President Vladimir Putin said on December 13, in remarks reported by Russian state media, that the Sarmat intercontinental ballistic missile, designed to carry nuclear warheads, has been placed on combat duty. He said the military and defence industry did so a few months ago. In May, Putin had said Russia planned to deploy the missile by the end of 2026.",
+  "caption_es": "El presidente ruso, Vladímir Putin, dijo el 13 de diciembre, en declaraciones difundidas por medios estatales rusos, que el misil balístico intercontinental Sarmat, diseñado para portar ojivas nucleares, fue puesto en servicio de combate. Afirmó que las Fuerzas Armadas y la industria de defensa lo hicieron hace unos meses. En mayo, Putin había dicho que Rusia planeaba desplegar el misil antes de que terminara 2026.",
+  "source_urls": [
+    "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
+    "https://en.sedaily.com/world/2026/12/13/putin-says-new-sarmat-icbm-now-on-combat-duty"
+  ],
+  "source_names": ["The Moscow Times", "Seoul Economic Daily"],
+  "hashtags": ["#MATRIX24", "#Rusia", "#Sarmat", "#Russia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Putin afirmó que el misil intercontinental Sarmat, con capacidad nuclear, fue puesto en servicio de combate hace unos meses, cumpliendo el plan de desplegarlo en 2026.",
+  "summary_en": "Putin said the nuclear-capable Sarmat intercontinental missile was placed on combat duty a few months ago, in line with plans to deploy it in 2026.",
+  "highlight_es": "misil nuclear Sarmat",
+  "highlight_en": "Sarmat nuclear-capable missile",
+  "visual_label": "Sarmat",
+  "image_prompt": "Concrete missile silo hatch in a snowy steppe landscape at dusk, low grey clouds, distant pine forest, cold blue light, wide cinematic view",
+  "map": {
+    "focus": ["Russia"],
+    "labels": {"Russia": "Rusia"}
+  }
+}
