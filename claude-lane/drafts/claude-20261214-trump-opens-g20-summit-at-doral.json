@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261214-trump-opens-g20-summit-at-doral",
+  "status": "draft",
+  "created_at": "2026-12-14T18:55:22Z",
+  "category": "World",
+  "headline": "Trump opens the G20 leaders' summit at his Doral resort near Miami",
+  "headline_es": "Trump inaugura la cumbre de líderes del G20 en su complejo de Doral, cerca de Miami",
+  "caption_en": "US President Donald Trump opened the G20 leaders' summit on Monday at his Trump National Doral resort in Florida, near Miami. China's Xi Jinping is among the leaders attending the two-day meeting. Trump has framed the meeting around the global economy and trade.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, inauguró el lunes la cumbre de líderes del G20 en su complejo Trump National Doral, en Florida, cerca de Miami. El chino Xi Jinping figura entre los líderes que asisten a la reunión de dos días. Trump planteó la reunión en torno a la economía mundial y el comercio.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
+    "https://batimes.com.ar/news/world/trump-opens-g20-leaders-summit-amid-tensions-over-russia.phtml"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Buenos Aires Times / AFP"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#G20",
+    "#Miami",
+    "#Economía"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La cumbre de dos días reúne a líderes como Xi Jinping en Florida, con una agenda centrada en la economía y el comercio.",
+  "summary_en": "The two-day summit brings leaders including Xi Jinping to Florida, with an agenda focused on the economy and trade.",
+  "highlight_es": "cumbre de líderes del G20",
+  "highlight_en": "G20 leaders' summit",
+  "visual_label": "G20 Miami",
+  "image_prompt": "Large round summit table with rows of microphones and empty chairs in a bright conference hall, palm trees and a golf course visible through tall windows, warm Florida daylight, wide cinematic view",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 25.81,
+      "lon": -80.34,
+      "label": "Doral (Miami)"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  }
+}
