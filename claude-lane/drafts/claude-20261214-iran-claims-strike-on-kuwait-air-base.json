@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-14T12:54:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261214-iran-claims-strike-on-kuwait-air-base",
+  "category": "Security / Geopolitics",
+  "headline": "Iran says it struck a US-used communications centre at Kuwait's Ali Al Salem air base",
+  "headline_es": "Irán afirma haber atacado un centro de comunicaciones en la base kuwaití Ali Al Salem",
+  "caption_en": "Iran's Revolutionary Guards said on Monday they targeted a communications centre at Kuwait's Ali Al Salem air base that they said guides US military drones. Kuwait confirmed it came under attack and said its air defences were intercepting hostile drones. No damage or casualties were reported; Iran called it a response to a US strike on one of its islands.",
+  "caption_es": "La Guardia Revolucionaria de Irán dijo el lunes que atacó un centro de comunicaciones en la base aérea kuwaití de Ali Al Salem que, según afirmó, guía drones militares de Estados Unidos. Kuwait confirmó que fue atacado y dijo que sus defensas aéreas interceptaban drones hostiles. No se reportaron daños ni víctimas; Irán lo presentó como respuesta a un ataque de EE.UU. contra una de sus islas.",
+  "summary_es": "Es el primer ataque conocido de Irán contra Kuwait en semanas. Washington no había comentado.",
+  "summary_en": "It is the first known Iranian strike on Kuwait in weeks. Washington had not commented.",
+  "highlight_es": "Ali Al Salem",
+  "highlight_en": "Ali Al Salem air base",
+  "visual_label": "Kuwait",
+  "image_prompt": "Desert air base at night with radar domes and communication antennas, distant air defence interceptor trails in a dark sky, wide cinematic view",
+  "map": {
+    "focus": [
+      "Kuwait",
+      "Iran"
+    ],
+    "marker": {
+      "lat": 29.35,
+      "lon": 47.52,
+      "label": "Ali Al Salem"
+    },
+    "labels": {
+      "Kuwait": "Kuwait",
+      "Iran": "Irán"
+    }
+  },
+  "source_urls": [
+    "https://www.yahoo.com/news/world/articles/iran-says-attacked-us-military-074827551.html",
+    "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+  ],
+  "source_names": [
+    "dpa (Yahoo News)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Iran",
+    "#Kuwait",
+    "#Gulf"
+  ]
+}

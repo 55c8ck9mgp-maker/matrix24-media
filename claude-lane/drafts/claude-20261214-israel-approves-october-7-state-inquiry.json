@@ -1,0 +1,43 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-14T12:54:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261214-israel-approves-october-7-state-inquiry",
+  "category": "World",
+  "headline": "Israel's cabinet unanimously approves a state inquiry into the October 7 attack",
+  "headline_es": "El gabinete de Israel aprueba por unanimidad una comisión estatal sobre el 7 de octubre",
+  "caption_en": "Israel's new cabinet under Prime Minister Gadi Eisenkot unanimously approved a state commission of inquiry into the October 7, 2023 Hamas attack, 1,164 days after it happened. The previous Netanyahu government had refused to set up such a commission. The inquiry will cover the years before the attack, including Eisenkot's own term as army chief.",
+  "caption_es": "El nuevo gabinete de Israel, encabezado por el primer ministro Gadi Eisenkot, aprobó por unanimidad una comisión estatal de investigación sobre el ataque de Hamás del 7 de octubre de 2023, 1.164 días después de ocurrido. El anterior gobierno de Netanyahu se había negado a crear esa comisión. La investigación abarcará los años previos al ataque, incluido el período de Eisenkot como jefe del ejército.",
+  "summary_es": "Es la primera gran decisión de la nueva coalición. Un informe preliminar se espera en el plazo de un año.",
+  "summary_en": "It is the new coalition's first major act. An interim report is due within a year of the commission starting work.",
+  "highlight_es": "comisión estatal",
+  "highlight_en": "state inquiry",
+  "visual_label": "Comisión 7-O",
+  "image_prompt": "Empty government meeting room with a long wooden table, rows of chairs and closed folders under soft daylight, solemn atmosphere, wide cinematic view",
+  "map": {
+    "focus": [
+      "Israel"
+    ],
+    "labels": {
+      "Israel": "Israel"
+    }
+  },
+  "source_urls": [
+    "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry",
+    "https://gulfnews.com/world/mena/israel-cabinet-unanimously-approves-commission-to-investigate-october-7-massacre-1.500783109"
+  ],
+  "source_names": [
+    "The Times of Israel",
+    "Gulf News (ANI)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Israel",
+    "#October7",
+    "#Eisenkot"
+  ]
+}

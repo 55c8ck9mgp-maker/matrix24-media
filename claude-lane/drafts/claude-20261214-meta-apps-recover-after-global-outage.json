@@ -1,0 +1,37 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-14T12:54:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261214-meta-apps-recover-after-global-outage",
+  "category": "Technology",
+  "headline": "Instagram, Facebook and WhatsApp recover after a global Meta outage",
+  "headline_es": "Instagram, Facebook y WhatsApp se recuperan tras una caída global de Meta",
+  "caption_en": "Meta's Instagram, Facebook, WhatsApp and Messenger suffered disruptions on Monday, with users in Asia, Europe and the United States reporting problems loading feeds and sending content. Downdetector logged tens of thousands of reports for Instagram alone. Meta apologized and said the issue was resolved, without detailing the cause.",
+  "caption_es": "Instagram, Facebook, WhatsApp y Messenger, de Meta, sufrieron interrupciones el lunes, con usuarios en Asia, Europa y Estados Unidos que reportaron problemas para cargar contenidos y publicar. Downdetector registró decenas de miles de reportes solo para Instagram. Meta pidió disculpas y dijo que el problema fue resuelto, sin detallar la causa.",
+  "summary_es": "Meta atribuyó la falla a un problema técnico. Los servicios volvieron a la normalidad horas después.",
+  "summary_en": "Meta attributed the disruption to a technical issue. Services returned to normal hours later.",
+  "highlight_es": "caída global",
+  "highlight_en": "global Meta outage",
+  "visual_label": "Meta",
+  "image_prompt": "Smartphone on a dark desk showing a blank loading screen with a spinning wheel, glowing network cables and server lights blurred in the background, wide cinematic view",
+  "source_urls": [
+    "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944",
+    "https://qz.com/meta-facebook-instagram-whatsapp-outage-recovery-121426",
+    "https://www.thestar.com.my/tech/tech-news/2026/12/14/meta039s-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows"
+  ],
+  "source_names": [
+    "ABC News (Australia)",
+    "Quartz",
+    "Reuters (The Star)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Meta",
+    "#Instagram",
+    "#WhatsApp"
+  ]
+}

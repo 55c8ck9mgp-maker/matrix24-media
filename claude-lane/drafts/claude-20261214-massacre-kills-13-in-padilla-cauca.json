@@ -1,0 +1,45 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-14T12:54:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261214-massacre-kills-13-in-padilla-cauca",
+  "category": "Colombia / Latin America",
+  "headline": "Gunmen kill at least 13 people at a gathering in Colombia's Cauca region",
+  "headline_es": "Hombres armados matan al menos a 13 personas en una reunión en el Cauca, Colombia",
+  "caption_en": "Armed men opened fire on a group of people on Sunday night in the rural area of Yarumales, in the municipality of Padilla, Cauca, killing at least 13, local officials said. Several people were wounded and taken to hospitals. Authorities have not said who carried out the attack or why, and the army said troops were moving to the area.",
+  "caption_es": "Hombres armados dispararon contra un grupo de personas el domingo por la noche en la vereda Yarumales, municipio de Padilla, Cauca, y mataron al menos a 13, según autoridades locales. Varias personas resultaron heridas y fueron trasladadas a hospitales. Las autoridades no han dicho quién cometió el ataque ni por qué, y el Ejército informó que envió tropas a la zona.",
+  "summary_es": "Se desconoce si los atacantes pertenecen a un grupo armado o a una banda criminal. Una de las víctimas era hijo de un concejal.",
+  "summary_en": "It is not known whether the attackers belong to an armed group or a criminal gang. One victim was a local councillor's son.",
+  "highlight_es": "al menos a 13 personas",
+  "highlight_en": "at least 13 people",
+  "visual_label": "Cauca",
+  "image_prompt": "Quiet rural village in the green Andean foothills at dusk, small houses with tin roofs, empty dirt road and distant mountains under heavy clouds, somber mood, wide cinematic view",
+  "map": {
+    "focus": [
+      "Colombia"
+    ],
+    "labels": {
+      "Colombia": "Colombia"
+    }
+  },
+  "source_urls": [
+    "https://www.eltiempo.com/colombia/otras-ciudades/masacre-en-padilla-cauca-deja-13-personas-muertas-y-9-heridas-una-de-las-victimas-era-hijo-de-un-concejal-y-convocan-consejo-de-seguridad-3609120",
+    "https://www.infobae.com/america/agencias/2026/12/14/al-menos-13-asesinados-en-un-ataque-armado-en-el-oeste-de-colombia/",
+    "https://elcomercio.pe/mundo/latinoamerica/colombia-masacre-en-padilla-cauca-deja-13-personas-muertas-y-9-heridas-una-de-las-victimas-era-hijo-de-un-concejal-abelardo-de-la-espriella-yarumales-noticia/"
+  ],
+  "source_names": [
+    "El Tiempo",
+    "EFE (Infobae)",
+    "AFP (El Comercio)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Colombia",
+    "#Cauca",
+    "#Padilla"
+  ]
+}
