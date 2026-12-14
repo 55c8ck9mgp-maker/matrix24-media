@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261214-magnitude-5-8-quake-strikes-gansu-china",
+  "status": "draft",
+  "created_at": "2026-12-14T00:54:02Z",
+  "category": "World",
+  "headline": "Magnitude 5.8 earthquake strikes China's Gansu province at a shallow depth",
+  "headline_es": "Sismo de magnitud 5,8 sacude la provincia china de Gansu a poca profundidad",
+  "caption_en": "A magnitude 5.8 earthquake struck Gansu province in northwest China at about 5:13 a.m. local time on Monday (21:13 UTC Sunday), according to the China Earthquake Networks Center. The quake hit at a depth of 10 km near Huining county, in the Baiyin area. There were no immediate reports of casualties or serious damage.",
+  "caption_es": "Un sismo de magnitud 5,8 sacudió la provincia de Gansu, en el noroeste de China, hacia las 5:13 hora local del lunes (21:13 UTC del domingo), según el Centro de Redes Sismológicas de China. El temblor se produjo a 10 km de profundidad cerca del condado de Huining, en la zona de Baiyin. No hubo reportes inmediatos de víctimas ni de daños graves.",
+  "summary_es": "Un sismo de magnitud 5,8 a 10 km de profundidad sacudió el condado de Huining, en Gansu. Sin reportes inmediatos de víctimas.",
+  "summary_en": "A magnitude 5.8 quake at 10 km depth shook Huining county in Gansu. No immediate reports of casualties.",
+  "highlight_es": "Sismo de magnitud 5,8",
+  "highlight_en": "Magnitude 5.8 earthquake",
+  "visual_label": "Gansu",
+  "image_prompt": "Seismograph needle drawing sharp zigzag lines on paper in the foreground, blurred dry loess hills and terraced fields of northwest China at dawn in the background, cool blue light, wide cinematic view",
+  "map": {"focus": ["China"], "marker": {"lat": 35.79, "lon": 105.38, "label": "Huining"}, "labels": {"China": "China"}},
+  "source_urls": [
+    "https://www.thestandard.com.hk/china/article/351308/Magnitude-58-earthquake-strikes-Gansus-Huining-county-at-shallow-10km-depth",
+    "https://www.cnnindonesia.com/internasional/20261214062506-113-1438403/gempa-m-58-guncang-baiyin-gansu-china"
+  ],
+  "source_names": ["The Standard (Hong Kong)", "CNN Indonesia"],
+  "hashtags": ["#MATRIX24", "#China", "#Gansu", "#Earthquake", "#Sismo"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
