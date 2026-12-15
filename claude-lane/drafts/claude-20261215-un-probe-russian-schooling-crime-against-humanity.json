@@ -1,0 +1,44 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-un-probe-russian-schooling-crime-against-humanity",
+  "status": "draft",
+  "created_at": "2026-12-15T19:01:47Z",
+  "category": "Security / Geopolitics",
+  "headline": "UN probe: Russia's schooling of Ukrainian children is a crime against humanity",
+  "headline_es": "ONU: imponer la educación rusa a niños ucranianos es un crimen de lesa humanidad",
+  "caption_en": "A UN commission of inquiry said on Tuesday that Russia forced hundreds of thousands of Ukrainian children in occupied territories into its education system. It concluded this amounted to the crime against humanity of persecution and the war crime of inhuman treatment. The report is based mainly on 161 interviews. The commission said Russia did not respond to a draft it was sent.",
+  "caption_es": "Una comisión de investigación de la ONU afirmó el martes que Rusia obligó a cientos de miles de niños ucranianos de territorios ocupados a entrar en su sistema educativo. Concluyó que ello constituye el crimen de lesa humanidad de persecución y el crimen de guerra de trato inhumano. El informe se basa sobre todo en 161 entrevistas. La comisión dijo que Rusia no respondió al borrador que le envió.",
+  "summary_es": "Una comisión de la ONU concluye que Rusia forzó a cientos de miles de niños de zonas ocupadas a entrar en su sistema educativo.",
+  "summary_en": "A UN commission finds Russia forced hundreds of thousands of children in occupied areas into its education system.",
+  "highlight_es": "crimen de lesa humanidad",
+  "highlight_en": "crime against humanity",
+  "visual_label": "Ucrania",
+  "image_prompt": "Empty classroom with rows of old wooden desks and a blank blackboard, cold winter light through tall windows, a single closed notebook on a desk, quiet and somber mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://whtc.com/2026/12/15/russian-indoctrination-of-ukrainian-children-violates-international-law-un-probe-says/",
+    "https://www.euronews.com/2026/12/15/russia-using-schools-in-occupied-territory-to-erase-ukrainian-identity-un-report-says"
+  ],
+  "source_names": [
+    "Reuters (via WHTC)",
+    "Euronews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ukraine",
+    "#Ucrania",
+    "#Russia",
+    "#ONU"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

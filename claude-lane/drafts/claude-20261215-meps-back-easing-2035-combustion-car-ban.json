@@ -1,0 +1,36 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-meps-back-easing-2035-combustion-car-ban",
+  "status": "draft",
+  "created_at": "2026-12-15T19:01:47Z",
+  "category": "Climate",
+  "headline": "European Parliament votes to scrap the EU's de facto 2035 ban on new combustion cars",
+  "headline_es": "El Parlamento Europeo vota eliminar el veto de facto a los autos de combustión en 2035",
+  "caption_en": "The European Parliament voted on Tuesday to ease the 2035 CO2 target for new cars, which currently requires a 100% cut from 2021 levels. With credits for low-carbon steel, the effective cut could fall to 87.5%. The position passed with 363 votes in favour and 102 abstentions. It is not yet law: it is the Parliament's mandate for talks with member states.",
+  "caption_es": "El Parlamento Europeo votó el martes suavizar la meta de CO2 para autos nuevos en 2035, que hoy exige un recorte del 100% frente a los niveles de 2021. Con créditos por acero bajo en carbono, el recorte efectivo podría bajar al 87,5%. La posición salió adelante con 363 votos a favor y 102 abstenciones. Aún no es ley: es el mandato del Parlamento para negociar con los Estados miembros.",
+  "summary_es": "La meta de recorte de CO2 bajaría del 100% a un 87,5% efectivo. Aún no es ley: falta negociar con los Estados miembros.",
+  "summary_en": "The CO2 cut required would drop from 100% to an effective 87.5%. It is not yet law: talks with member states come next.",
+  "highlight_es": "autos de combustión",
+  "highlight_en": "combustion cars",
+  "visual_label": "UE 2035",
+  "image_prompt": "Modern car assembly line with unbranded vehicle bodies moving through a bright factory, one side showing engine blocks and the other electric charging cables, cool blue industrial light, wide cinematic view, no people, no text, no logos, no flags",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban",
+    "https://www.eunews.it/en/2026/12/15/parliament-relaxes-the-2035-car-emissions-targets-and-gives-manufacturers-greater-flexibility/"
+  ],
+  "source_names": [
+    "Euronews",
+    "Eunews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#EuropeanParliament",
+    "#Climate",
+    "#Cars",
+    "#UniónEuropea"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

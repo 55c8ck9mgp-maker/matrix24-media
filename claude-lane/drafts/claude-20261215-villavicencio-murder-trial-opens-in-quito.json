@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-villavicencio-murder-trial-opens-in-quito",
+  "status": "draft",
+  "created_at": "2026-12-15T19:01:47Z",
+  "category": "Colombia / Latin America",
+  "headline": "Trial opens in Ecuador over the killing of presidential candidate Fernando Villavicencio",
+  "headline_es": "Arranca en Ecuador el juicio por el asesinato del candidato Fernando Villavicencio",
+  "caption_en": "A court in Quito on Tuesday opened the trial of four people accused in the 2023 killing of Ecuadorian presidential candidate Fernando Villavicencio. The defendants are former interior minister José Serrano, Xavier Jordán and two alleged leaders of the Los Lobos gang. Hearings are scheduled through December 18.",
+  "caption_es": "Un tribunal de Quito abrió el martes el juicio contra cuatro acusados por el asesinato, en 2023, del candidato presidencial ecuatoriano Fernando Villavicencio. Los procesados son el exministro del Interior José Serrano, Xavier Jordán y dos presuntos cabecillas de la banda Los Lobos. Las audiencias están previstas hasta el 18 de diciembre.",
+  "summary_es": "Cuatro acusados, entre ellos el exministro José Serrano, son juzgados en Quito. Las audiencias están previstas hasta el 18 de diciembre.",
+  "summary_en": "Four defendants, including former minister José Serrano, are on trial in Quito. Hearings are scheduled through December 18.",
+  "highlight_es": "Fernando Villavicencio",
+  "highlight_en": "Fernando Villavicencio",
+  "visual_label": "Quito",
+  "image_prompt": "Empty courtroom with a wooden judges' bench, a gavel and scales of justice in the foreground, soft daylight through high windows with Andean mountains faintly visible, solemn mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Ecuador"
+    ],
+    "marker": {
+      "lat": -0.18,
+      "lon": -78.47,
+      "label": "Quito"
+    },
+    "labels": {
+      "Ecuador": "Ecuador"
+    }
+  },
+  "source_urls": [
+    "https://www.eluniverso.com/politica/expedientes/caso-magnicidio-fv-arranca-el-juzgamiento-de-jose-serrano-xavier-jordan-y-dos-integrantes-de-los-lobos-nota/",
+    "https://www.elcomercio.com/actualidad/seguridad/juicio-jose-serrano-xavier-jordan-asesinato-fernando-villavicencio/"
+  ],
+  "source_names": [
+    "El Universo",
+    "El Comercio"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ecuador",
+    "#Villavicencio",
+    "#Quito",
+    "#LatinAmerica"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

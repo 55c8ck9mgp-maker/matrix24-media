@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-sudan-army-strikes-rsf-camp-in-nyala",
+  "status": "draft",
+  "created_at": "2026-12-15T19:01:47Z",
+  "category": "World",
+  "headline": "Sudanese army strikes on RSF site in Nyala kill at least 150 fighters, military sources say",
+  "headline_es": "Ataque del ejército de Sudán a las RSF en Nyala deja al menos 150 muertos, según fuentes",
+  "caption_en": "Sudanese army strikes hit a site where Rapid Support Forces (RSF) fighters were training in Nyala, in Darfur, killing at least 150 of them, a senior army source told Al Jazeera. Officials who spoke to AP put the toll at 160 or more. Al Jazeera said the RSF had not immediately commented. Sudan's war began in April 2023.",
+  "caption_es": "Ataques del ejército sudanés alcanzaron un sitio donde se entrenaban combatientes de las Fuerzas de Apoyo Rápido (RSF) en Nyala, Darfur, y mataron al menos a 150 de ellos, según una fuente militar de alto rango citada por Al Jazeera. Funcionarios consultados por AP elevan la cifra a 160 o más. Al Jazeera indicó que las RSF no habían hecho comentarios de inmediato. La guerra en Sudán comenzó en abril de 2023.",
+  "summary_es": "El blanco fue un sitio de entrenamiento de las RSF en Darfur. Funcionarios citados por AP elevan la cifra a 160 o más.",
+  "summary_en": "The target was an RSF training site in Darfur. Officials cited by AP put the toll at 160 or more.",
+  "highlight_es": "Nyala",
+  "highlight_en": "Nyala",
+  "visual_label": "Darfur",
+  "image_prompt": "Arid Darfur savanna landscape at dusk with scattered acacia trees, a dusty empty road and distant low hills under a hazy orange sky, tense and quiet mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Sudan"
+    ],
+    "marker": {
+      "lat": 12.05,
+      "lon": 24.88,
+      "label": "Nyala"
+    },
+    "labels": {
+      "Sudan": "Sudán"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+    "https://www.itv.com/news/2026-12-15/at-least-160-killed-in-sudanese-military-strikes-on-darfur-paramilitary-camp"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "ITV News (AP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Sudan",
+    "#Sudán",
+    "#Darfur",
+    "#Nyala"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

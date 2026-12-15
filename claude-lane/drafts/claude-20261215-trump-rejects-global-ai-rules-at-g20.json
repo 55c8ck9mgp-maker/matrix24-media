@@ -1,0 +1,36 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-trump-rejects-global-ai-rules-at-g20",
+  "status": "draft",
+  "created_at": "2026-12-15T19:01:47Z",
+  "category": "Technology",
+  "headline": "Trump tells the G20 the US 'totally rejects' global AI rules, will discuss guardrails with Xi",
+  "headline_es": "Trump dice al G20 que EE. UU. rechaza un régimen global de IA y hablará con Xi",
+  "caption_en": "US President Donald Trump told G20 leaders in Doral, Florida, on Tuesday that the United States \"totally rejects\" any attempt to build a global regime that overregulates advanced artificial intelligence. He said he would talk with China's President Xi Jinping about whether guardrails are needed, and that the two countries lead the field.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, dijo el martes a los líderes del G20 en Doral, Florida, que su país \"rechaza totalmente\" cualquier intento de crear un régimen global que regule en exceso la inteligencia artificial avanzada. Afirmó que hablará con el presidente de China, Xi Jinping, sobre si hacen falta salvaguardas y que ambos países lideran el sector.",
+  "summary_es": "En la cumbre de Doral, Trump dijo que hablará con Xi Jinping sobre si hacen falta salvaguardas para la inteligencia artificial.",
+  "summary_en": "At the Doral summit, Trump said he would talk with Xi Jinping about whether guardrails for artificial intelligence are needed.",
+  "highlight_es": "régimen global de IA",
+  "highlight_en": "global AI rules",
+  "visual_label": "IA y G20",
+  "image_prompt": "Vast data center corridor with glowing blue server racks converging on a large empty round conference table, symbolic of global talks on artificial intelligence, dramatic light, wide cinematic view, no people, no text, no logos, no flags",
+  "source_urls": [
+    "https://wifc.com/2026/12/15/trump-tells-world-leaders-us-rejects-over-regulation-of-ai/",
+    "https://english.aawsat.com/technology/5353090-trump-tells-g20-us-%E2%80%98totally-rejects%E2%80%99-global-ai-oversight"
+  ],
+  "source_names": [
+    "Reuters (via WIFC)",
+    "Asharq Al-Awsat"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#G20",
+    "#AI",
+    "#InteligenciaArtificial",
+    "#Trump"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
