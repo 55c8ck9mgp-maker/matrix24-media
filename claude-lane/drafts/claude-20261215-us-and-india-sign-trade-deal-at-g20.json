@@ -1,0 +1,34 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-us-and-india-sign-trade-deal-at-g20",
+  "status": "draft",
+  "created_at": "2026-12-15T00:56:20Z",
+  "category": "Economy",
+  "headline": "US and India sign a trade deal at the G20 as India plans $500bn in US purchases",
+  "headline_es": "EE. UU. e India firman un acuerdo comercial en el G20 con compras indias por 500.000 millones",
+  "caption_en": "Donald Trump and Narendra Modi signed a bilateral trade deal on Monday at the G20 summit in Doral, Florida. India intends to buy $500 billion of US goods over five years, including energy, aircraft, engines and GPUs, while Indian leather, gems and jewellery get preferential treatment. The deal takes effect only after a final text is signed and India completes its legal procedures; final tariff rates are not yet set.",
+  "caption_es": "Donald Trump y Narendra Modi firmaron el lunes un acuerdo comercial bilateral en la cumbre del G20 en Doral, Florida. India prevé comprar bienes estadounidenses por 500.000 millones de dólares en cinco años, entre ellos energía, aviones, motores y GPU, mientras el cuero, las gemas y la joyería indios reciben trato preferente. El acuerdo entrará en vigor solo tras firmarse un texto final y completarse los trámites legales en India; los aranceles definitivos aún no están fijados.",
+  "source_urls": [
+    "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+    "https://lufkindailynews.com/news_reuters/top_news/trump-signs-trade-deal-with-india-says-it-is-worth-500-billion/article_3a8414c0-0821-5508-bef3-3003aa94cb3c.html"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Reuters (via Lufkin Daily News)"
+  ],
+  "hashtags": ["#MATRIX24", "#India", "#G20", "#Comercio", "#Trade"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "India prevé comprar 500.000 millones de dólares en bienes de EE. UU. en cinco años; el acuerdo aún requiere un texto final y trámites legales.",
+  "summary_en": "India intends to buy $500bn of US goods over five years; the deal still needs a final text and Indian legal procedures.",
+  "highlight_es": "acuerdo comercial",
+  "highlight_en": "trade deal",
+  "visual_label": "EE. UU.–India",
+  "image_prompt": "Container ship loaded with colorful cargo containers next to a cargo aircraft on a tarmac at sunset, port cranes in the background, symbolic of international trade, wide cinematic view",
+  "map": {
+    "focus": ["India", "United States of America"],
+    "labels": {"India": "India", "United States of America": "Estados Unidos"}
+  }
+}
