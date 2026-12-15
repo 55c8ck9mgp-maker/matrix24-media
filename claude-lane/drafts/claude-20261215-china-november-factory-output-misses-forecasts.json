@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-china-november-factory-output-misses-forecasts",
+  "status": "draft",
+  "created_at": "2026-12-15T06:54:58Z",
+  "category": "Economy",
+  "headline": "China's factory output slows in November as investment slump deepens to 8.9%",
+  "headline_es": "La producción industrial de China se frena en noviembre y la inversión cae un 8,9%",
+  "caption_en": "China's industrial output grew 4.6% year on year in November, down from 4.8% in October and below the 5% forecast by economists, official data showed on Tuesday. Retail sales rose just 0.5%, also short of expectations. Fixed-asset investment fell 8.9% in January-November, after an 8.1% drop in the first ten months.",
+  "caption_es": "La producción industrial de China creció un 4,6% interanual en noviembre, frente al 4,8% de octubre y por debajo del 5% previsto por los economistas, según datos oficiales publicados el martes. Las ventas minoristas subieron apenas un 0,5%, también menos de lo esperado. La inversión en activos fijos cayó un 8,9% entre enero y noviembre, tras un descenso del 8,1% en los diez primeros meses.",
+  "summary_es": "La industria creció un 4,6% y las ventas minoristas un 0,5% en noviembre, por debajo de lo previsto. La inversión cayó un 8,9% entre enero y noviembre.",
+  "summary_en": "Industrial output rose 4.6% and retail sales 0.5% in November, below forecasts. Fixed-asset investment fell 8.9% in January-November.",
+  "highlight_es": "se frena",
+  "highlight_en": "slows",
+  "visual_label": "Economía China",
+  "image_prompt": "Container port with idle cranes and stacked plain containers beside a large industrial zone at grey dawn, half-built concrete towers in the distance, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "China"
+    ],
+    "marker": {
+      "lat": 39.9,
+      "lon": 116.4,
+      "label": "Pekín"
+    },
+    "labels": {
+      "China": "China"
+    }
+  },
+  "source_urls": [
+    "https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html",
+    "https://www.freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november"
+  ],
+  "source_names": [
+    "Yahoo Finance (Reuters)",
+    "Free Malaysia Today (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#China",
+    "#Economía",
+    "#Economy"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

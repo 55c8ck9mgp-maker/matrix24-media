@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-gansu-earthquake-death-toll-reaches-62",
+  "status": "draft",
+  "created_at": "2026-12-15T06:54:58Z",
+  "category": "World",
+  "headline": "Earthquake in northwest China kills at least 62 people and injures more than 140",
+  "headline_es": "Terremoto en el noroeste de China deja al menos 62 muertos y más de 140 heridos",
+  "caption_en": "At least 62 people were killed and more than 140 injured by the magnitude 5.8 earthquake that struck China's Gansu province and neighbouring Ningxia before dawn on Monday. The epicentre was in Huining county. The search for people trapped under rubble has largely ended, and tents and winter clothing are being sent to survivors in sub-zero temperatures.",
+  "caption_es": "Al menos 62 personas murieron y más de 140 resultaron heridas por el terremoto de magnitud 5,8 que sacudió antes del amanecer del lunes la provincia china de Gansu y la vecina Ningxia. El epicentro se situó en el condado de Huining. La búsqueda de personas atrapadas bajo los escombros ha concluido en gran medida, y se envían carpas y ropa de invierno a los supervivientes, con temperaturas bajo cero.",
+  "summary_es": "El sismo de magnitud 5,8 golpeó Gansu y Ningxia el lunes. La búsqueda ha concluido en gran medida y la ayuda llega a los supervivientes en medio de temperaturas bajo cero.",
+  "summary_en": "The magnitude 5.8 quake hit Gansu and Ningxia on Monday. The search has largely ended and aid is reaching survivors in sub-zero temperatures.",
+  "highlight_es": "62 muertos",
+  "highlight_en": "62 people",
+  "visual_label": "Gansu",
+  "image_prompt": "Rows of plain relief tents on a snow-dusted plateau with dry loess hills behind, stacked blankets and stoves beside them, cold blue dawn light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "China"
+    ],
+    "marker": {
+      "lat": 35.79,
+      "lon": 105.38,
+      "label": "Huining"
+    },
+    "labels": {
+      "China": "China"
+    }
+  },
+  "source_urls": [
+    "https://www.malaymail.com/news/world/2026/12/15/all-the-buildings-just-collapsed-in-an-instant-earthquake-kills-62-injures-almost-150-in-chinas-freezing-north-west/247205",
+    "https://yahoo.com/news/world/articles/china-quake-survivors-receive-emergency-054825698.html",
+    "https://english.news.cn/20261215/1f16141acd374e9d9ad9353f3d404bb9/c.html"
+  ],
+  "source_names": [
+    "Malay Mail (AFP)",
+    "Yahoo News (dpa)",
+    "Xinhua"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#China",
+    "#Gansu",
+    "#Earthquake",
+    "#Terremoto"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-venezuela-pardons-more-than-1000-people",
+  "status": "draft",
+  "created_at": "2026-12-15T06:54:58Z",
+  "category": "Colombia / Latin America",
+  "headline": "Venezuela's Delcy Rodríguez announces pardon for more than 1,000 people",
+  "headline_es": "Delcy Rodríguez anuncia un indulto para más de 1.000 personas en Venezuela",
+  "caption_en": "Venezuela's acting president, Delcy Rodríguez, announced on Monday a pardon for more than 1,000 people prosecuted or convicted over what she called acts of violence and political destabilization. More than 300 of them were in detention. With additional measures for another group, she said about 1,200 people linked to the political conflict of the past two decades would benefit.",
+  "caption_es": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció el lunes un indulto para más de 1.000 personas procesadas o condenadas por lo que llamó hechos de violencia y desestabilización política. Más de 300 de ellas estaban privadas de libertad. Con medidas adicionales para otro grupo, dijo que se beneficiarán unas 1.200 personas vinculadas al conflicto político de las últimas dos décadas.",
+  "summary_es": "La medida abarca a personas procesadas o condenadas en el conflicto político de las últimas dos décadas. Más de 300 estaban privadas de libertad.",
+  "summary_en": "The measure covers people prosecuted or convicted in the political conflict of the past two decades. More than 300 were in detention.",
+  "highlight_es": "indulto",
+  "highlight_en": "pardon",
+  "visual_label": "Venezuela",
+  "image_prompt": "Open heavy metal gate with warm sunlight streaming through onto an empty courtyard, green mountains of a tropical valley in the distance, symbolic and calm, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Venezuela"
+    ],
+    "marker": {
+      "lat": 10.49,
+      "lon": -66.88,
+      "label": "Caracas"
+    },
+    "labels": {
+      "Venezuela": "Venezuela"
+    }
+  },
+  "source_urls": [
+    "https://www.telemundo.com/noticias/noticias-telemundo/internacional/delcy-rodriguez-anuncia-indultos-para-mas-de-1000-personas-con-condena-rcna614638",
+    "https://es-us.noticias.yahoo.com/presidenta-encargada-venezuela-anuncia-1-234553912.html"
+  ],
+  "source_names": [
+    "Telemundo (EFE)",
+    "Yahoo Noticias (Reuters)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Venezuela",
+    "#Caracas",
+    "#Indulto",
+    "#LatinAmerica"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

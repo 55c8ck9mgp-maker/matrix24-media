@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-india-coal-mine-blast-traps-dozens",
+  "status": "draft",
+  "created_at": "2026-12-15T06:54:58Z",
+  "category": "World",
+  "headline": "Rescuers race to reach dozens trapped after coal mine explosion in eastern India",
+  "headline_es": "Carrera contrarreloj para rescatar a decenas de mineros atrapados en el este de India",
+  "caption_en": "Rescue teams are trying to reach dozens of workers trapped underground after an explosion on Sunday evening at the Chinakuri coal mine near Asansol, in India's West Bengal state. A state minister said at least two workers had died. Preliminary findings point to a buildup of methane, and dangerous gases are slowing the operation.",
+  "caption_es": "Equipos de rescate intentan llegar a decenas de trabajadores atrapados bajo tierra tras una explosión ocurrida el domingo por la noche en la mina de carbón de Chinakuri, cerca de Asansol, en el estado indio de Bengala Occidental. Un ministro estatal dijo que al menos dos trabajadores murieron. Las primeras indagaciones apuntan a una acumulación de metano, y los gases peligrosos frenan la operación.",
+  "summary_es": "La explosión ocurrió el domingo en la mina de Chinakuri, en Bengala Occidental. Un ministro estatal reportó al menos dos muertos; los gases peligrosos frenan el rescate.",
+  "summary_en": "The blast hit the Chinakuri mine in West Bengal on Sunday. A state minister reported at least two deaths; dangerous gases are slowing the rescue.",
+  "highlight_es": "mineros atrapados",
+  "highlight_en": "dozens trapped",
+  "visual_label": "Chinakuri",
+  "image_prompt": "Coal mine headframe and winding tower at dusk, conveyor belts and dark coal heaps in the foreground, hazy orange sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "India"
+    ],
+    "marker": {
+      "lat": 23.69,
+      "lon": 86.86,
+      "label": "Asansol"
+    },
+    "labels": {
+      "India": "India"
+    }
+  },
+  "source_urls": [
+    "https://www.news4jax.com/news/world/2026/12/15/rescuers-in-india-race-to-reach-dozens-of-workers-trapped-underground-after-coal-mine-explosion/",
+    "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
+  ],
+  "source_names": [
+    "News4JAX (AP)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#India",
+    "#WestBengal",
+    "#Minería",
+    "#Mining"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
