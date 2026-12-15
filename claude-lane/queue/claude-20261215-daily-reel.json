@@ -1,0 +1,75 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261215-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-15T11:21:35.493Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-15",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-15",
+  "caption_es": "Resumen del día:\n1️⃣ Trump inaugura la cumbre de líderes del G20 en su complejo de Doral, cerca de Miami\n2️⃣ Hombres armados matan al menos a 13 personas en una reunión en el Cauca, Colombia\n3️⃣ Delcy Rodríguez anuncia un indulto para más de 1.000 personas en Venezuela\n4️⃣ Irán afirma haber atacado un centro de comunicaciones en la base kuwaití Ali Al Salem",
+  "caption_en": "Today's summary:\n1️⃣ Trump opens the G20 leaders' summit at his Doral resort near Miami\n2️⃣ Gunmen kill at least 13 people at a gathering in Colombia's Cauca region\n3️⃣ Venezuela's Delcy Rodríguez announces pardon for more than 1,000 people\n4️⃣ Iran says it struck a US-used communications centre at Kuwait's Ali Al Salem air base",
+  "source_urls": [
+    "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit",
+    "https://batimes.com.ar/news/world/trump-opens-g20-leaders-summit-amid-tensions-over-russia.phtml",
+    "https://www.eltiempo.com/colombia/otras-ciudades/masacre-en-padilla-cauca-deja-13-personas-muertas-y-9-heridas-una-de-las-victimas-era-hijo-de-un-concejal-y-convocan-consejo-de-seguridad-3609120",
+    "https://www.infobae.com/america/agencias/2026/12/14/al-menos-13-asesinados-en-un-ataque-armado-en-el-oeste-de-colombia/",
+    "https://elcomercio.pe/mundo/latinoamerica/colombia-masacre-en-padilla-cauca-deja-13-personas-muertas-y-9-heridas-una-de-las-victimas-era-hijo-de-un-concejal-abelardo-de-la-espriella-yarumales-noticia/",
+    "https://www.telemundo.com/noticias/noticias-telemundo/internacional/delcy-rodriguez-anuncia-indultos-para-mas-de-1000-personas-con-condena-rcna614638",
+    "https://es-us.noticias.yahoo.com/presidenta-encargada-venezuela-anuncia-1-234553912.html",
+    "https://www.yahoo.com/news/world/articles/iran-says-attacked-us-military-074827551.html",
+    "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Buenos Aires Times / AFP",
+    "El Tiempo",
+    "EFE (Infobae)",
+    "AFP (El Comercio)",
+    "Telemundo (EFE)",
+    "Yahoo Noticias (Reuters)",
+    "dpa (Yahoo News)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#G20",
+    "#Miami",
+    "#Economía",
+    "#Colombia",
+    "#Cauca",
+    "#Padilla",
+    "#Venezuela",
+    "#Caracas",
+    "#Indulto",
+    "#LatinAmerica",
+    "#Iran",
+    "#Kuwait"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261215-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261215-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261214-trump-opens-g20-summit-at-doral",
+      "claude-20261214-massacre-kills-13-in-padilla-cauca",
+      "claude-20261215-venezuela-pardons-more-than-1000-people",
+      "claude-20261214-iran-claims-strike-on-kuwait-air-base"
+    ],
+    "total_seconds": 63
+  },
+  "publish_attempt_id": "ae629ac5-f27a-4e5b-93bb-5753cb6678c4",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-15T11:22:23.059Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-15T11:22:23.059Z",
+      "event": "reserved",
+      "publish_attempt_id": "ae629ac5-f27a-4e5b-93bb-5753cb6678c4"
+    }
+  ],
+  "reserved_at": "2026-12-15T11:22:23.059Z"
+}
