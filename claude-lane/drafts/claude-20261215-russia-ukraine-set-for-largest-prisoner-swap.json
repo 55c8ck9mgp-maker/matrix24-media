@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-15T13:00:08Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261215-russia-ukraine-set-for-largest-prisoner-swap",
+  "category": "Security / Geopolitics",
+  "headline": "Russia and Ukraine set to begin their largest prisoner swap of the war in Belarus",
+  "headline_es": "Rusia y Ucrania se disponen a iniciar en Belarús su mayor canje de prisioneros de la guerra",
+  "caption_en": "Russia and Ukraine are due to begin exchanging 3,404 prisoners of war, 1,702 from each side, on Tuesday in what is expected to be the biggest swap since the 2022 invasion. The exchange is planned to run through Wednesday at a crossing on the Belarus-Ukraine border, with flights arriving at Gomel airport, according to Belarusian state agency Belta. It was agreed at talks in Abu Dhabi in November.",
+  "caption_es": "Rusia y Ucrania tienen previsto comenzar este martes el canje de 3.404 prisioneros de guerra, 1.702 de cada parte, en el que se espera sea el mayor intercambio desde la invasión de 2022. La operación está prevista hasta el miércoles en un paso de la frontera entre Belarús y Ucrania, con vuelos al aeropuerto de Gómel, según la agencia estatal bielorrusa Belta. Se acordó en conversaciones celebradas en Abu Dabi en noviembre.",
+  "source_urls": [
+    "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
+    "https://www.wpbf.com/article/russian-delegation-belarus-pow-exchange-ukraine/74706142"
+  ],
+  "source_names": [
+    "The Irish Times",
+    "AP (via WPBF)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ucrania",
+    "#Rusia",
+    "#Ukraine",
+    "#Belarus"
+  ],
+  "summary_es": "El canje prevé 3.404 prisioneros, 1.702 por cada parte, entre martes y miércoles en la frontera entre Belarús y Ucrania.",
+  "summary_en": "The plan covers 3,404 prisoners, 1,702 from each side, on Tuesday and Wednesday at the Belarus-Ukraine border.",
+  "highlight_es": "mayor canje de prisioneros",
+  "highlight_en": "largest prisoner swap",
+  "visual_label": "Gómel",
+  "image_prompt": "Row of plain white buses parked on a snowy road beside a quiet border checkpoint with raised barrier, pine forest and pale winter light in the background, wide cinematic view, no people",
+  "map": {
+    "focus": [
+      "Belarus",
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 52.43,
+      "lon": 31.0,
+      "label": "Gómel"
+    },
+    "labels": {
+      "Belarus": "Belarús",
+      "Ukraine": "Ucrania"
+    }
+  }
+}

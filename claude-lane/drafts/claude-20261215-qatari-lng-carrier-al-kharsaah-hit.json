@@ -1,0 +1,53 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-15T13:00:08Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261215-qatari-lng-carrier-al-kharsaah-hit",
+  "category": "Security / Geopolitics",
+  "headline": "Qatari LNG carrier Al Kharsaah hit by 'unidentified object' in Strait of Hormuz",
+  "headline_es": "Un objeto no identificado golpea al buque gasero catarí Al Kharsaah en el estrecho de Ormuz",
+  "caption_en": "The Qatari liquefied natural gas carrier Al Kharsaah was struck by an \"unidentified object\" on Monday while crossing the Strait of Hormuz, its owner Nakilat said. No crew members were injured, and the company is assessing any possible pollution or environmental impact. Nakilat did not say who was responsible. Another of its carriers was hit in the Gulf a week earlier.",
+  "caption_es": "El buque catarí de gas natural licuado Al Kharsaah fue alcanzado el lunes por un \"objeto no identificado\" mientras cruzaba el estrecho de Ormuz, informó su propietaria, Nakilat. Ningún tripulante resultó herido y la empresa evalúa una posible contaminación o impacto ambiental. Nakilat no señaló a ningún responsable. Otro de sus buques fue alcanzado en el Golfo una semana antes.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+    "https://www.arabtimesonline.com/news/qatar-lng-carrier-al-kharsaah-hit-in-strait-of-hormuz/",
+    "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Arab Times",
+    "OilPrice.com"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Qatar",
+    "#Ormuz",
+    "#Hormuz",
+    "#LNG"
+  ],
+  "summary_es": "La naviera Nakilat informa que no hay heridos y evalúa un posible impacto ambiental. No señala a ningún responsable.",
+  "summary_en": "Owner Nakilat reports no injuries and is assessing possible environmental impact. It did not say who was responsible.",
+  "highlight_es": "objeto no identificado",
+  "highlight_en": "unidentified object",
+  "visual_label": "Ormuz",
+  "image_prompt": "Generic liquefied natural gas carrier with large white domed tanks sailing through a narrow sea strait, arid rocky mountains in the hazy distance, calm water at dawn, wide cinematic view, no markings",
+  "map": {
+    "focus": [
+      "Iran",
+      "Oman"
+    ],
+    "marker": {
+      "lat": 26.57,
+      "lon": 56.25,
+      "label": "Estrecho de Ormuz"
+    },
+    "labels": {
+      "Iran": "Irán",
+      "Oman": "Omán"
+    }
+  }
+}

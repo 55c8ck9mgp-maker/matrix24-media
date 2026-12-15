@@ -1,0 +1,36 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-15T13:00:08Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261215-eu-states-back-tesla-assisted-driving",
+  "category": "Technology",
+  "headline": "EU countries vote to approve Tesla's assisted driving system across the bloc",
+  "headline_es": "Los países de la UE aprueban el sistema de conducción asistida de Tesla en todo el bloque",
+  "caption_en": "European Union member states voted on Tuesday to back Tesla's assisted driving software for use across the bloc, a European Commission spokesperson said. The system, previously called Full Self-Driving (Supervised), is already recognised in 12 EU countries. The wider rollout is not live yet: Tesla says it will begin once the Commission publishes the approval.",
+  "caption_es": "Los Estados miembros de la Unión Europea votaron este martes a favor del uso en todo el bloque del software de conducción asistida de Tesla, según un portavoz de la Comisión Europea. El sistema, antes llamado Full Self-Driving (Supervised), ya está reconocido en 12 países de la UE. El despliegue general aún no ha comenzado: Tesla afirma que arrancará cuando la Comisión publique la aprobación.",
+  "source_urls": [
+    "https://sg.news.yahoo.com/tesla-gets-eu-approval-assisted-121546161.html",
+    "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+  ],
+  "source_names": [
+    "AFP (via Yahoo News)",
+    "Electrek"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Tesla",
+    "#UE",
+    "#EU",
+    "#Tecnología"
+  ],
+  "summary_es": "Los Estados miembros respaldaron el sistema, ya reconocido en 12 países. El despliegue espera la publicación de la Comisión Europea.",
+  "summary_en": "Member states backed the system, already recognised in 12 countries. Rollout awaits publication by the European Commission.",
+  "highlight_es": "conducción asistida",
+  "highlight_en": "assisted driving",
+  "visual_label": "Conducción asistida",
+  "image_prompt": "Interior view from the driver's seat of a generic unbranded modern electric car on a European highway at dusk, abstract glowing lane lines on the road ahead, wide cinematic view, no people, no text"
+}
