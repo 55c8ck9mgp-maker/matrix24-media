@@ -1,0 +1,74 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-16T06:57:52.099Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-16",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-16",
+  "caption_es": "Resumen del día:\n1️⃣ Acusan a un hombre de 29 homicidios por el desastre minero de Pike River en Nueva Zelanda\n2️⃣ El G20 cierra con una declaración que omite Ucrania y el clima; Brasil no la firma\n3️⃣ Trump dice al G20 que EE. UU. rechaza un régimen global de IA y hablará con Xi\n4️⃣ El Banco Central de Chile sube la tasa de interés al 4,75 %, la primera alza en cuatro años",
+  "caption_en": "Today's summary:\n1️⃣ Man faces 29 manslaughter charges over New Zealand's 2010 Pike River mine disaster\n2️⃣ G20 summit ends with a declaration that omits Ukraine and climate; Brazil declines to sign\n3️⃣ Trump tells the G20 the US 'totally rejects' global AI rules, will discuss guardrails with Xi\n4️⃣ Chile's central bank raises its key rate to 4.75%, the first hike in four years",
+  "source_urls": [
+    "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394",
+    "https://www.1news.co.nz/2026/12/16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/",
+    "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+    "https://www.newser.com/story/401731/g20s-doral-declaration-sidesteps-ukraine-war.html",
+    "https://wifc.com/2026/12/15/trump-tells-world-leaders-us-rejects-over-regulation-of-ai/",
+    "https://english.aawsat.com/technology/5353090-trump-tells-g20-us-%E2%80%98totally-rejects%E2%80%99-global-ai-oversight",
+    "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
+    "https://www.elmostrador.cl/mercados/2026/12/15/banco-central-sorprende-y-sube-tasa-de-interes-en-pleno-gallito-por-el-ife-para-cesantes/"
+  ],
+  "source_names": [
+    "ABC News Australia",
+    "1News",
+    "Al Jazeera",
+    "Newser",
+    "Reuters (via WIFC)",
+    "Asharq Al-Awsat",
+    "The Clinic",
+    "El Mostrador"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#PikeRiver",
+    "#NewZealand",
+    "#NuevaZelanda",
+    "#G20",
+    "#Brazil",
+    "#Brasil",
+    "#Climate",
+    "#AI",
+    "#InteligenciaArtificial",
+    "#Trump",
+    "#Chile",
+    "#Economía"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261216-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261216-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261216-pike-river-mine-manslaughter-charges",
+      "claude-20261216-g20-doral-declaration-omits-ukraine-and-climate",
+      "claude-20261215-trump-rejects-global-ai-rules-at-g20",
+      "claude-20261216-chile-raises-rate-first-time-in-four-years"
+    ],
+    "total_seconds": 66
+  },
+  "publish_attempt_id": "2962e71c-a9f0-4d62-9993-7eba92b6e3c8",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-16T06:58:40.141Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-16T06:58:40.141Z",
+      "event": "reserved",
+      "publish_attempt_id": "2962e71c-a9f0-4d62-9993-7eba92b6e3c8"
+    }
+  ],
+  "reserved_at": "2026-12-16T06:58:40.141Z"
+}
