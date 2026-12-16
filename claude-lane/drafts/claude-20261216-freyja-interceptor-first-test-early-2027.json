@@ -1,0 +1,53 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-freyja-interceptor-first-test-early-2027",
+  "status": "draft",
+  "created_at": "2026-12-16T19:01:25Z",
+  "category": "Security / Geopolitics",
+  "headline": "Macron says Ukraine-Europe Freyja missile interceptor will have its first test in early 2027",
+  "headline_es": "Macron anuncia para inicios de 2027 la primera prueba del interceptor ucranio-europeo Freyja",
+  "caption_en": "French President Emmanuel Macron said Wednesday that the first test of Freyja, a ballistic missile interceptor being developed by Ukraine and European partners, is planned for early 2027. He spoke in Paris, where he met Ukrainian President Volodymyr Zelensky. The project will be headquartered in Denmark and is expected to be completed during 2027.",
+  "caption_es": "El presidente francés, Emmanuel Macron, dijo el miércoles que la primera prueba de Freyja, un interceptor de misiles balísticos que desarrollan Ucrania y socios europeos, está prevista para inicios de 2027. Habló en París, donde se reunió con el presidente ucraniano, Volodímir Zelenski. El proyecto tendrá su sede en Dinamarca y se espera completarlo durante 2027.",
+  "summary_es": "El sistema contra misiles balísticos tendrá su sede en Dinamarca y se espera completarlo en 2027. Macron lo anunció tras reunirse con Zelenski en París.",
+  "summary_en": "The system against ballistic missiles will be headquartered in Denmark and is expected to be completed in 2027. Macron met Zelensky in Paris.",
+  "highlight_es": "interceptor",
+  "highlight_en": "missile interceptor",
+  "visual_label": "Freyja",
+  "image_prompt": "Generic mobile air defense launcher with upright canisters in an open field at dawn, radar vehicle nearby, light mist and dramatic clouds, no markings, wide cinematic view",
+  "map": {
+    "focus": [
+      "France",
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 48.86,
+      "lon": 2.35,
+      "label": "París"
+    },
+    "labels": {
+      "France": "Francia",
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://uk.news.yahoo.com/macron-pushes-back-trump-calling-154023158.html",
+    "https://thedefensepost.com/2026/12/16/freyja-ballistic-interceptor/",
+    "https://uk.lapresse.it/world-en/2026/12/16/ukraine-macron-first-test-of-the-anti-ballistic-system-in-early-2027/"
+  ],
+  "source_names": [
+    "RFI via Yahoo News",
+    "The Defense Post",
+    "LaPresse"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ukraine",
+    "#France",
+    "#Freyja",
+    "#Defense"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

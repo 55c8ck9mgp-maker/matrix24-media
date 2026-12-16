@@ -1,0 +1,53 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-eu-and-india-sign-free-trade-deal",
+  "status": "draft",
+  "created_at": "2026-12-16T19:01:25Z",
+  "category": "Economy",
+  "headline": "EU and India sign free trade deal in Brussels covering about 2 billion people",
+  "headline_es": "La UE y la India firman un acuerdo de libre comercio para unos 2.000 millones de personas",
+  "caption_en": "The European Union and India signed a free trade agreement in Brussels on Wednesday during a visit by Prime Minister Narendra Modi. The deal covers a market of about 2 billion people and is expected to save European exporters about €4 billion a year in duties. The EU also pledged €500 million for a climate partnership with India. The European Parliament must still give its consent.",
+  "caption_es": "La Unión Europea y la India firmaron el miércoles en Bruselas un acuerdo de libre comercio, durante una visita del primer ministro Narendra Modi. El pacto abarca un mercado de unos 2.000 millones de personas y ahorraría a los exportadores europeos unos 4.000 millones de euros al año en aranceles. La UE también prometió 500 millones de euros para una alianza climática con la India. Falta el visto bueno del Parlamento Europeo.",
+  "summary_es": "El pacto se firmó durante la visita de Narendra Modi a Bruselas. Ahorraría a los exportadores europeos unos 4.000 millones de euros al año y aún requiere el aval del Parlamento Europeo.",
+  "summary_en": "The pact was signed during Narendra Modi's visit to Brussels. It could save European exporters about €4 billion a year and still needs the European Parliament's consent.",
+  "highlight_es": "libre comercio",
+  "highlight_en": "free trade deal",
+  "visual_label": "UE-India",
+  "image_prompt": "Large container port at sunrise with stacked colorful containers, cranes loading a cargo ship, new cars lined up on the quay, calm sea, wide cinematic view",
+  "map": {
+    "focus": [
+      "India",
+      "Belgium"
+    ],
+    "marker": {
+      "lat": 50.85,
+      "lon": 4.35,
+      "label": "Bruselas"
+    },
+    "labels": {
+      "India": "India",
+      "Belgium": "Bélgica"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
+    "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html",
+    "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"
+  ],
+  "source_names": [
+    "Euronews",
+    "Business Standard",
+    "The National"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#India",
+    "#EU",
+    "#Trade",
+    "#Economy"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
