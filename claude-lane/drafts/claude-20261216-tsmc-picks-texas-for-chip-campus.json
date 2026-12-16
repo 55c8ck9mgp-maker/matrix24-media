@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-tsmc-picks-texas-for-chip-campus",
+  "status": "draft",
+  "created_at": "2026-12-16T06:54:51Z",
+  "category": "Technology",
+  "headline": "TSMC picks Texas for a new $22.6 billion chip campus, governor says",
+  "headline_es": "TSMC elige Texas para un nuevo campus de chips de 22.600 millones de dólares",
+  "caption_en": "Taiwanese chipmaker TSMC has selected Brazos County, Texas, for a new semiconductor manufacturing campus with an investment of $22.6 billion, Governor Greg Abbott announced on Tuesday. The first phase is expected to create 2,099 jobs. Texas is offering more than $261 million in grants, while a county decision on a tax abatement is still pending.",
+  "caption_es": "El fabricante taiwanés de chips TSMC eligió el condado de Brazos, en Texas, para un nuevo campus de semiconductores con una inversión de 22.600 millones de dólares, anunció el martes el gobernador Greg Abbott. Se espera que la primera fase genere 2.099 empleos. Texas ofrece más de 261 millones de dólares en subvenciones, mientras sigue pendiente una decisión del condado sobre una rebaja fiscal.",
+  "summary_es": "El gobernador Greg Abbott anunció el proyecto en el condado de Brazos. La primera fase crearía 2.099 empleos; la rebaja fiscal del condado sigue pendiente.",
+  "summary_en": "Governor Greg Abbott announced the Brazos County project. The first phase is expected to create 2,099 jobs; a county tax abatement is still pending.",
+  "highlight_es": "22.600 millones",
+  "highlight_en": "$22.6 billion",
+  "visual_label": "Chips",
+  "image_prompt": "Modern semiconductor factory campus on wide flat prairie at golden hour, large white industrial buildings, with a close-up silicon wafer reflecting rainbow light in the foreground, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 30.63,
+      "lon": -96.33,
+      "label": "Brazos, Texas"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html",
+    "https://www.kbtx.com/2026/12/15/gov-abbott-announces-tsmc-has-selected-brazos-county-commissioners-approve-agreement-negotiate/"
+  ],
+  "source_names": [
+    "Yahoo Finance (Reuters)",
+    "KBTX"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#TSMC",
+    "#Texas",
+    "#Chips",
+    "#Semiconductores"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-pike-river-mine-manslaughter-charges",
+  "status": "draft",
+  "created_at": "2026-12-16T06:54:51Z",
+  "category": "World",
+  "headline": "Man faces 29 manslaughter charges over New Zealand's 2010 Pike River mine disaster",
+  "headline_es": "Acusan a un hombre de 29 homicidios por el desastre minero de Pike River en Nueva Zelanda",
+  "caption_en": "New Zealand police have filed 29 manslaughter charges against one person over the 2010 explosion at the Pike River coal mine, which killed 29 workers. The accused, who cannot be named for now, is in custody overseas, and police are seeking their return to New Zealand. The blast occurred on November 19, 2010, north of Greymouth on the South Island.",
+  "caption_es": "La policía de Nueva Zelanda presentó 29 cargos de homicidio involuntario contra una persona por la explosión de 2010 en la mina de carbón Pike River, que mató a 29 trabajadores. La persona acusada, cuya identidad no puede revelarse por ahora, está detenida en el extranjero y la policía busca su traslado a Nueva Zelanda. La explosión ocurrió el 19 de noviembre de 2010 al norte de Greymouth, en la Isla Sur.",
+  "summary_es": "La persona acusada está detenida en el extranjero y la policía busca su traslado a Nueva Zelanda. La explosión de 2010 mató a 29 trabajadores.",
+  "summary_en": "The accused is in custody overseas and police are seeking their return to New Zealand. The 2010 explosion killed 29 workers.",
+  "highlight_es": "29 homicidios",
+  "highlight_en": "29 manslaughter charges",
+  "visual_label": "Pike River",
+  "image_prompt": "Quiet coal mine tunnel entrance set in misty, forested mountains, wet gravel road and rail tracks leading to the portal, soft overcast light, solemn mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "New Zealand"
+    ],
+    "marker": {
+      "lat": -42.45,
+      "lon": 171.21,
+      "label": "Greymouth"
+    },
+    "labels": {
+      "New Zealand": "Nueva Zelanda"
+    }
+  },
+  "source_urls": [
+    "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394",
+    "https://www.1news.co.nz/2026/12/16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/"
+  ],
+  "source_names": [
+    "ABC News Australia",
+    "1News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#PikeRiver",
+    "#NewZealand",
+    "#NuevaZelanda"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

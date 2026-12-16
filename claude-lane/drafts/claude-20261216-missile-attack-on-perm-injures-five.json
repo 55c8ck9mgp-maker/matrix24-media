@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-missile-attack-on-perm-injures-five",
+  "status": "draft",
+  "created_at": "2026-12-16T06:54:51Z",
+  "category": "Security / Geopolitics",
+  "headline": "Missile attack on Russia's Perm injures five; gunpowder plant reportedly hit",
+  "headline_es": "Ataque con misiles en Perm, Rusia, deja cinco heridos; reportan impacto en fábrica de pólvora",
+  "caption_en": "Five people were injured in an overnight missile attack on the Russian city of Perm, in the Urals, according to regional authorities. Monitoring channels on Telegram said the target was the Perm gunpowder plant; officials did not name the facility. Ukraine had not publicly claimed responsibility, the Kyiv Independent reported.",
+  "caption_es": "Cinco personas resultaron heridas en un ataque nocturno con misiles contra la ciudad rusa de Perm, en los Urales, según las autoridades regionales. Canales de seguimiento en Telegram señalaron que el blanco fue la fábrica de pólvora de Perm; las autoridades no identificaron la instalación. Ucrania no había reivindicado públicamente el ataque, informó el Kyiv Independent.",
+  "summary_es": "Las autoridades regionales informaron de cinco heridos, sin identificar la instalación. Canales de Telegram apuntan a la fábrica de pólvora de Perm.",
+  "summary_en": "Regional authorities reported five injured but did not name the facility. Telegram channels point to the Perm gunpowder plant.",
+  "highlight_es": "cinco heridos",
+  "highlight_en": "injures five",
+  "visual_label": "Perm",
+  "image_prompt": "Snow-covered industrial district at night beside a wide frozen river, factory chimneys with steam under a dark blue sky, distant city lights, tense quiet atmosphere, wide cinematic view, no explosions, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Russia"
+    ],
+    "marker": {
+      "lat": 58.01,
+      "lon": 56.25,
+      "label": "Perm"
+    },
+    "labels": {
+      "Russia": "Rusia"
+    }
+  },
+  "source_urls": [
+    "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
+    "https://unitel.bo/noticias/agencias/ucrania-ataca-con-misiles-una-fabrica-de-polvora-en-los-urales-MH25552860"
+  ],
+  "source_names": [
+    "Kyiv Independent",
+    "Unitel (EFE)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Perm",
+    "#Russia",
+    "#Ukraine",
+    "#Rusia"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

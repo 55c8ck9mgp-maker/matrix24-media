@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-cuba-announces-pardon-for-709-prisoners",
+  "status": "draft",
+  "created_at": "2026-12-16T06:54:51Z",
+  "category": "Colombia / Latin America",
+  "headline": "Cuba announces Christmas pardon for 709 prisoners",
+  "headline_es": "Cuba anuncia un indulto navideño para 709 presos",
+  "caption_en": "Cuba's government announced on Tuesday a presidential pardon for 709 prisoners before the end of their sentences, on the occasion of Christmas, and said it had informed the Vatican. The statement gave no release date and did not say whether political prisoners are included. It is the third such release process announced by Havana this year.",
+  "caption_es": "El Gobierno de Cuba anunció el martes un indulto presidencial para 709 presos antes de cumplir su condena, con motivo de la Navidad, y dijo que lo comunicó al Vaticano. El comunicado no precisó fechas de excarcelación ni si se incluye a presos políticos. Es el tercer proceso de este tipo anunciado por La Habana este año.",
+  "summary_es": "La Habana informó de la medida al Vaticano. El comunicado no precisó fechas ni si se incluye a presos políticos.",
+  "summary_en": "Havana informed the Vatican of the measure. The statement gave no dates and did not say whether political prisoners are included.",
+  "highlight_es": "indulto navideño",
+  "highlight_en": "Christmas pardon",
+  "visual_label": "Cuba",
+  "image_prompt": "Open iron gate in an old colonial stone wall, warm Caribbean morning light falling on an empty cobblestone street, palm trees and calm sea in the distance, hopeful symbolic mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Cuba"
+    ],
+    "marker": {
+      "lat": 23.11,
+      "lon": -82.37,
+      "label": "La Habana"
+    },
+    "labels": {
+      "Cuba": "Cuba"
+    }
+  },
+  "source_urls": [
+    "https://www.infobae.com/cuba/2026/12/16/cuba-anuncio-un-indulto-para-709-personas-sancionadas-antes-de-navidad/",
+    "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
+  ],
+  "source_names": [
+    "Infobae",
+    "El Tiempo (EFE)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Cuba",
+    "#LaHabana",
+    "#Indulto",
+    "#LatinAmerica"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
