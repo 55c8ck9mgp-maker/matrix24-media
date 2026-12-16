@@ -1,0 +1,46 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-european-parliament-approves-indonesia-trade-deal",
+  "status": "draft",
+  "created_at": "2026-12-16T12:55:35Z",
+  "category": "Economy",
+  "headline": "European Parliament approves EU trade and investment deals with Indonesia",
+  "headline_es": "El Parlamento Europeo aprueba los acuerdos de comercio e inversión de la UE con Indonesia",
+  "caption_en": "The European Parliament on Wednesday approved the European Union's free trade and investment protection agreements with Indonesia. The trade deal removes duties on more than 90% of products and is expected to save EU exporters about 650 million euros in duties. It also aims to secure European access to critical minerals such as nickel.",
+  "caption_es": "El Parlamento Europeo aprobó el miércoles los acuerdos de libre comercio y de protección de inversiones de la Unión Europea con Indonesia. El pacto comercial elimina aranceles para más del 90 % de los productos y se prevé que ahorre a los exportadores de la UE unos 650 millones de euros en aranceles. También busca asegurar el acceso europeo a minerales críticos como el níquel.",
+  "summary_es": "El pacto elimina aranceles para más del 90 % de los productos y busca asegurar el acceso europeo a minerales críticos como el níquel.",
+  "summary_en": "The pact removes duties on more than 90% of products and aims to secure European access to critical minerals such as nickel.",
+  "highlight_es": "Indonesia",
+  "highlight_en": "Indonesia",
+  "visual_label": "UE-Indonesia",
+  "image_prompt": "Large container port in a tropical setting at sunrise, stacked colourful containers, cranes loading a cargo ship, green hills in the background, calm sea, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Indonesia"
+    ],
+    "labels": {
+      "Indonesia": "Indonesia"
+    }
+  },
+  "source_urls": [
+    "https://finance.yahoo.com/news/eu-indonesia-trade-deal-clears-121156356.html",
+    "https://press.news/cs/article/280030-more-trade-with-indonesia-less-dependence-on-china",
+    "https://www.reneweuropegroup.eu/news/2026-12-16/eu-indonesia-renew-europe-welcomes-a-strong-partnership-with-southeast-asias-leading-economy"
+  ],
+  "source_names": [
+    "Reuters (Yahoo Finance)",
+    "European Parliament (press.news)",
+    "Renew Europe"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Indonesia",
+    "#EU",
+    "#Trade",
+    "#Comercio"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

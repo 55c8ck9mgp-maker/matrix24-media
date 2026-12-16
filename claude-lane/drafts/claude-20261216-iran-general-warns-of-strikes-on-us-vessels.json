@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-iran-general-warns-of-strikes-on-us-vessels",
+  "status": "draft",
+  "created_at": "2026-12-16T12:55:35Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iranian general warns of possible preemptive operations against US vessels over blockade",
+  "headline_es": "General iraní advierte de posibles operaciones preventivas contra buques de EE. UU. por el bloqueo",
+  "caption_en": "Iranian Brigadier General Ahmad-Reza Pourdastan, head of the army's strategic studies centre, warned on Wednesday of possible preemptive operations against US vessels if the naval blockade continues. A day earlier, Supreme National Security Council secretary Mohsen Rezaei said the armed forces had been ordered to break the blockade in stages. The US reimposed it in July.",
+  "caption_es": "El general de brigada iraní Ahmad-Reza Pourdastan, jefe del centro de estudios estratégicos del ejército, advirtió el miércoles de posibles operaciones preventivas contra buques de EE. UU. si continúa el bloqueo naval. Un día antes, Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional, dijo que las fuerzas armadas tienen órdenes de romper el bloqueo por etapas. EE. UU. lo reimpuso en julio.",
+  "summary_es": "La advertencia llega un día después de que el jefe de seguridad de Irán dijera que las fuerzas armadas tienen órdenes de romper por etapas el bloqueo naval de EE. UU.",
+  "summary_en": "The warning comes a day after Iran's security chief said the armed forces had orders to break the US naval blockade in stages.",
+  "highlight_es": "operaciones preventivas",
+  "highlight_en": "preemptive operations",
+  "visual_label": "Ormuz",
+  "image_prompt": "Grey naval ship silhouette on a calm hazy sea at dusk near a rocky arid coastline, distant cargo ships on the horizon, tense quiet atmosphere, wide cinematic view, no people, no explosions, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Iran"
+    ],
+    "marker": {
+      "lat": 26.57,
+      "lon": 56.25,
+      "label": "Estrecho de Ormuz"
+    },
+    "labels": {
+      "Iran": "Irán"
+    }
+  },
+  "source_urls": [
+    "https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade",
+    "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+    "https://www.newarab.com/news/iran-orders-military-break-us-blockade-qatar-pushes-talks"
+  ],
+  "source_names": [
+    "Al Arabiya",
+    "Al Jazeera",
+    "The New Arab"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Iran",
+    "#Hormuz",
+    "#Irán",
+    "#Ormuz"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

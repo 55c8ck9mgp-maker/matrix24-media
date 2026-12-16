@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-uk-inflation-holds-at-3-6-percent",
+  "status": "draft",
+  "created_at": "2026-12-16T12:55:35Z",
+  "category": "Economy",
+  "headline": "UK inflation holds at 3.6% in November, a day before the Bank of England's rate decision",
+  "headline_es": "La inflación británica se mantiene en 3,6 % en noviembre, en vísperas de la decisión de tasas",
+  "caption_en": "UK consumer prices rose 3.6% in the 12 months to November, unchanged from October, official figures showed on Wednesday. Slower growth in transport costs was offset by upward pressure from clothing and food prices. The Bank of England announces its next interest rate decision on Thursday.",
+  "caption_es": "Los precios al consumidor en el Reino Unido subieron 3,6 % en los 12 meses hasta noviembre, sin cambios frente a octubre, según cifras oficiales publicadas el miércoles. El menor avance de los costos de transporte fue compensado por la presión al alza de la ropa y los alimentos. El Banco de Inglaterra anuncia el jueves su próxima decisión sobre las tasas de interés.",
+  "summary_es": "El menor avance de los costos de transporte fue compensado por la ropa y los alimentos. El Banco de Inglaterra decide el jueves sobre las tasas.",
+  "summary_en": "Slower growth in transport costs was offset by clothing and food. The Bank of England decides on interest rates on Thursday.",
+  "highlight_es": "3,6 %",
+  "highlight_en": "3.6%",
+  "visual_label": "Inflación",
+  "image_prompt": "Shopping basket with bread, milk and vegetables on a supermarket counter beside a small stack of plain coins, blurred grey London-style street through the window, soft morning light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United Kingdom"
+    ],
+    "marker": {
+      "lat": 51.51,
+      "lon": -0.13,
+      "label": "Londres"
+    },
+    "labels": {
+      "United Kingdom": "Reino Unido"
+    }
+  },
+  "source_urls": [
+    "https://portfolio-adviser.com/uk-inflation-data-throws-a-curveball-ahead-of-monetary-policy-meeting/",
+    "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
+  ],
+  "source_names": [
+    "Portfolio Adviser",
+    "MoneyWeek"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#UK",
+    "#Inflation",
+    "#Economy",
+    "#Inflación"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

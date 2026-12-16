@@ -1,0 +1,38 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-cpj-counts-341-journalists-in-prison",
+  "status": "draft",
+  "created_at": "2026-12-16T12:55:35Z",
+  "category": "World",
+  "headline": "CPJ: 341 journalists were in prison worldwide on December 1, led by China and Israel",
+  "headline_es": "CPJ: 341 periodistas estaban presos en el mundo al 1 de diciembre, con China e Israel al frente",
+  "caption_en": "The Committee to Protect Journalists counted 341 journalists in prison worldwide as of December 1, according to its annual census published Wednesday. China held the most, with 45, followed by Israel with 37, all Palestinian, and Russia with 31. The Middle East and North Africa was the region with the most jailed journalists for the first time since 2008.",
+  "caption_es": "El Comité para la Protección de los Periodistas (CPJ) contabilizó 341 periodistas presos en el mundo al 1 de diciembre, según su censo anual publicado el miércoles. China encabeza la lista con 45, seguida de Israel con 37, todos palestinos, y Rusia con 31. Oriente Medio y el Norte de África fue la región con más periodistas encarcelados por primera vez desde 2008.",
+  "summary_es": "China tenía 45 periodistas presos, Israel 37, todos palestinos, y Rusia 31, según el censo anual del CPJ.",
+  "summary_en": "China held 45 journalists, Israel 37, all Palestinian, and Russia 31, according to CPJ's annual census.",
+  "highlight_es": "341 periodistas",
+  "highlight_en": "341 journalists",
+  "visual_label": "Prensa",
+  "image_prompt": "Reporter's notebook, pen, old camera and microphone resting on a bare concrete table, shadow of window bars falling across them, muted cold light, symbolic still life, wide cinematic view, no people, no text, no logos, no flags",
+  "source_urls": [
+    "https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/",
+    "https://www.newarab.com/news/israel-named-middle-easts-worst-jailer-journalists-2026",
+    "https://www.laregione.ch/estero/estero/1968967/giornalisti-israele-cpj-incarcerati-mondo-dicembre"
+  ],
+  "source_names": [
+    "CPJ",
+    "The New Arab",
+    "laRegione (ATS/AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#PressFreedom",
+    "#Journalism",
+    "#LibertadDePrensa",
+    "#CPJ"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
