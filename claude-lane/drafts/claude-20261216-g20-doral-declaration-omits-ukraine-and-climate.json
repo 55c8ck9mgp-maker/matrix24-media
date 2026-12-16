@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-g20-doral-declaration-omits-ukraine-and-climate",
+  "status": "draft",
+  "created_at": "2026-12-16T00:55:52Z",
+  "category": "World",
+  "headline": "G20 summit ends with a declaration that omits Ukraine and climate; Brazil declines to sign",
+  "headline_es": "El G20 cierra con una declaración que omite Ucrania y el clima; Brasil no la firma",
+  "caption_en": "The G20 summit in Doral, Florida, ended on Tuesday with a \"Doral Declaration\" that makes no mention of the war in Ukraine or climate change. Brazil declined to endorse the text, and its government criticized the silence on climate and renewable energy. The document also leaves out the war with Iran.",
+  "caption_es": "La cumbre del G20 en Doral, Florida, terminó el martes con una \"Declaración de Doral\" que no menciona la guerra en Ucrania ni el cambio climático. Brasil no respaldó el texto y su gobierno criticó el silencio sobre el clima y las energías renovables. El documento tampoco menciona la guerra con Irán.",
+  "summary_es": "El gobierno brasileño criticó que la \"Declaración de Doral\" guarde silencio sobre el clima y las energías renovables.",
+  "summary_en": "Brazil's government criticized the \"Doral Declaration\" for its silence on climate change and renewable energy.",
+  "highlight_es": "omite Ucrania y el clima",
+  "highlight_en": "omits Ukraine and climate",
+  "visual_label": "G20 Doral",
+  "image_prompt": "Empty grand conference hall with a large round table, rows of vacant leather chairs and a closed document folder with a pen, palm trees visible through tall windows at dusk, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United States of America",
+      "Brazil"
+    ],
+    "marker": {
+      "lat": 25.82,
+      "lon": -80.34,
+      "label": "Doral"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos",
+      "Brazil": "Brasil"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+    "https://www.newser.com/story/401731/g20s-doral-declaration-sidesteps-ukraine-war.html"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Newser"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#G20",
+    "#Brazil",
+    "#Brasil",
+    "#Climate"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

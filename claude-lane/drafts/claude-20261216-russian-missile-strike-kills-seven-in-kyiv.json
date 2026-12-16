@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-russian-missile-strike-kills-seven-in-kyiv",
+  "status": "draft",
+  "created_at": "2026-12-16T00:55:52Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian missile strike kills seven in Kyiv on the day of a record prisoner swap",
+  "headline_es": "Un ataque ruso con misiles mata a siete personas en Kiev el día de un canje récord",
+  "caption_en": "A Russian missile attack on Kyiv on Tuesday evening killed at least seven people and wounded 10, four of them children, Mayor Vitali Klitschko said. Infrastructure was hit, with possible effects on heating. Another person was killed in Dnipro. President Volodymyr Zelensky said Moscow was doing everything to keep peace from getting closer, as the two sides carried out the war's largest prisoner exchange.",
+  "caption_es": "Un ataque ruso con misiles contra Kiev mató el martes por la noche al menos a siete personas e hirió a 10, cuatro de ellas menores, según el alcalde Vitali Klitschko. Resultó alcanzada una infraestructura, con posibles efectos en la calefacción. Otra persona murió en Dnipró. El presidente Volodímir Zelenski dijo que Moscú hace todo lo posible para que la paz no se acerque, mientras ambos bandos realizaban el mayor canje de prisioneros de la guerra.",
+  "summary_es": "El alcalde Klitschko informó de 10 heridos, cuatro de ellos menores. Otra persona murió en Dnipró.",
+  "summary_en": "Mayor Klitschko said 10 people were wounded, four of them children. Another person was killed in Dnipro.",
+  "highlight_es": "siete personas en Kiev",
+  "highlight_en": "seven in Kyiv",
+  "visual_label": "Kiev",
+  "image_prompt": "Quiet Eastern European city skyline on a winter night, apartment blocks with a few lit windows, searchlight beams crossing low clouds, snow on rooftops, dark blue tones, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 50.45,
+      "lon": 30.52,
+      "label": "Kiev"
+    },
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "source_urls": [
+    "https://gvwire.com/2026/12/15/russian-missile-attack-kills-seven-in-kyiv-zelenskiy-says-moscow-hurting-peace-efforts/",
+    "https://www.kyivpost.com/post/93060"
+  ],
+  "source_names": [
+    "Reuters (via GV Wire)",
+    "Kyiv Post"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ukraine",
+    "#Ucrania",
+    "#Kyiv",
+    "#Kiev"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

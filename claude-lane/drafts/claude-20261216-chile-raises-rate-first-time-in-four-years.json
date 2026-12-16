@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261216-chile-raises-rate-first-time-in-four-years",
+  "status": "draft",
+  "created_at": "2026-12-16T00:55:52Z",
+  "category": "Colombia / Latin America",
+  "headline": "Chile's central bank raises its key rate to 4.75%, the first hike in four years",
+  "headline_es": "El Banco Central de Chile sube la tasa de interés al 4,75 %, la primera alza en cuatro años",
+  "caption_en": "Chile's central bank raised its benchmark interest rate by a quarter point to 4.75% on Tuesday, its first increase in four years. Four board members backed the move, while Vice President Alberto Naudon favored a half-point hike. The bank now expects inflation to return to its 3% target in mid-2028.",
+  "caption_es": "El Banco Central de Chile subió el martes su tasa de interés de referencia en un cuarto de punto, hasta el 4,75 %, su primera alza en cuatro años. Cuatro consejeros apoyaron la medida, mientras que el vicepresidente Alberto Naudon prefería un aumento de medio punto. El organismo prevé ahora que la inflación vuelva a la meta del 3 % a mediados de 2028.",
+  "summary_es": "El organismo prevé que la inflación vuelva a la meta del 3 % a mediados de 2028.",
+  "summary_en": "The bank expects inflation to return to its 3% target in mid-2028.",
+  "highlight_es": "4,75 %",
+  "highlight_en": "4.75%",
+  "visual_label": "Chile",
+  "image_prompt": "Modern South American city skyline with glass towers beneath snow-capped Andes mountains at golden hour, stacks of plain coins rising in the foreground, symbolic of interest rates, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Chile"
+    ],
+    "marker": {
+      "lat": -33.44,
+      "lon": -70.65,
+      "label": "Santiago"
+    },
+    "labels": {
+      "Chile": "Chile"
+    }
+  },
+  "source_urls": [
+    "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
+    "https://www.elmostrador.cl/mercados/2026/12/15/banco-central-sorprende-y-sube-tasa-de-interes-en-pleno-gallito-por-el-ife-para-cesantes/"
+  ],
+  "source_names": [
+    "The Clinic",
+    "El Mostrador"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Chile",
+    "#Economía",
+    "#Inflation",
+    "#BancoCentral"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
