@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-philippine-vp-sara-duterte-removed",
+  "status": "draft",
+  "created_at": "2026-12-17T18:57:45Z",
+  "category": "World",
+  "headline": "Philippine Senate removes Vice President Sara Duterte and bars her from office",
+  "headline_es": "El Senado filipino destituye a la vicepresidenta Sara Duterte y la inhabilita",
+  "caption_en": "Philippine senators voted 15 to 4 on Thursday to convict Vice President Sara Duterte at her impeachment trial over unexplained wealth. She was removed from office and banned from holding public office. Duterte, daughter of former president Rodrigo Duterte, has denied wrongdoing and had announced a 2028 presidential run.",
+  "caption_es": "Los senadores filipinos votaron el jueves por 15 a 4 para condenar a la vicepresidenta Sara Duterte en su juicio político por riqueza injustificada. Fue destituida e inhabilitada para ejercer cargos públicos. Duterte, hija del expresidente Rodrigo Duterte, ha negado haber cometido irregularidades y había anunciado su candidatura presidencial para 2028.",
+  "summary_es": "Fue condenada por 15 votos a 4 por riqueza injustificada. Duterte, que niega irregularidades, aspiraba a la presidencia en 2028.",
+  "summary_en": "She was convicted 15-4 over unexplained wealth. Duterte, who denies wrongdoing, had planned to run for president in 2028.",
+  "highlight_es": "destituye",
+  "highlight_en": "removes",
+  "visual_label": "Juicio político",
+  "image_prompt": "Empty ornate leather chair on a raised podium inside a wood-panelled senate chamber, wooden gavel on the desk in the foreground, warm tropical light through tall windows, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Philippines"
+    ],
+    "marker": {
+      "lat": 14.599,
+      "lon": 120.984,
+      "label": "Manila"
+    },
+    "labels": {
+      "Philippines": "Filipinas"
+    }
+  },
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+    "https://capitalfm.africa/sara-duterte-ousted-as-philippines-vice-president-and-banned-from-politics/",
+    "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+  ],
+  "source_names": [
+    "AP (PBS NewsHour)",
+    "BBC (Capital FM)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Philippines",
+    "#Filipinas",
+    "#SaraDuterte",
+    "#World"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

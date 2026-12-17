@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-ecb-raises-deposit-rate-to-2-75",
+  "status": "draft",
+  "created_at": "2026-12-17T18:57:45Z",
+  "category": "Economy",
+  "headline": "ECB raises its key interest rate to 2.75%, its third hike of 2026",
+  "headline_es": "El BCE sube su tipo de interés clave al 2,75%, su tercera alza de 2026",
+  "caption_en": "The European Central Bank raised its three key interest rates by a quarter point on Thursday, taking the deposit rate from 2.50% to 2.75% as of December 23. It said the energy shock that began in March has been more persistent. Its staff now expect inflation to average 3.1% in both 2026 and 2027, before easing to 2.3% in 2028.",
+  "caption_es": "El Banco Central Europeo subió el jueves un cuarto de punto sus tres tipos de interés oficiales y llevó la tasa de depósito del 2,50% al 2,75% a partir del 23 de diciembre. Señaló que el shock energético iniciado en marzo ha sido más persistente. Sus expertos prevén ahora una inflación media del 3,1% tanto en 2026 como en 2027, antes de bajar al 2,3% en 2028.",
+  "summary_es": "La tasa de depósito pasa del 2,50% al 2,75% desde el 23 de diciembre. El BCE prevé una inflación del 3,1% en 2026 y 2027 por la energía.",
+  "summary_en": "The deposit rate goes from 2.50% to 2.75% on December 23. The ECB sees inflation at 3.1% in 2026 and 2027 amid the energy shock.",
+  "highlight_es": "2,75%",
+  "highlight_en": "2.75%",
+  "visual_label": "BCE al 2,75%",
+  "image_prompt": "Tall modern glass twin-tower office building beside a river in a European financial district at dawn, stacked plain coins in the soft-focus foreground, cool blue light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Germany"
+    ],
+    "marker": {
+      "lat": 50.109,
+      "lon": 8.703,
+      "label": "Fráncfort"
+    },
+    "labels": {
+      "Germany": "Alemania"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde"
+  ],
+  "source_names": [
+    "Euronews",
+    "European Central Bank",
+    "Babypips"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ECB",
+    "#BCE",
+    "#Economy",
+    "#Economía"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

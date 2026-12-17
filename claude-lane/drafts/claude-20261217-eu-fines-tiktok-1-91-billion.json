@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-eu-fines-tiktok-1-91-billion",
+  "status": "draft",
+  "created_at": "2026-12-17T18:57:45Z",
+  "category": "Technology",
+  "headline": "EU fines TikTok a record €1.91 billion over its addictive design",
+  "headline_es": "La UE multa a TikTok con un récord de 1.910 millones de euros por su diseño adictivo",
+  "caption_en": "The European Commission fined TikTok €1.91 billion on Thursday over its addictive design, the largest penalty yet under the Digital Services Act. It wants features such as infinite scrolling disabled and night-time use by minors blocked, with an action plan due by May 2027. TikTok strongly disagrees and says it will challenge the decision in court.",
+  "caption_es": "La Comisión Europea multó el jueves a TikTok con 1.910 millones de euros por su diseño adictivo, la mayor sanción impuesta hasta ahora con la Ley de Servicios Digitales. Exige desactivar funciones como el desplazamiento infinito y bloquear el uso nocturno por menores, con un plan de acción antes de que acabe mayo de 2027. TikTok está en total desacuerdo y afirma que recurrirá la decisión ante los tribunales.",
+  "summary_es": "Es la mayor multa bajo la Ley de Servicios Digitales. Bruselas exige desactivar el desplazamiento infinito; TikTok recurrirá ante los tribunales.",
+  "summary_en": "It is the largest fine under the Digital Services Act. Brussels wants infinite scrolling disabled; TikTok will go to court.",
+  "highlight_es": "1.910 millones de euros",
+  "highlight_en": "€1.91 billion",
+  "visual_label": "Multa récord",
+  "image_prompt": "Generic smartphone lying on a dark bedroom table at night, its blank screen glowing with abstract colored light trails that spiral endlessly, moody blue light, shallow depth of field, no people, no text, no logos, no app icons",
+  "map": {
+    "focus": [
+      "Belgium"
+    ],
+    "marker": {
+      "lat": 50.843,
+      "lon": 4.383,
+      "label": "Bruselas"
+    },
+    "labels": {
+      "Belgium": "Bélgica"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+    "https://www.gmanetwork.com/news/money/companies/1013010/tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs/story/"
+  ],
+  "source_names": [
+    "Euronews",
+    "Reuters (GMA News)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#TikTok",
+    "#EU",
+    "#Technology",
+    "#Tecnología"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

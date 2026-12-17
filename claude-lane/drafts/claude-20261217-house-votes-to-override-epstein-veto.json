@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-house-votes-to-override-epstein-veto",
+  "status": "draft",
+  "created_at": "2026-12-17T18:57:45Z",
+  "category": "World",
+  "headline": "US House votes 415-5 to override Trump's veto of Epstein files bill",
+  "headline_es": "La Cámara de EE. UU. vota 415-5 para anular el veto de Trump a la ley Epstein",
+  "caption_en": "The US House of Representatives voted 415-5 on Thursday to override President Donald Trump's veto of a second Epstein files bill. The measure would let victims and state attorneys general sue the federal government over unreleased records. A two-thirds vote in the Senate is also required for it to become law without his signature.",
+  "caption_es": "La Cámara de Representantes de Estados Unidos votó el jueves por 415 a 5 para anular el veto del presidente Donald Trump a una segunda ley sobre los archivos de Epstein. La medida permitiría a víctimas y fiscales generales estatales demandar al Gobierno federal por los documentos no divulgados. También se requieren dos tercios de los votos del Senado para que sea ley sin su firma.",
+  "summary_es": "La ley permitiría a víctimas y fiscales estatales demandar al Gobierno por archivos no divulgados. También exige dos tercios en el Senado.",
+  "summary_en": "The bill would let victims and state attorneys general sue over unreleased files. It also needs a two-thirds vote in the Senate.",
+  "highlight_es": "415-5",
+  "highlight_en": "415-5",
+  "visual_label": "Archivos Epstein",
+  "image_prompt": "Stacks of plain sealed cardboard document boxes and folders on a long wooden table in a grand neoclassical legislative hall, shafts of morning light through tall windows, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 38.89,
+      "lon": -77.009,
+      "label": "Washington D. C."
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+    "https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/"
+  ],
+  "source_names": [
+    "ABC News",
+    "TIME"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#EpsteinFiles",
+    "#Congress",
+    "#USA",
+    "#EEUU"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
