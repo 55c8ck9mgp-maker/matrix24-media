@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-icc-unseals-warrants-for-venezuelan-commanders",
+  "status": "draft",
+  "created_at": "2026-12-17T13:01:27Z",
+  "category": "Colombia / Latin America",
+  "headline": "ICC unseals arrest warrants for two Venezuelan commanders over alleged crimes against humanity",
+  "headline_es": "La CPI hace públicas órdenes de arresto contra dos mandos militares venezolanos",
+  "caption_en": "The International Criminal Court made public on Thursday arrest warrants for Iván Rafael Hernández Dala and Alexander Enrique Granko Arteaga. Both held senior posts in Venezuela's military counterintelligence agency. They are accused of crimes against humanity including torture and rape between 2017 and 2020; the warrants were issued under seal in October 2025.",
+  "caption_es": "La Corte Penal Internacional hizo públicas el jueves las órdenes de arresto contra Iván Rafael Hernández Dala y Alexander Enrique Granko Arteaga. Ambos ocuparon altos cargos en la contrainteligencia militar de Venezuela. Se les acusa de crímenes de lesa humanidad, entre ellos tortura y violación, entre 2017 y 2020; las órdenes se emitieron en secreto en octubre de 2025.",
+  "summary_es": "Hernández Dala y Granko Arteaga ocuparon altos cargos en la contrainteligencia militar. Se les acusa de tortura y otros crímenes entre 2017 y 2020.",
+  "summary_en": "Hernández Dala and Granko Arteaga held senior military counterintelligence posts. They are accused of torture and other crimes between 2017 and 2020.",
+  "highlight_es": "órdenes de arresto",
+  "highlight_en": "arrest warrants",
+  "visual_label": "CPI",
+  "image_prompt": "Empty international courtroom with curved wooden benches, judges' chairs, microphones and a stack of sealed document folders in the foreground, soft daylight through tall windows, solemn mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Venezuela"
+    ],
+    "marker": {
+      "lat": 10.49,
+      "lon": -66.88,
+      "label": "Caracas"
+    },
+    "labels": {
+      "Venezuela": "Venezuela"
+    }
+  },
+  "source_urls": [
+    "https://www.wral.com/news/ap/1dea8-icc-unseals-arrest-warrants-for-2-venezuelan-officials-in-crimes-against-humanity-probe/",
+    "https://es-us.noticias.yahoo.com/cpi-emiti%C3%B3-ordenes-arresto-mandos-112957752.html"
+  ],
+  "source_names": [
+    "AP (WRAL)",
+    "EFE (Yahoo Noticias)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Venezuela",
+    "#ICC",
+    "#CPI",
+    "#HumanRights"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-burnham-plan-to-replace-house-of-lords",
+  "status": "draft",
+  "created_at": "2026-12-17T13:01:27Z",
+  "category": "World",
+  "headline": "UK PM Burnham's 10-year plan would replace the House of Lords with a regional senate",
+  "headline_es": "El plan a 10 años de Burnham sustituiría la Cámara de los Lores por un senado regional",
+  "caption_en": "British Prime Minister Andy Burnham presented a 10-year plan on Thursday that would replace the House of Lords with a \"Senate of the nations and regions\". It also includes an extra £20 billion for council housing, a cap on train fares and free bus travel for 16- and 17-year-olds from 2028.",
+  "caption_es": "El primer ministro británico, Andy Burnham, presentó el jueves un plan a 10 años que sustituiría la Cámara de los Lores por un «Senado de las naciones y regiones». También incluye 20.000 millones de libras adicionales para vivienda pública, un tope a las tarifas de tren y autobús gratis para jóvenes de 16 y 17 años desde 2028.",
+  "summary_es": "El plan incluye 20.000 millones de libras más para vivienda pública, un tope a las tarifas de tren y autobús gratis a los 16 y 17 años desde 2028.",
+  "summary_en": "The plan also includes an extra £20 billion for council housing, a cap on train fares and free buses for 16- and 17-year-olds from 2028.",
+  "highlight_es": "Cámara de los Lores",
+  "highlight_en": "House of Lords",
+  "visual_label": "Reino Unido",
+  "image_prompt": "Ornate empty legislative chamber with rows of red leather benches, carved wood panelling and tall gothic windows, warm light falling across the aisle, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": [
+      "United Kingdom"
+    ],
+    "marker": {
+      "lat": 51.499,
+      "lon": -0.125,
+      "label": "Londres"
+    },
+    "labels": {
+      "United Kingdom": "Reino Unido"
+    }
+  },
+  "source_urls": [
+    "https://www.itv.com/news/2026-12-17/lords-to-be-replaced-with-senate-of-nations-and-regions-in-pms-10-year-plan",
+    "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan"
+  ],
+  "source_names": [
+    "ITV News",
+    "MoneyWeek"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#UK",
+    "#Burnham",
+    "#HouseOfLords",
+    "#ReinoUnido"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

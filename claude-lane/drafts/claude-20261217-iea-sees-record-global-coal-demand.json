@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-iea-sees-record-global-coal-demand",
+  "status": "draft",
+  "created_at": "2026-12-17T13:01:27Z",
+  "category": "Climate",
+  "headline": "Global coal demand heads for a record 8.9 billion tonnes in 2026 due to Middle East war, IEA says",
+  "headline_es": "La demanda mundial de carbón marcará un récord en 2026 por la guerra en Oriente Medio, según la AIE",
+  "caption_en": "Global coal demand is set to reach a record 8.9 billion tonnes in 2026, the International Energy Agency said Thursday. Gas prices that soared with the Middle East conflict pushed countries such as Germany, Japan and South Korea toward coal. India's use rose about 7%, while China, with 55% of world consumption, stayed broadly flat.",
+  "caption_es": "La demanda mundial de carbón alcanzará un récord de 8.900 millones de toneladas en 2026, informó el jueves la Agencia Internacional de la Energía. El alza del gas por el conflicto en Oriente Medio empujó hacia el carbón a países como Alemania, Japón y Corea del Sur. El consumo de India subió cerca del 7%, mientras que el de China, el 55% del total mundial, se mantuvo casi estable.",
+  "summary_es": "El alza del gas por el conflicto en Oriente Medio empujó a Alemania, Japón y Corea del Sur hacia el carbón. India consumió cerca de un 7% más.",
+  "summary_en": "Soaring gas prices linked to the Middle East conflict pushed Germany, Japan and South Korea toward coal. India's use rose about 7%.",
+  "highlight_es": "récord",
+  "highlight_en": "record 8.9 billion tonnes",
+  "visual_label": "Carbón",
+  "image_prompt": "Vast open-air coal stockpile with conveyor belts and a loading crane beside a thermal power station, steam rising from cooling towers under a hazy orange sky, wide cinematic view, no people, no text, no logos, no flags",
+  "source_urls": [
+    "https://www.hurriyetdailynews.com/mideast-war-driving-coal-consumption-to-new-high-in-2026-iea-230665",
+    "https://thedeepdive.ca/global-coal-demand-hits-record-8-9-billion-tonnes-as-hormuz-crisis-lifts-gas-prices/",
+    "https://dailysabah.com/business/energy/conflict-in-middle-east-pushes-coal-demand-to-new-high-in-2026"
+  ],
+  "source_names": [
+    "Hurriyet Daily News",
+    "The Deep Dive",
+    "AFP (Daily Sabah)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Coal",
+    "#Climate",
+    "#Energy",
+    "#Carbón",
+    "#Clima"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

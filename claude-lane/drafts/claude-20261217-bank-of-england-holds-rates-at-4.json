@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-bank-of-england-holds-rates-at-4",
+  "status": "draft",
+  "created_at": "2026-12-17T13:01:27Z",
+  "category": "Economy",
+  "headline": "Bank of England unexpectedly holds interest rates at 4% in a 5-4 vote",
+  "headline_es": "El Banco de Inglaterra mantiene por sorpresa los tipos en el 4% en una votación de 5 a 4",
+  "caption_en": "The Bank of England kept its key interest rate at 4% on Thursday, defying expectations of a second straight rise to 4.25%. The decision passed by five votes to four. Falling energy prices have eased inflation worries, but another increase early next year remains possible.",
+  "caption_es": "El Banco de Inglaterra mantuvo el jueves su tipo de interés de referencia en el 4%, contra las expectativas de una segunda subida consecutiva, hasta el 4,25%. La decisión salió adelante por cinco votos a cuatro. La caída de los precios de la energía ha aliviado la preocupación por la inflación, pero sigue siendo posible otra subida a comienzos del próximo año.",
+  "summary_es": "Los mercados esperaban una subida al 4,25%. La energía más barata alivia la inflación, pero sigue siendo posible un alza a comienzos de 2027.",
+  "summary_en": "Markets had expected a rise to 4.25%. Falling energy prices eased inflation worries, but a hike early next year remains possible.",
+  "highlight_es": "mantiene por sorpresa",
+  "highlight_en": "holds interest rates",
+  "visual_label": "Tipos al 4%",
+  "image_prompt": "Grand neoclassical stone bank building with tall columns in a financial district at dusk, wet pavement reflecting warm street lights, modern glass towers behind, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United Kingdom"
+    ],
+    "marker": {
+      "lat": 51.514,
+      "lon": -0.088,
+      "label": "Londres"
+    },
+    "labels": {
+      "United Kingdom": "Reino Unido"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+    "https://finance.yahoo.com/economy/policy/articles/bank-england-wrong-foots-investors-121904806.html"
+  ],
+  "source_names": [
+    "Euronews",
+    "Reuters (Yahoo Finance)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#BankOfEngland",
+    "#Economy",
+    "#Economía",
+    "#UK"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
