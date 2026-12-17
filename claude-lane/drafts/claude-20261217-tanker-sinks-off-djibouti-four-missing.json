@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-tanker-sinks-off-djibouti-four-missing",
+  "status": "draft",
+  "created_at": "2026-12-17T07:11:54Z",
+  "category": "Security / Geopolitics",
+  "headline": "Tanker sinks off Djibouti after projectile strike; four crew members missing",
+  "headline_es": "Se hunde un petrolero frente a Yibuti tras el impacto de un proyectil; hay cuatro desaparecidos",
+  "caption_en": "The tanker Lilac sank in the Gulf of Aden on Wednesday after being hit by an unidentified projectile about 33 nautical miles northeast of Djibouti. Nineteen of its 23 crew members were rescued and four are missing. No group has claimed the attack; some security analysts suspect Yemen's Houthis, but this has not been confirmed.",
+  "caption_es": "El petrolero Lilac se hundió el miércoles en el golfo de Adén tras ser alcanzado por un proyectil no identificado a unas 33 millas náuticas al noreste de Yibuti. Diecinueve de sus 23 tripulantes fueron rescatados y cuatro están desaparecidos. Ningún grupo ha reivindicado el ataque; algunos analistas de seguridad sospechan de los hutíes de Yemen, pero no está confirmado.",
+  "summary_es": "El petrolero Lilac fue alcanzado en el golfo de Adén. Diecinueve de sus 23 tripulantes fueron rescatados; nadie ha reivindicado el ataque.",
+  "summary_en": "The tanker Lilac was hit in the Gulf of Aden. Nineteen of its 23 crew members were rescued; no group has claimed the attack.",
+  "highlight_es": "Se hunde un petrolero",
+  "highlight_en": "Tanker sinks",
+  "visual_label": "Golfo de Adén",
+  "image_prompt": "Generic oil tanker sailing alone on a dark choppy sea under heavy clouds, faint arid coastline on the horizon, intact vessel, tense mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Djibouti",
+      "Yemen"
+    ],
+    "marker": {
+      "lat": 11.95,
+      "lon": 43.55,
+      "label": "Golfo de Adén"
+    },
+    "labels": {
+      "Djibouti": "Yibuti",
+      "Yemen": "Yemen"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+    "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "gCaptain"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Djibouti",
+    "#GulfOfAden",
+    "#Shipping",
+    "#Yibuti"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

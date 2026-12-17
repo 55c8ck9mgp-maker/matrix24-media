@@ -1,0 +1,52 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-houthi-attack-hits-jazan-power-plant",
+  "status": "draft",
+  "created_at": "2026-12-17T07:11:54Z",
+  "category": "Security / Geopolitics",
+  "headline": "Houthi attack on Saudi power plant in Jazan cuts electricity to some customers",
+  "headline_es": "Ataque hutí a una central eléctrica saudí en Jazán deja sin luz a algunos usuarios",
+  "caption_en": "A Houthi attack struck a power plant in Saudi Arabia's southwestern Jazan region on Wednesday, cutting electricity to a limited number of customers, the Saudi Energy Ministry said. No casualties were reported. Power was restored to most of those affected, with the rest being reconnected.",
+  "caption_es": "Un ataque hutí alcanzó el miércoles una central eléctrica en la región de Jazán, en el suroeste de Arabia Saudí, y dejó sin electricidad a un número limitado de usuarios, según el Ministerio de Energía saudí. No se informó de víctimas. El suministro se restableció para la mayoría de los afectados y se trabajaba en reconectar al resto.",
+  "summary_es": "El Ministerio de Energía saudí atribuyó el ataque a los hutíes. No hubo víctimas y la luz volvió para la mayoría de los usuarios.",
+  "summary_en": "Saudi Arabia's Energy Ministry blamed the Houthis. No casualties were reported and power was restored to most customers.",
+  "highlight_es": "central eléctrica saudí",
+  "highlight_en": "Saudi power plant",
+  "visual_label": "Jazán",
+  "image_prompt": "Large coastal thermal power station with tall chimneys and high-voltage transmission lines in a desert landscape at dusk, part of a distant town in darkness, intact facility, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "marker": {
+      "lat": 16.89,
+      "lon": 42.55,
+      "label": "Jazán"
+    },
+    "labels": {
+      "Saudi Arabia": "Arabia Saudí",
+      "Yemen": "Yemen"
+    }
+  },
+  "source_urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+    "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+  ],
+  "source_names": [
+    "The National",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#SaudiArabia",
+    "#Houthi",
+    "#Yemen",
+    "#Jazan",
+    "#ArabiaSaudí"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

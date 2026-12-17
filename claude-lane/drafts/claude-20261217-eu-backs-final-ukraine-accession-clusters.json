@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-eu-backs-final-ukraine-accession-clusters",
+  "status": "draft",
+  "created_at": "2026-12-17T07:11:54Z",
+  "category": "World",
+  "headline": "EU leaders back opening all remaining accession talks with Ukraine and Moldova by year-end",
+  "headline_es": "La UE respalda abrir este año los capítulos restantes de adhesión de Ucrania y Moldavia",
+  "caption_en": "EU leaders meeting in Brussels backed opening the remaining clusters of membership negotiations with Ukraine and Moldova by the end of the year. The last two of the six clusters cover agriculture and environmental policy. Hungary had been the main holdout, and formal approval is still pending.",
+  "caption_es": "Los líderes de la UE reunidos en Bruselas respaldaron abrir antes de fin de año los grupos de capítulos restantes de las negociaciones de adhesión con Ucrania y Moldavia. Los dos últimos de los seis grupos abarcan agricultura y política medioambiental. Hungría había sido el principal obstáculo y la aprobación formal sigue pendiente.",
+  "summary_es": "Los dos últimos de los seis grupos de negociación abarcan agricultura y medio ambiente. La aprobación formal sigue pendiente.",
+  "summary_en": "The last two of six negotiating clusters cover agriculture and the environment. Formal approval is still pending.",
+  "highlight_es": "Ucrania y Moldavia",
+  "highlight_en": "Ukraine and Moldova",
+  "visual_label": "Adhesión a la UE",
+  "image_prompt": "Empty round conference table with microphones and document folders in a modern glass European government building at night, city lights outside, calm diplomatic atmosphere, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Ukraine",
+      "Moldova"
+    ],
+    "labels": {
+      "Ukraine": "Ucrania",
+      "Moldova": "Moldavia"
+    }
+  },
+  "source_urls": [
+    "https://www.dailymaverick.co.za/article/2026-12-17-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid/",
+    "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+    "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+  ],
+  "source_names": [
+    "Reuters (Daily Maverick)",
+    "Euronews",
+    "Kyiv Independent"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#EU",
+    "#Ukraine",
+    "#Moldova",
+    "#Ucrania",
+    "#UE"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
