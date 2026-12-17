@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-venezuela-signs-petrocarabobo-deal-with-repsol-reliance",
+  "status": "draft",
+  "created_at": "2026-12-17T00:56:03Z",
+  "category": "Economy",
+  "headline": "Venezuela signs oil deal with Repsol, ONGC and Reliance for the Petrocarabobo block",
+  "headline_es": "Venezuela firma un acuerdo petrolero con Repsol, ONGC y Reliance para el bloque Petrocarabobo",
+  "caption_en": "Venezuela's state oil company PDVSA signed a contract on Wednesday with Spain's Repsol and India's ONGC and Reliance for the Petrocarabobo block in the Orinoco Belt. The three firms will each own a third of the joint operating company and aim to raise output to 210,000 barrels per day. Acting President Delcy Rodríguez put the investment at about $7.5 billion.",
+  "caption_es": "La petrolera estatal venezolana PDVSA firmó el miércoles un contrato con la española Repsol y las indias ONGC y Reliance para el bloque Petrocarabobo, en la Faja del Orinoco. Cada una de las tres empresas tendrá un tercio de la operadora conjunta, que busca elevar la producción a 210.000 barriles diarios. La presidenta encargada, Delcy Rodríguez, cifró la inversión en unos 7.500 millones de dólares.",
+  "summary_es": "Cada empresa tendrá un tercio de la operadora conjunta. La meta es producir 210.000 barriles diarios en la Faja del Orinoco.",
+  "summary_en": "Each firm will own a third of the joint operating company. The goal is 210,000 barrels per day in the Orinoco Belt.",
+  "highlight_es": "acuerdo petrolero",
+  "highlight_en": "oil deal",
+  "visual_label": "Petrocarabobo",
+  "image_prompt": "Row of oil pumpjacks and pipelines on a flat tropical savanna at sunset, storage tanks in the background, warm orange sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Venezuela"
+    ],
+    "marker": {
+      "lat": 8.6,
+      "lon": -63.0,
+      "label": "Faja del Orinoco"
+    },
+    "labels": {
+      "Venezuela": "Venezuela"
+    }
+  },
+  "source_urls": [
+    "https://www.intellinews.com/repsol-ongc-reliance-take-equal-stakes-in-venezuela-oil-venture/",
+    "https://eldiario.com/2026/12/16/acuerdo-petrolero-venezuela-3/"
+  ],
+  "source_names": [
+    "IntelliNews",
+    "El Diario (EFE)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Venezuela",
+    "#Oil",
+    "#Petróleo",
+    "#Repsol",
+    "#India"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

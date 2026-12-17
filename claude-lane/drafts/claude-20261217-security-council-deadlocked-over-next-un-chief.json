@@ -1,0 +1,38 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-security-council-deadlocked-over-next-un-chief",
+  "status": "draft",
+  "created_at": "2026-12-17T00:56:03Z",
+  "category": "World",
+  "headline": "UN Security Council fails in 11th straw poll to agree on Guterres's successor",
+  "headline_es": "El Consejo de Seguridad no logra acuerdo sobre el sucesor de Guterres en su undécimo sondeo",
+  "caption_en": "The UN Security Council held its 11th straw poll for secretary-general on Wednesday without breaking the deadlock. Costa Rica's Rebeca Grynspan got 10 votes in favor but two permanent members opposed her; the UAE's Lana Nusseibeh was opposed by one. António Guterres's term ends on December 31, and he said a caretaker is likely if there is no agreement.",
+  "caption_es": "El Consejo de Seguridad de la ONU celebró el miércoles su undécimo sondeo para elegir secretario general sin romper el bloqueo. La costarricense Rebeca Grynspan obtuvo 10 votos a favor, pero dos miembros permanentes se opusieron; a la emiratí Lana Nusseibeh se opuso uno. El mandato de António Guterres termina el 31 de diciembre, y él dijo que es probable un interino si no hay acuerdo.",
+  "summary_es": "Rebeca Grynspan obtuvo 10 votos, pero dos miembros permanentes se opusieron. El mandato de António Guterres termina el 31 de diciembre.",
+  "summary_en": "Rebeca Grynspan got 10 votes but two permanent members opposed her. António Guterres's term ends on December 31.",
+  "highlight_es": "no logra acuerdo",
+  "highlight_en": "fails in 11th straw poll",
+  "visual_label": "ONU",
+  "image_prompt": "Empty tall leather chair at the head of a large horseshoe-shaped conference table in a grand dim council chamber, papers and microphones in place, soft overhead light, wide cinematic view, no people, no text, no logos, no flags",
+  "source_urls": [
+    "https://www.thenationalnews.com/news/2026/12/16/race-to-succeed-antonio-guterres-remains-deadlocked-amid-security-council-divisions/",
+    "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock",
+    "https://jewishinsider.com/2026/12/un-security-council-vote-secretary-general-us-russia-allied-grynspan/"
+  ],
+  "source_names": [
+    "The National",
+    "Al-Monitor",
+    "Jewish Insider"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#UN",
+    "#ONU",
+    "#SecurityCouncil",
+    "#Grynspan"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

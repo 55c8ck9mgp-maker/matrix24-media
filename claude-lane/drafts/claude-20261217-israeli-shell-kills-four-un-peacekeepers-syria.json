@@ -1,0 +1,54 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-israeli-shell-kills-four-un-peacekeepers-syria",
+  "status": "draft",
+  "created_at": "2026-12-17T00:56:03Z",
+  "category": "Security / Geopolitics",
+  "headline": "Israeli shell kills four Nepalese UN peacekeepers in Syria; army says it went off target",
+  "headline_es": "Proyectil israelí mata a cuatro cascos azules nepalíes en Siria; el ejército alega un desvío",
+  "caption_en": "Four Nepalese peacekeepers were killed and others injured on Wednesday when an Israeli artillery shell hit a UN post in southern Syria, near Mount Hermon. Israel's military expressed regret, saying an initial inquiry found that the shell deviated from its target, and opened an investigation. Syria called the strike a flagrant violation of international law.",
+  "caption_es": "Cuatro cascos azules nepalíes murieron y otros resultaron heridos el miércoles cuando un proyectil de artillería israelí alcanzó un puesto de la ONU en el sur de Siria, cerca del monte Hermón. El ejército israelí expresó su pesar, dijo que una primera indagación halló que el proyectil se desvió de su objetivo y abrió una investigación. Siria calificó el ataque de violación flagrante del derecho internacional.",
+  "summary_es": "El proyectil alcanzó un puesto de la ONU cerca del monte Hermón. Israel expresó su pesar y abrió una investigación; Siria condenó el ataque.",
+  "summary_en": "The shell hit a UN post near Mount Hermon. Israel expressed regret and opened an investigation; Syria condemned the strike.",
+  "highlight_es": "cuatro cascos azules",
+  "highlight_en": "four Nepalese UN peacekeepers",
+  "visual_label": "Monte Hermón",
+  "image_prompt": "Plain pale blue helmet resting on a sandbag wall at a quiet hilltop observation post, snow-capped mountain range in the distance, cold early morning light, solemn mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Syria",
+      "Israel"
+    ],
+    "marker": {
+      "lat": 33.4,
+      "lon": 35.87,
+      "label": "Monte Hermón"
+    },
+    "labels": {
+      "Syria": "Siria",
+      "Israel": "Israel"
+    }
+  },
+  "source_urls": [
+    "https://www.thestandard.com.hk/world/article/351636/Israeli-strike-kills-at-least-four-Nepalese-peacekeepers-at-UN-facility-in-Syria",
+    "https://www.yahoo.com/news/world/articles/israeli-strike-kills-four-un-200852098.html",
+    "https://jta.org/2026/12/16/israel/idf-says-it-inadvertently-shelled-un-post-in-syria-4-peacekeepers-killed"
+  ],
+  "source_names": [
+    "Reuters (The Standard)",
+    "Al Jazeera (Yahoo)",
+    "JTA"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Syria",
+    "#UN",
+    "#Nepal",
+    "#Israel",
+    "#Siria"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

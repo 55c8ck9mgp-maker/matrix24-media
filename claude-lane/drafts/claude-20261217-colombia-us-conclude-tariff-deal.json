@@ -1,0 +1,53 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-colombia-us-conclude-tariff-deal",
+  "status": "draft",
+  "created_at": "2026-12-17T00:56:03Z",
+  "category": "Colombia / Latin America",
+  "headline": "Colombia says it concluded a US trade deal lifting the 12.5% tariff on flowers and other goods",
+  "headline_es": "Colombia anuncia acuerdo con EE. UU. que elimina el arancel de 12,5 % a flores y otros productos",
+  "caption_en": "Colombia announced on Wednesday that it has concluded a trade deal with the United States removing the 12.5% tariff on flowers, apparel, palm oil, emeralds and handicrafts, among other goods. Once in force, 81% of the value of Colombian exports to the US would be exempt from the reciprocal tariff, up from 69% now. No start date has been announced.",
+  "caption_es": "Colombia anunció el miércoles que concluyó un acuerdo comercial con Estados Unidos que elimina el arancel de 12,5 % a flores, confecciones, aceite de palma, esmeraldas y artesanías, entre otros productos. Cuando entre en vigor, el 81 % del valor de las exportaciones colombianas a EE. UU. quedaría exento del arancel recíproco, frente al 69 % actual. No se ha anunciado la fecha de inicio.",
+  "summary_es": "El 81 % del valor de las exportaciones a EE. UU. quedaría exento del arancel recíproco, frente al 69 % actual. Aún no hay fecha de entrada en vigor.",
+  "summary_en": "81% of the value of exports to the US would be exempt from the reciprocal tariff, up from 69% now. There is no start date yet.",
+  "highlight_es": "elimina el arancel de 12,5 %",
+  "highlight_en": "lifting the 12.5% tariff",
+  "visual_label": "Flores",
+  "image_prompt": "Boxes of fresh roses and carnations stacked on pallets in a bright airport cargo warehouse, a plain white cargo plane visible through the open door, green Andean mountains beyond, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Colombia",
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 4.71,
+      "lon": -74.07,
+      "label": "Bogotá"
+    },
+    "labels": {
+      "Colombia": "Colombia",
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.bloomberglinea.com/latinoamerica/colombia/los-mayores-ganadores-del-acuerdo-comercial-que-de-la-espriella-cerro-con-estados-unidos/",
+    "https://es-us.noticias.yahoo.com/estados-unidos-elimina-aranceles-productos-234520982.html",
+    "https://www.vanguardia.com/colombia/2026/12/16/exportaciones-colombianas-tendran-menos-aranceles-en-estados-unidos-esto-anuncio-de-la-espriella/"
+  ],
+  "source_names": [
+    "Bloomberg Línea",
+    "Reuters (Yahoo)",
+    "Vanguardia"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Colombia",
+    "#Trade",
+    "#Aranceles",
+    "#Exportaciones"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

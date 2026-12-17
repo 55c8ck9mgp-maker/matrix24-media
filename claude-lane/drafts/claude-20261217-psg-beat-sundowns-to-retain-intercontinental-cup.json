@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261217-psg-beat-sundowns-to-retain-intercontinental-cup",
+  "status": "draft",
+  "created_at": "2026-12-17T00:56:03Z",
+  "category": "Sports",
+  "headline": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain the FIFA Intercontinental Cup",
+  "headline_es": "El PSG vence 2-0 al Mamelodi Sundowns en Catar y retiene la Copa Intercontinental de la FIFA",
+  "caption_en": "Paris Saint-Germain beat South Africa's Mamelodi Sundowns 2-0 on Wednesday in Al-Rayyan, Qatar, to win the FIFA Intercontinental Cup for the second year running. Ferran Torres scored in the first half and substitute Quentin Ndjantou added the second late on. Sundowns had reached the final by beating Palmeiras on penalties on Saturday.",
+  "caption_es": "El Paris Saint-Germain venció 2-0 al sudafricano Mamelodi Sundowns el miércoles en Al-Rayyan, Catar, y ganó la Copa Intercontinental de la FIFA por segundo año consecutivo. Ferran Torres marcó en la primera parte y el suplente Quentin Ndjantou anotó el segundo en la recta final. Sundowns había llegado a la final tras eliminar a Palmeiras en los penaltis el sábado.",
+  "summary_es": "Ferran Torres y el suplente Quentin Ndjantou marcaron los goles. Es el segundo título consecutivo del PSG en el torneo.",
+  "summary_en": "Ferran Torres and substitute Quentin Ndjantou scored the goals. It is PSG's second straight title in the tournament.",
+  "highlight_es": "vence 2-0",
+  "highlight_en": "2-0",
+  "visual_label": "Intercontinental",
+  "image_prompt": "Plain white football on the centre spot of a floodlit green pitch in a modern desert stadium at night, golden confetti on the grass, empty stands softly blurred, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Qatar"
+    ],
+    "marker": {
+      "lat": 25.33,
+      "lon": 51.34,
+      "label": "Al-Rayyan"
+    },
+    "labels": {
+      "Qatar": "Catar"
+    }
+  },
+  "source_urls": [
+    "https://iol.co.za/sport/soccer/psl/2026-12-16-psg-end-mamelodi-sundowns-dream-run-with-2-0-victory-in-fifa-intercontinental-cup-final/",
+    "https://citizen.digital/article/psg-see-off-sundowns-to-retain-intercontinental-cup-n395762"
+  ],
+  "source_names": [
+    "IOL",
+    "AFP (Citizen Digital)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#PSG",
+    "#Sundowns",
+    "#IntercontinentalCup",
+    "#Fútbol"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
