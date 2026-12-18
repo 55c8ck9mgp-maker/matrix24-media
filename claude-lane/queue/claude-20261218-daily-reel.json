@@ -1,0 +1,79 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-18T00:59:13.857Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-18",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-18",
+  "caption_es": "Resumen del día:\n1️⃣ El BCE sube su tipo de interés clave al 2,75%, su tercera alza de 2026\n2️⃣ El Senado filipino destituye a la vicepresidenta Sara Duterte y la inhabilita\n3️⃣ La CPI hace públicas órdenes de arresto contra dos mandos militares venezolanos\n4️⃣ Trump veta el proyecto para divulgar más archivos de Epstein minutos antes del plazo",
+  "caption_en": "Today's summary:\n1️⃣ ECB raises its key interest rate to 2.75%, its third hike of 2026\n2️⃣ Philippine Senate removes Vice President Sara Duterte and bars her from office\n3️⃣ ICC unseals arrest warrants for two Venezuelan commanders over alleged crimes against humanity\n4️⃣ Trump vetoes bill to force release of more Epstein files minutes before deadline",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde",
+    "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+    "https://capitalfm.africa/sara-duterte-ousted-as-philippines-vice-president-and-banned-from-politics/",
+    "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
+    "https://www.wral.com/news/ap/1dea8-icc-unseals-arrest-warrants-for-2-venezuelan-officials-in-crimes-against-humanity-probe/",
+    "https://es-us.noticias.yahoo.com/cpi-emiti%C3%B3-ordenes-arresto-mandos-112957752.html",
+    "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+    "https://www.dawn.com/news/2051846/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+    "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+  ],
+  "source_names": [
+    "Euronews",
+    "European Central Bank",
+    "Babypips",
+    "AP (PBS NewsHour)",
+    "BBC (Capital FM)",
+    "Al Jazeera",
+    "AP (WRAL)",
+    "EFE (Yahoo Noticias)",
+    "Axios",
+    "AFP (Dawn)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#ECB",
+    "#BCE",
+    "#Economy",
+    "#Economía",
+    "#Philippines",
+    "#Filipinas",
+    "#SaraDuterte",
+    "#World",
+    "#Venezuela",
+    "#ICC",
+    "#CPI",
+    "#HumanRights"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261218-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261218-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261217-ecb-raises-deposit-rate-to-2-75",
+      "claude-20261217-philippine-vp-sara-duterte-removed",
+      "claude-20261217-icc-unseals-warrants-for-venezuelan-commanders",
+      "claude-20261217-trump-vetoes-epstein-files-bill"
+    ],
+    "total_seconds": 80
+  },
+  "publish_attempt_id": "1cdd2695-32d8-4566-a80c-b3eda32f4eee",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-18T01:00:25.812Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-18T01:00:25.812Z",
+      "event": "reserved",
+      "publish_attempt_id": "1cdd2695-32d8-4566-a80c-b3eda32f4eee"
+    }
+  ],
+  "reserved_at": "2026-12-18T01:00:25.812Z"
+}
