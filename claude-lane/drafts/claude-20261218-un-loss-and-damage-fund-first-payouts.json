@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-un-loss-and-damage-fund-first-payouts",
+  "status": "draft",
+  "created_at": "2026-12-18T01:00:00Z",
+  "category": "Climate",
+  "headline": "UN loss and damage climate fund approves its first payouts, $83.6m for five countries",
+  "headline_es": "Fondo climático de pérdidas y daños de la ONU aprueba sus primeros pagos para cinco países",
+  "caption_en": "The board of the Fund for Responding to Loss and Damage approved its first funding requests, totaling about $84 million for Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. The money is meant to help countries cope with losses caused by climate change. Campaigners welcomed the step but said it falls far short of what vulnerable nations need.",
+  "caption_es": "La junta del Fondo para responder a las Pérdidas y Daños aprobó sus primeras solicitudes de financiación, por unos 84 millones de dólares para Armenia, Costa de Marfil, Jamaica, Somalia y Vanuatu. El dinero busca ayudar a los países a afrontar las pérdidas causadas por el cambio climático. Activistas celebraron el paso, pero advirtieron que está muy lejos de lo que necesitan las naciones vulnerables.",
+  "summary_es": "Armenia, Costa de Marfil, Jamaica, Somalia y Vanuatu son los primeros países en recibir dinero del fondo creado en el marco de la convención climática de la ONU.",
+  "summary_en": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are the first countries to receive money from the fund set up under the UN climate convention.",
+  "highlight_es": "primeros pagos",
+  "highlight_en": "first payouts",
+  "visual_label": "Fondo climático",
+  "image_prompt": "Coastal island village with flood-damaged palm trees and repaired houses under a clearing stormy sky, construction materials and a new seawall being built in the foreground, symbolizing climate recovery, wide cinematic view, no people, no text, no logos, no flags",
+  "source_urls": [
+    "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
+    "https://www.tag24.com/en/topic/environment/loss-and-damage-climate-fund-approves-first-payments-to-five-countries-3558268"
+  ],
+  "source_names": ["BBC News", "AFP (via TAG24)"],
+  "hashtags": ["#MATRIX24", "#Clima", "#ClimateChange", "#ONU", "#LossAndDamage"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

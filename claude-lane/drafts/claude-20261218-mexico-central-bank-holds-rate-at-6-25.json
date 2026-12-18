@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-mexico-central-bank-holds-rate-at-6-25",
+  "status": "draft",
+  "created_at": "2026-12-18T01:00:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "Mexico's central bank holds its key rate at 6.25% and signals a long pause",
+  "headline_es": "El Banco de México mantiene su tasa en 6,25 % y anticipa una pausa prolongada",
+  "caption_en": "Mexico's central bank kept its benchmark interest rate at 6.25% on Thursday, after an unexpected cut in November. Deputy Governor Jonathan Heath dissented, voting for a hike to 6.50%. The bank raised its fourth-quarter inflation forecast to 4.0% from 3.7% and said holding the rate for an extended period will help bring inflation to its 3% target.",
+  "caption_es": "El Banco de México mantuvo el jueves su tasa de interés de referencia en 6,25 %, tras un recorte inesperado en noviembre. El subgobernador Jonathan Heath votó en contra y pidió subirla a 6,50 %. El banco elevó su pronóstico de inflación para el cuarto trimestre a 4,0 % desde 3,7 % y afirmó que mantener la tasa durante un periodo prolongado ayudará a llevar la inflación a su meta del 3 %.",
+  "summary_es": "Banxico elevó su pronóstico de inflación para el cuarto trimestre a 4,0 % y prevé alcanzar la meta del 3 % a finales de 2027.",
+  "summary_en": "Banxico raised its fourth-quarter inflation forecast to 4.0% and expects to reach its 3% target by the end of 2027.",
+  "highlight_es": "6,25 %",
+  "highlight_en": "6.25%",
+  "visual_label": "Banxico",
+  "image_prompt": "Wide view of a large Latin American capital city skyline at dusk with volcanic mountains in the distance, neat stacks of plain gold coins and a simple bar chart shape in the foreground symbolizing interest rates, cinematic lighting, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Mexico"],
+    "marker": {"lat": 19.43, "lon": -99.13, "label": "Ciudad de México"},
+    "labels": {"Mexico": "México"}
+  },
+  "source_urls": [
+    "https://kfgo.com/2026/12/17/mexico-central-bank-holds-rate-at-6-25-suggests-rates-will-remain-steady/",
+    "https://www.investing.com/news/economy-news/banxico-holds-key-rate-at-625-in-41-vote-lifts-nearterm-inflation-view-5093433"
+  ],
+  "source_names": ["Reuters (via KFGO)", "Investing.com"],
+  "hashtags": ["#MATRIX24", "#México", "#Banxico", "#Economía", "#Inflation"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
