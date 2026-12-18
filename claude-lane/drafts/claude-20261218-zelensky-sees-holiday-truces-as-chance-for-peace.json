@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-zelensky-sees-holiday-truces-as-chance-for-peace",
+  "status": "draft",
+  "created_at": "2026-12-18T18:54:19Z",
+  "category": "Security / Geopolitics",
+  "headline": "Zelensky says three US-brokered holiday truces are a chance for a lasting ceasefire",
+  "headline_es": "Zelenski ve en tres treguas navideñas mediadas por EE. UU. una oportunidad de alto el fuego duradero",
+  "caption_en": "Ukrainian President Volodymyr Zelensky said three holiday ceasefires brokered by the United States offer a good chance for a lasting truce with Russia, if Moscow wants it too. The pauses run from Dec. 24 to 26, Dec. 31 to Jan. 2 and Jan. 6 to 8. Zelensky said they should cover the Black Sea and that he discussed with Donald Trump extending the ceasefire beyond Jan. 8.",
+  "caption_es": "El presidente ucraniano, Volodímir Zelenski, afirmó que tres treguas navideñas mediadas por Estados Unidos ofrecen una buena oportunidad para un alto el fuego duradero con Rusia, si Moscú también lo desea. Las pausas van del 24 al 26 de diciembre, del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Zelenski dijo que deben incluir el mar Negro y que habló con Donald Trump de extender el alto el fuego más allá del 8 de enero.",
+  "summary_es": "Habrá pausas del 24 al 26 de diciembre, del 31 al 2 de enero y del 6 al 8 de enero. Zelenski quiere extender el alto el fuego al mar Negro y más allá del 8 de enero.",
+  "summary_en": "Pauses are set for Dec. 24-26, Dec. 31-Jan. 2 and Jan. 6-8. Zelensky wants the ceasefire to cover the Black Sea and last beyond Jan. 8.",
+  "highlight_es": "tres treguas navideñas",
+  "highlight_en": "three US-brokered holiday truces",
+  "visual_label": "Tregua",
+  "image_prompt": "Quiet snowy steppe at dusk with an empty frontline trench and a calm grey sea on the horizon, a single lantern glowing on a wooden fence post, soft winter light, wide cinematic view",
+  "map": {
+    "focus": ["Ukraine", "Russia"],
+    "labels": {"Ukraine": "Ucrania", "Russia": "Rusia"}
+  },
+  "source_urls": [
+    "https://www.turkiyetoday.com/world/zelenskyy-says-three-holiday-truces-are-a-good-chance-for-lasting-truce-with-russia-3234810",
+    "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+  ],
+  "source_names": ["Türkiye Today", "Meduza"],
+  "hashtags": ["#MATRIX24", "#Ukraine", "#Ucrania", "#Ceasefire", "#Tregua"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

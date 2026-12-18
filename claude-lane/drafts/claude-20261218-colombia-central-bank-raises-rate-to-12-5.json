@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-colombia-central-bank-raises-rate-to-12-5",
+  "status": "draft",
+  "created_at": "2026-12-18T18:54:19Z",
+  "category": "Colombia / Latin America",
+  "headline": "Colombia's central bank raises its key rate to 12.5% in a split vote",
+  "headline_es": "El Banco de la República sube su tasa de interés al 12,5% en una votación dividida",
+  "caption_en": "Colombia's central bank raised its benchmark rate by a quarter point to 12.50% at its last meeting of the year. Four board members voted for the hike, two to hold and one for a half-point cut. Annual inflation rose to 6.6% in November, well above the bank's 3% target, and governor Leonardo Villar said policy remains restrictive.",
+  "caption_es": "El Banco de la República de Colombia subió su tasa de referencia un cuarto de punto, al 12,50%, en su última reunión del año. Cuatro miembros de la junta votaron por el alza, dos por mantenerla y uno por un recorte de medio punto. La inflación anual subió al 6,6% en noviembre, muy por encima de la meta del 3%, y el gerente Leonardo Villar afirmó que la política monetaria sigue siendo restrictiva.",
+  "summary_es": "La tasa pasa del 12,25% al 12,50% con una votación 4-2-1. La inflación anual llegó al 6,6% en noviembre, lejos de la meta del 3%.",
+  "summary_en": "The rate rises from 12.25% to 12.50% in a 4-2-1 vote. Annual inflation reached 6.6% in November, far above the 3% target.",
+  "highlight_es": "12,5%",
+  "highlight_en": "12.5%",
+  "visual_label": "Tasas",
+  "image_prompt": "Modern central bank building facade at dusk in an Andean city with mountains behind, a rising line chart glowing softly in the sky, stacks of coins in the foreground, wide cinematic view",
+  "map": {
+    "focus": ["Colombia"],
+    "marker": {"lat": 4.711, "lon": -74.072, "label": "Bogotá"},
+    "labels": {"Colombia": "Colombia"}
+  },
+  "source_urls": [
+    "https://www.portafolio.co/economia/crecimiento/banco-de-la-republica-subio-a-12-50-la-tasa-de-interes-en-su-ultima-reunion-del-ano-508616",
+    "https://www.elheraldo.co/economia/2026/12/18/banco-de-la-republica-aumento-la-tasa-de-interes-a-1250/"
+  ],
+  "source_names": ["Portafolio", "El Heraldo"],
+  "hashtags": ["#MATRIX24", "#Colombia", "#BancoDeLaRepublica", "#Economía", "#Inflación"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
