@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-mudslide-kills-19-in-peru-andes",
+  "status": "draft",
+  "created_at": "2026-12-18T12:55:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "Mudslide kills at least 19 in Peru's Andes; government declares a state of emergency",
+  "headline_es": "Un alud de lodo deja al menos 19 muertos en los Andes de Perú; rige el estado de emergencia",
+  "caption_en": "A mudslide buried homes in the Ascensión district of Huancavelica, in Peru's Andes, on Wednesday evening, killing at least 19 people, authorities said. Rescuers searched through the mud for people still missing, and dozens of families were displaced. The government declared a 60-day state of emergency in the district, saying the regional response capacity had been exceeded.",
+  "caption_es": "Un alud de lodo sepultó viviendas en el distrito de Ascensión, en Huancavelica, en los Andes de Perú, la noche del miércoles y dejó al menos 19 muertos, según las autoridades. Los rescatistas buscan entre el lodo a personas que siguen desaparecidas, y decenas de familias quedaron damnificadas. El Gobierno declaró el estado de emergencia por 60 días en el distrito, al considerar superada la capacidad de respuesta regional.",
+  "summary_es": "El lodo sepultó viviendas en Ascensión, Huancavelica. Continúa la búsqueda de desaparecidos y el Gobierno decretó 60 días de emergencia.",
+  "summary_en": "Mud buried homes in Ascensión, Huancavelica. The search for the missing continues and the government declared a 60-day emergency.",
+  "highlight_es": "al menos 19 muertos",
+  "highlight_en": "at least 19",
+  "visual_label": "Huancavelica",
+  "image_prompt": "Steep green Andean hillside with a broad brown mudflow scar running down toward a small mountain town of adobe houses, overcast rainy sky, shovels and rescue equipment resting on rocks in the foreground, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Peru"],
+    "marker": {"lat": -12.78, "lon": -74.98, "label": "Huancavelica"},
+    "labels": {"Peru": "Perú"}
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+    "https://rpp.pe/peru/huancavelica/huancavelica-gobierno-declaro-el-estado-de-emergencia-en-el-distrito-de-ascension-tras-fatal-deslizamiento-noticia-1723350",
+    "https://www.infobae.com/peru/2026/12/17/tragedia-en-huancavelica-deslizamiento-de-lodo-y-piedras-sepulta-mas-de-50-viviendas-y-deja-muertos/"
+  ],
+  "source_names": ["Euronews (AFP)", "RPP Noticias", "Infobae Perú"],
+  "hashtags": ["#MATRIX24", "#Perú", "#Huancavelica", "#Peru"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

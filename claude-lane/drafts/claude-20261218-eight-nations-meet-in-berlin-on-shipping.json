@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-eight-nations-meet-in-berlin-on-shipping",
+  "status": "draft",
+  "created_at": "2026-12-18T12:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Eight nations meet in Berlin on threats to shipping in the Black Sea, Hormuz and Red Sea",
+  "headline_es": "Ocho países se reúnen en Berlín por las amenazas al transporte marítimo en el mar Negro, Ormuz y el mar Rojo",
+  "caption_en": "German Foreign Minister Johann Wadephul hosted counterparts from France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey in Berlin on Friday to discuss freedom of navigation. The talks focus on the Black Sea, the Strait of Hormuz and the Red Sea. Wadephul blamed Russia, Iran and the Houthis for threatening safe sea lanes, which he called essential for global stability.",
+  "caption_es": "El ministro alemán de Exteriores, Johann Wadephul, recibió el viernes en Berlín a sus homólogos de Francia, Reino Unido, Italia, Egipto, Pakistán, Arabia Saudí y Turquía para tratar la libertad de navegación. Las conversaciones se centran en el mar Negro, el estrecho de Ormuz y el mar Rojo. Wadephul acusó a Rusia, Irán y los hutíes de amenazar las rutas marítimas seguras, que calificó de esenciales para la estabilidad mundial.",
+  "summary_es": "Reunión de cancilleres europeos con Arabia Saudí, Egipto, Pakistán y Turquía sobre la seguridad de las rutas comerciales marítimas.",
+  "summary_en": "European foreign ministers met Saudi Arabia, Egypt, Pakistan and Turkey on the security of maritime trade routes.",
+  "highlight_es": "Ocho países",
+  "highlight_en": "Eight nations",
+  "visual_label": "Rutas marítimas",
+  "image_prompt": "Large container ship and an oil tanker sailing through a narrow strait between arid mountains, a grey naval patrol vessel in the distance, calm sea under a hazy sky, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Germany"],
+    "marker": {"lat": 52.52, "lon": 13.40, "label": "Berlín"},
+    "labels": {"Germany": "Alemania"}
+  },
+  "source_urls": [
+    "https://sitkasentinel.com/stories/germany-hosts-european-and-regional-powers-to-discuss-maritime-security,194023",
+    "https://www.arabnews.pk/world/eight-nations-including-saudi-arabia-discuss-shipping-security-in-berlin-3010383"
+  ],
+  "source_names": ["AP (via Daily Sitka Sentinel)", "Reuters (via Arab News)"],
+  "hashtags": ["#MATRIX24", "#Berlín", "#Ormuz", "#MarNegro", "#Shipping"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
