@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-iran-says-four-tankers-hit-mines-in-one-day",
+  "status": "draft",
+  "created_at": "2026-12-18T06:55:37Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran says four oil tankers hit naval mines near the Strait of Hormuz in a single day",
+  "headline_es": "Irán dice que cuatro petroleros chocaron con minas cerca del estrecho de Ormuz en un solo día",
+  "caption_en": "Iran's Revolutionary Guards said two more oil tankers struck naval mines and caught fire on Thursday east of the Strait of Hormuz, north of Oman's Khasab port, bringing the day's total to four. The Guards said the ships were using unauthorised routes under US air protection. They did not identify the vessels or report casualties, and the claims have not been independently verified.",
+  "caption_es": "La Guardia Revolucionaria de Irán dijo que otros dos petroleros chocaron con minas navales y se incendiaron el jueves al este del estrecho de Ormuz, al norte del puerto omaní de Jasab, con lo que suman cuatro en el día. Según la Guardia, los buques usaban rutas no autorizadas bajo protección aérea de Estados Unidos. No identificó los barcos ni informó de víctimas, y sus afirmaciones no han sido verificadas de forma independiente.",
+  "summary_es": "La Guardia Revolucionaria afirma que los buques usaban rutas no autorizadas con escolta aérea de EE. UU. No identificó los barcos ni informó de víctimas.",
+  "summary_en": "The Guards say the ships used unauthorised routes with US air cover. They did not name the vessels or report casualties.",
+  "highlight_es": "cuatro petroleros",
+  "highlight_en": "four oil tankers",
+  "visual_label": "Ormuz",
+  "image_prompt": "Large oil tanker on a calm grey sea at dusk with a column of dark smoke rising on the distant horizon, rugged arid coastal mountains in the background, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Iran", "Oman"],
+    "marker": {"lat": 26.2, "lon": 56.25, "label": "Jasab"},
+    "labels": {"Iran": "Irán", "Oman": "Omán"}
+  },
+  "source_urls": [
+    "https://www.trtworld.com/article/f7423ee7704f",
+    "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+  ],
+  "source_names": ["TRT World (Anadolu)", "Gulf News"],
+  "hashtags": ["#MATRIX24", "#Ormuz", "#Irán", "#Petróleo", "#Hormuz"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

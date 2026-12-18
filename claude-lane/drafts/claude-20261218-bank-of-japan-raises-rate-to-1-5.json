@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261218-bank-of-japan-raises-rate-to-1-5",
+  "status": "draft",
+  "created_at": "2026-12-18T06:55:37Z",
+  "category": "Economy",
+  "headline": "Bank of Japan raises its key rate to 1.5%, the highest level since 1995",
+  "headline_es": "El Banco de Japón sube su tasa clave a 1,5 %, el nivel más alto desde 1995",
+  "caption_en": "The Bank of Japan raised its policy rate by 25 basis points to 1.5% on Friday, its third hike of 2026, taking borrowing costs to a 31-year high. The board voted 7-2, with members Toichiro Asada and Ayano Sato favouring no change. The bank said it will keep raising rates depending on the economy, prices and financial conditions.",
+  "caption_es": "El Banco de Japón subió el viernes su tasa de política monetaria en 25 puntos básicos, hasta 1,5 %, su tercera alza de 2026, lo que lleva el costo del crédito a su nivel más alto en 31 años. La junta votó 7 a 2; los miembros Toichiro Asada y Ayano Sato preferían no cambiarla. El banco dijo que seguirá subiendo las tasas según la evolución de la economía, los precios y las condiciones financieras.",
+  "summary_es": "Es la tercera subida del año. Dos miembros de la junta votaron por mantener la tasa para estudiar el efecto de las alzas anteriores.",
+  "summary_en": "It is the third hike of the year. Two board members voted to hold and study the effects of earlier increases.",
+  "highlight_es": "1,5 %",
+  "highlight_en": "1.5%",
+  "visual_label": "BOJ",
+  "image_prompt": "Wide view of a modern East Asian capital city skyline at dawn with a stone central bank style building in the foreground, neat stacks of plain coins and a simple rising bar chart shape symbolizing interest rates, cinematic lighting, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Japan"],
+    "marker": {"lat": 35.69, "lon": 139.77, "label": "Tokio"},
+    "labels": {"Japan": "Japón"}
+  },
+  "source_urls": [
+    "https://finance.yahoo.com/economy/policy/articles/boj-raises-interest-rates-31-025850643.html",
+    "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/"
+  ],
+  "source_names": ["Reuters (via Yahoo Finance)", "investingLive"],
+  "hashtags": ["#MATRIX24", "#Japón", "#BancoDeJapón", "#Economía", "#InterestRates"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
