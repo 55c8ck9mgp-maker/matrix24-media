@@ -297,9 +297,10 @@ change.
   in Spanish and English at the same size; caption that opens with the first
   headline, ends with a follow line, and carries at most 5 hashtags.
 - Workflow `claude-lane-short-reel-preview.yml`: runs on pushes to
-  `claude/short-reel-preview` or by hand. No Instagram or Facebook token,
-  read-only contents, no git writes, own concurrency group. Output is a
-  workflow artifact (MP4, cover JPEG, caption text, JSON).
+  `claude/short-reel-preview` or by hand. No Instagram or Facebook token, own
+  concurrency group. Output (MP4, cover JPEG, caption text, JSON) is a workflow
+  artifact and is also committed to `previews/short-reel/` on the preview
+  branch only, never on main; leave that folder out when this is wired in.
 - NOT live. `claude-lane-daily-reel.yml` and `run-daily-reel.mjs` are unchanged.
   Wiring it into the daily Reel needs Justen's approval of the sample and a
   separate PR. Rollback: delete the branch; nothing in production depends on it.
