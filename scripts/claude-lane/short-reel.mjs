@@ -116,7 +116,7 @@ export function planShortDurations(voiceSeconds, { maxTotal = SHORT_REEL_MAX_SEC
  */
 export function buildCtaFilters({ startSec, endSec, fontPath = FONT_PATH }) {
   if (!(endSec > startSec) || startSec < 0) return [];
-  const style = 'x=(w-tw)/2:fontsize=52:fontcolor=white:box=1:boxcolor=0x0b1530@0.85:boxborderw=22';
+  const style = 'x=(w-tw)/2:fontsize=46:fontcolor=white:box=1:boxcolor=0x0b1530@0.85:boxborderw=22';
   const on = `enable='between(t,${startSec.toFixed(2)},${endSec.toFixed(2)})'`;
   return [
     `drawtext=fontfile=${fontPath}:text='${escapeDratext('SÍGUENOS PARA EL RESUMEN DIARIO')}':${style}:y=820:${on}`,
@@ -144,4 +144,48 @@ export function buildShortReelCaptionFields(stories) {
     if (t && tags.length < SHORT_REEL_MAX_TAGS) tags.push(t);
   }
   return { caption_es, caption_en, hashtags: tags.slice(0, SHORT_REEL_MAX_TAGS) };
+}
+
+/** Words of `text` grouped into lines of at most maxChars (a longer word stands alone). */
+export function chunkSubtitle(text, maxChars = 30) {
+  const out = [];
+  let cur = '';
+  for (const w of words(text)) {
+    if (cur && (cur.length + 1 + w.length) > maxChars) { out.push(cur); cur = w; } else cur = cur ? `${cur} ${w}` : w;
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+/**
+ * Timed one-line subtitles that fit the 1080 px width (<=30 characters a line
+ * at 44 px). Lines follow the voice's word timing when there is one (each line
+ * takes the same share of the spoken words as of the text), otherwise they are
+ * spread evenly over the segment.
+ */
+export function buildShortSubtitleFilters({ text, wordTimings = [], totalSec, fontPath = FONT_PATH, maxChars = 30 }) {
+  const lines = chunkSubtitle(text, maxChars);
+  if (!lines.length || !(totalSec > 0)) return [];
+  const style = 'x=(w-tw)/2:y=1750:fontsize=44:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=16';
+  const totalWords = lines.reduce((a, l) => a + words(l).length, 0);
+  const wt = Array.isArray(wordTimings) ? wordTimings : [];
+  const sec = t => t / 10_000_000;
+  const speechEnd = wt.length ? Math.min(sec(wt[wt.length - 1].offset + wt[wt.length - 1].duration), totalSec - 0.05) : totalSec - 0.05;
+  let done = 0;
+  return lines.map((line, i) => {
+    const n = words(line).length;
+    let start; let end;
+    if (wt.length) {
+      const a = Math.min(wt.length - 1, Math.floor((done / totalWords) * wt.length));
+      const b = Math.min(wt.length - 1, Math.max(a, Math.floor(((done + n) / totalWords) * wt.length) - 1));
+      start = i === 0 ? 0 : sec(wt[a].offset);
+      end = i === lines.length - 1 ? speechEnd : sec(wt[b].offset + wt[b].duration);
+    } else {
+      start = (done / totalWords) * speechEnd;
+      end = ((done + n) / totalWords) * speechEnd;
+    }
+    done += n;
+    end = Math.max(start + 0.3, Math.min(end, totalSec - 0.05));
+    return `drawtext=fontfile=${fontPath}:text='${escapeDratext(line)}':${style}:enable='between(t,${start.toFixed(3)},${end.toFixed(3)})'`;
+  });
 }

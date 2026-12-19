@@ -21,11 +21,11 @@ import { generateImage }           from '../../claude-lane/render/ai-image.mjs';
 import { generateEnTTSWithTiming, ES_VOICE_EDGE } from './reel-tts.mjs';
 import {
   buildSegmentArgs, buildConcatArgs, buildMuxArgs, buildMultiVoiceConcatArgs,
-  measureAudioDuration, buildSubtitleFilters, FONT_PATH,
+  measureAudioDuration, FONT_PATH,
 } from './daily-reel-video.mjs';
 import {
   previousReelContext, selectShortReelStories, spokenTextEs, planShortDurations,
-  buildCtaFilters, buildShortReelCaptionFields, SHORT_REEL_CTA_SECONDS,
+  buildCtaFilters, buildShortReelCaptionFields, buildShortSubtitleFilters, SHORT_REEL_CTA_SECONDS,
 } from './short-reel.mjs';
 
 const OUT = process.env.LANE_OUT || fs.mkdtempSync(path.join(os.tmpdir(), 'short-reel-'));
@@ -88,9 +88,10 @@ async function main() {
     if (i === 0) cover = cardPath;
 
     const dur = plan.durations[i];
-    const subs = buildSubtitleFilters({
-      esText: used[i].headline_en || used[i].headline || '', wordTimings: voices[i].wordTimings,
-      fontPath: FONT_PATH, totalSec: dur,
+    // English subtitles, timed to the Spanish voice; they stop where the voice stops.
+    const subs = buildShortSubtitleFilters({
+      text: used[i].headline_en || used[i].headline || '', wordTimings: voices[i].wordTimings,
+      fontPath: FONT_PATH, totalSec: voices[i].file ? Math.min(dur, voices[i].seconds + 0.3) : dur,
     });
     const isLast = i === used.length - 1;
     const cta = isLast ? buildCtaFilters({ startSec: dur - SHORT_REEL_CTA_SECONDS, endSec: dur }) : [];

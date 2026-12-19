@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 import {
   headlineTokens, isSameStory, previousReelContext, selectShortReelStories, spokenTextEs,
-  planShortDurations, buildCtaFilters, buildShortReelCaptionFields,
+  planShortDurations, buildCtaFilters, buildShortReelCaptionFields, chunkSubtitle, buildShortSubtitleFilters,
   SHORT_REEL_MAX_SECONDS, SHORT_REEL_MAX_TAGS,
 } from '../scripts/claude-lane/short-reel.mjs';
 import { composeCaption } from '../scripts/claude-lane/lane-record.mjs';
@@ -82,7 +82,7 @@ test('buildCtaFilters shows Spanish and English at the same size, timed to the e
   const f = buildCtaFilters({ startSec: 12, endSec: 14 });
   assert.equal(f.length, 3);
   for (const x of f) {
-    assert.match(x, /fontsize=52/);
+    assert.match(x, /fontsize=46/);
     assert.match(x, /between\(t,12\.00,14\.00\)/);
     assert.ok(!x.slice(x.indexOf("text='") + 6).split("':")[0].includes("'"));
   }
@@ -103,4 +103,27 @@ test('caption opens with the first headline, closes with a follow line, max 5 ha
   assert.match(caption, /Follow for the daily brief/);
   assert.match(caption, /Fuentes \/ Sources: AP, Reuters/);
   assert.equal((caption.match(/#/g) || []).length, 5);
+});
+
+test('chunkSubtitle keeps every line within 30 characters', () => {
+  const lines = chunkSubtitle('US judge bars the government from holding immigration detainees at Guantanamo Bay');
+  assert.ok(lines.length >= 3);
+  for (const l of lines) assert.ok(l.length <= 30, l);
+  assert.equal(lines.join(' '), 'US judge bars the government from holding immigration detainees at Guantanamo Bay');
+  assert.deepEqual(chunkSubtitle(''), []);
+});
+
+test('buildShortSubtitleFilters times lines in order, inside the segment', () => {
+  const wt = Array.from({ length: 12 }, (_, i) => ({ text: `w${i}`, offset: i * 5_000_000, duration: 4_000_000 }));
+  const f = buildShortSubtitleFilters({ text: 'Floods kill at least 11 in western Ecuador as 12 people remain missing', wordTimings: wt, totalSec: 8 });
+  assert.ok(f.length >= 2);
+  const spans = f.map(x => x.match(/between\(t,([\d.]+),([\d.]+)\)/).slice(1).map(Number));
+  assert.equal(spans[0][0], 0);
+  for (let i = 0; i < spans.length; i++) {
+    assert.ok(spans[i][1] > spans[i][0] && spans[i][1] <= 8);
+    if (i) assert.ok(spans[i][0] >= spans[i - 1][0]);
+  }
+  const even = buildShortSubtitleFilters({ text: 'one two three four five six seven eight nine ten eleven', totalSec: 6 });
+  assert.ok(even.length >= 2 && even.every(x => x.includes('fontsize=44')));
+  assert.deepEqual(buildShortSubtitleFilters({ text: '', totalSec: 5 }), []);
 });
