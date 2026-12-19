@@ -1,0 +1,76 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261219-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-19T00:52:51.287Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-19",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-19",
+  "caption_es": "Resumen del día:\n1️⃣ El Banco de la República sube su tasa de interés al 12,5% en una votación dividida\n2️⃣ Zelenski ve en tres treguas navideñas mediadas por EE. UU. una oportunidad de alto el fuego duradero\n3️⃣ Un alud de lodo deja al menos 19 muertos en los Andes de Perú; rige el estado de emergencia\n4️⃣ Ocho países se reúnen en Berlín por las amenazas al transporte marítimo en el mar Negro, Ormuz y el mar Rojo",
+  "caption_en": "Today's summary:\n1️⃣ Colombia's central bank raises its key rate to 12.5% in a split vote\n2️⃣ Zelensky says three US-brokered holiday truces are a chance for a lasting ceasefire\n3️⃣ Mudslide kills at least 19 in Peru's Andes; government declares a state of emergency\n4️⃣ Eight nations meet in Berlin on threats to shipping in the Black Sea, Hormuz and Red Sea",
+  "source_urls": [
+    "https://www.portafolio.co/economia/crecimiento/banco-de-la-republica-subio-a-12-50-la-tasa-de-interes-en-su-ultima-reunion-del-ano-508616",
+    "https://www.elheraldo.co/economia/2026/12/18/banco-de-la-republica-aumento-la-tasa-de-interes-a-1250/",
+    "https://www.turkiyetoday.com/world/zelenskyy-says-three-holiday-truces-are-a-good-chance-for-lasting-truce-with-russia-3234810",
+    "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+    "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+    "https://rpp.pe/peru/huancavelica/huancavelica-gobierno-declaro-el-estado-de-emergencia-en-el-distrito-de-ascension-tras-fatal-deslizamiento-noticia-1723350",
+    "https://www.infobae.com/peru/2026/12/17/tragedia-en-huancavelica-deslizamiento-de-lodo-y-piedras-sepulta-mas-de-50-viviendas-y-deja-muertos/",
+    "https://sitkasentinel.com/stories/germany-hosts-european-and-regional-powers-to-discuss-maritime-security,194023",
+    "https://www.arabnews.pk/world/eight-nations-including-saudi-arabia-discuss-shipping-security-in-berlin-3010383"
+  ],
+  "source_names": [
+    "Portafolio",
+    "El Heraldo",
+    "Türkiye Today",
+    "Meduza",
+    "Euronews (AFP)",
+    "RPP Noticias",
+    "Infobae Perú",
+    "AP (via Daily Sitka Sentinel)",
+    "Reuters (via Arab News)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Colombia",
+    "#BancoDeLaRepublica",
+    "#Economía",
+    "#Inflación",
+    "#Ukraine",
+    "#Ucrania",
+    "#Ceasefire",
+    "#Tregua",
+    "#Perú",
+    "#Huancavelica",
+    "#Peru",
+    "#Berlín"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261219-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261219-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261218-colombia-central-bank-raises-rate-to-12-5",
+      "claude-20261218-zelensky-sees-holiday-truces-as-chance-for-peace",
+      "claude-20261218-mudslide-kills-19-in-peru-andes",
+      "claude-20261218-eight-nations-meet-in-berlin-on-shipping"
+    ],
+    "total_seconds": 77
+  },
+  "publish_attempt_id": "9f5136ac-9f6a-4245-a5a4-eea3bafd940f",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-19T00:53:38.808Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-19T00:53:38.808Z",
+      "event": "reserved",
+      "publish_attempt_id": "9f5136ac-9f6a-4245-a5a4-eea3bafd940f"
+    }
+  ],
+  "reserved_at": "2026-12-19T00:53:38.808Z"
+}
