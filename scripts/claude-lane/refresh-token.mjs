@@ -2,8 +2,12 @@
 // Claude Lane token renewal (docs/CLAUDE_LANE.md rule 8). Refreshes the
 // long-lived Instagram token, which extends its life by ~60 days. The token is
 // never printed: only a hash comparison and the remaining lifetime are reported.
-// GITHUB_TOKEN cannot write repository secrets, so if Instagram ever returns a
-// different token string the job fails loudly and Justen updates the secret.
+// Instagram returns a different token string on every refresh, and the refresh
+// also extends the saved token ("Tokens that have not been refreshed in 60 days
+// will expire"): the saved token was still valid and refreshable 60+ days after
+// it was stored. So a changed string with a long life counts as a successful
+// refresh. The job fails only when Instagram rejects the refresh, the life left
+// is short, or the secret is missing; that is when Justen must act.
 import crypto from 'node:crypto';
 
 export const MIN_DAYS = 20;
@@ -12,8 +16,9 @@ const h = s => crypto.createHash('sha256').update(String(s)).digest('hex').slice
 export function assess(current, body) {
   if (!body || typeof body.access_token !== 'string') return { outcome: 'refresh_failed', error: body?.error?.message ?? 'no token' };
   const days = Math.floor(Number(body.expires_in) / 86400);
-  if (body.access_token !== current) return { outcome: 'token_changed_update_secret', days, new_hash: h(body.access_token) };
-  if (!Number.isFinite(days) || days < MIN_DAYS) return { outcome: 'expiring_soon', days };
+  const changed = body.access_token !== current;
+  if (!Number.isFinite(days) || days < MIN_DAYS) return { outcome: 'expiring_soon', days, ...(changed ? { new_hash: h(body.access_token) } : {}) };
+  if (changed) return { outcome: 'refreshed', days, token_string_changed: true, new_hash: h(body.access_token) };
   return { outcome: 'refreshed', days };
 }
 

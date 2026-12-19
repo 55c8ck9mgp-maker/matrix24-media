@@ -93,6 +93,11 @@ All eight Production invariants in `CLAUDE.md` apply unchanged.
    illustration" and the caption adds an AI note (`ai_illustration: true`).
    Any failure falls back to the v1 text card; a story is never blocked.
 4. Token renewal job — `refresh-token.mjs` + `claude-lane-token-refresh.yml` (Mondays 09:23 UTC). Red run = owner action needed.
+   Since 2026-12-19 a refresh that returns a different token string with at
+   least 20 days of life counts as success (green). Instagram returns a new
+   string every time and the refresh keeps the saved token alive; the runs from
+   Oct 12 to Dec 15 were red only because of that, while posting continued.
+   Red now means: refresh rejected, under 20 days left, or secret missing.
 5. Justen sets `CLAUDE_LANE_ENABLED=true`; first live post observed.
 
 ## Facebook (approved by Justen 2026-10-07)
