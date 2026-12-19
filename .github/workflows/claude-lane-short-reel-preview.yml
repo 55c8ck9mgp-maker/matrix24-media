@@ -1,0 +1,79 @@
+name: Claude Lane — Short Reel preview (staging, never publishes)
+
+# Builds a preview of the short daily Reel (<=30 s, 2 stories, Spanish voice,
+# English subtitles, follow card, max 5 hashtags) and uploads it as a workflow
+# artifact for the owner to watch. See docs/CLAUDE_LANE.md
+# "Short daily Reel (staging preview)".
+#
+# Safety: no Instagram token, no Facebook token, read-only repository access,
+# no git writes, not in the claude-lane concurrency group (it never touches
+# claude-lane/queue/). The production daily Reel is unchanged.
+on:
+  push:
+    branches: ['claude/short-reel-preview']
+    paths:
+      - 'scripts/claude-lane/short-reel.mjs'
+      - 'scripts/claude-lane/run-daily-reel-short.mjs'
+      - '.github/workflows/claude-lane-short-reel-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: claude-lane-short-reel-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04   # same image as the daily Reel (Playwright 1.56)
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0    # readBranchDrafts uses git show on the drafts branch
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+
+      - name: Install media tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core >/dev/null
+          python3 -m pip install --quiet 'pillow==12.*' 'edge-tts>=6.1'
+
+      - name: Card dependencies
+        timeout-minutes: 4
+        run: |
+          cd claude-lane/render && npm install --no-audit --no-fund --silent
+          npx playwright install --with-deps chromium >/dev/null
+
+      - name: Build short Reel preview
+        env:
+          CF_AI_TOKEN:   ${{ secrets.CF_AI_TOKEN }}
+          CF_ACCOUNT_ID: e2776b03d0f07550fa6d0bbe80f87dbe
+          LANE_OUT:      ${{ runner.temp }}/short-reel
+        run: |
+          mkdir -p "$LANE_OUT"
+          node scripts/claude-lane/run-daily-reel-short.mjs
+          {
+            echo "## Short Reel preview"
+            for f in "$LANE_OUT"/*.mp4; do
+              echo '```json'
+              ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of json "$f"
+              echo '```'
+            done
+            echo '### Caption'
+            echo '```'
+            cat "$LANE_OUT"/*-caption.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload preview
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-reel-preview
+          path: ${{ runner.temp }}/short-reel
+          if-no-files-found: ignore

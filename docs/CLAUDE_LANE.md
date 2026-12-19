@@ -281,6 +281,29 @@ Publishing goes through `scripts/claude-lane/daily-reel-publish.mjs`
   It is not edited by hand; `isLegacyDailyReel` accepts exactly that id and shape
   in the queue validator, and it closes 2026-11-11 for the new preflight.
 
+## Short daily Reel (staging preview, added 2026-12-19)
+
+Growth plan of 2026-12-19: the daily Reel runs up to 90 s while viewers leave
+after 3 to 12 s, and some stories repeat from one day to the next. Justen asked
+for a short version on a test branch, with a sample video before any production
+change.
+
+- Code: `scripts/claude-lane/short-reel.mjs` (pure helpers, tests in
+  `tests/claude-lane-short-reel.test.mjs`) and the preview orchestrator
+  `scripts/claude-lane/run-daily-reel-short.mjs`.
+- What it builds: at most 30 s; the top 2 stories of the last 24 h that were not
+  in the previous daily Reel (same id, or a headline sharing most of its words);
+  Spanish voice (`es-MX-DaliaNeural`) with English subtitles; a 2 s follow card
+  in Spanish and English at the same size; caption that opens with the first
+  headline, ends with a follow line, and carries at most 5 hashtags.
+- Workflow `claude-lane-short-reel-preview.yml`: runs on pushes to
+  `claude/short-reel-preview` or by hand. No Instagram or Facebook token,
+  read-only contents, no git writes, own concurrency group. Output is a
+  workflow artifact (MP4, cover JPEG, caption text, JSON).
+- NOT live. `claude-lane-daily-reel.yml` and `run-daily-reel.mjs` are unchanged.
+  Wiring it into the daily Reel needs Justen's approval of the sample and a
+  separate PR. Rollback: delete the branch; nothing in production depends on it.
+
 ## Recovery: discarding a `publish_unknown` (owner only, added 2026-10-08)
 
 A `publish_unknown` record blocks the whole lane until it is resolved. The
