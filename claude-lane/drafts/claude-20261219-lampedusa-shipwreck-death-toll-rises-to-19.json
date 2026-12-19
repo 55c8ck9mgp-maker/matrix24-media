@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-19T19:54:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261219-lampedusa-shipwreck-death-toll-rises-to-19",
+  "category": "World",
+  "headline": "Death toll in migrant shipwreck off Italy's Lampedusa rises to 19",
+  "headline_es": "Sube a 19 la cifra de muertos en un naufragio de migrantes frente a Lampedusa",
+  "caption_en": "Rescuers recovered four more bodies on Saturday after a migrant dinghy hit rocks off the southeastern coast of the Italian island of Lampedusa, bringing the death toll to 19. Thirty-two people survived. The boat had set out from Zuwara, in northwestern Libya, and struck rocks near Cala Maluk early on Friday.",
+  "caption_es": "Los rescatistas recuperaron el sábado cuatro cuerpos más tras el choque de una lancha de migrantes contra las rocas de la costa sureste de la isla italiana de Lampedusa, con lo que la cifra de muertos sube a 19. Treinta y dos personas sobrevivieron. La embarcación había partido de Zuwara, en el noroeste de Libia, y chocó contra las rocas cerca de Cala Maluk la madrugada del viernes.",
+  "summary_es": "La lancha neumática partió de Libia y chocó contra las rocas cerca de Cala Maluk; 32 personas sobrevivieron.",
+  "summary_en": "The dinghy left Libya and struck rocks near Cala Maluk; 32 people survived.",
+  "highlight_es": "19",
+  "highlight_en": "rises to 19",
+  "visual_label": "Lampedusa",
+  "image_prompt": "Rocky Mediterranean coastline at dawn with rough waves breaking on dark cliffs, an empty deflated rubber dinghy caught between the rocks, a coast guard patrol boat in the distance, grey sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Italy",
+      "Libya"
+    ],
+    "marker": {
+      "lat": 35.508,
+      "lon": 12.605,
+      "label": "Lampedusa"
+    },
+    "labels": {
+      "Italy": "Italia",
+      "Libya": "Libia"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island",
+    "https://gulfnews.com/world/europe/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-9-children-1.500789795"
+  ],
+  "source_names": [
+    "Euronews",
+    "Gulf News (AP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Lampedusa",
+    "#Mediterráneo",
+    "#Migración",
+    "#Italy"
+  ]
+}

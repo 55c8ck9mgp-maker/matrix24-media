@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-19T19:54:25Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261219-drones-hit-three-ships-off-romania",
+  "category": "Security / Geopolitics",
+  "headline": "Drones hit three merchant ships near Romania's Black Sea port of Sulina",
+  "headline_es": "Drones impactan tres buques mercantes cerca del puerto rumano de Sulina",
+  "caption_en": "Drones struck three merchant ships off Romania's Black Sea coast near Sulina, Romanian authorities said, starting a fire on the Panama-flagged Oris Sofi. The Togo-flagged GMA Sultan was also hit close to the shore. Romania's foreign ministry called the attacks an irresponsible escalation, citing Russia's destabilising actions in the region.",
+  "caption_es": "Drones impactaron tres buques mercantes frente a la costa rumana del mar Negro, cerca de Sulina, según las autoridades de Rumanía, y provocaron un incendio en el Oris Sofi, con bandera de Panamá. El GMA Sultan, con bandera de Togo, también fue alcanzado cerca de la costa. La cancillería rumana calificó los ataques de escalada irresponsable y apuntó a las acciones desestabilizadoras de Rusia en la región.",
+  "summary_es": "Uno de los barcos se incendió frente a Sulina; Bucarest habla de una escalada irresponsable.",
+  "summary_en": "One ship caught fire off Sulina; Bucharest calls it an irresponsible escalation.",
+  "highlight_es": "tres buques mercantes",
+  "highlight_en": "three merchant ships",
+  "visual_label": "Mar Negro",
+  "image_prompt": "Merchant cargo ship anchored on a grey Black Sea at dusk with a plume of smoke rising from its deck, a rescue vessel approaching, low coastline with a lighthouse in the distance, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Romania"
+    ],
+    "marker": {
+      "lat": 45.155,
+      "lon": 29.66,
+      "label": "Sulina"
+    },
+    "labels": {
+      "Romania": "Rumanía"
+    }
+  },
+  "source_urls": [
+    "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast",
+    "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "The Defense Post"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Rumanía",
+    "#MarNegro",
+    "#Romania",
+    "#BlackSea"
+  ]
+}
