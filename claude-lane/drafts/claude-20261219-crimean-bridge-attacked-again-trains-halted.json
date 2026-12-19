@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-19T12:55:40Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261219-crimean-bridge-attacked-again-trains-halted",
+  "category": "Security / Geopolitics",
+  "headline": "Russia says Ukraine attacked the Crimean Bridge again, halting rail traffic",
+  "headline_es": "Rusia afirma que Ucrania volvió a atacar el puente de Crimea y paraliza los trenes",
+  "caption_en": "Crimea's Moscow-installed leader Sergei Aksyonov said the bridge linking the peninsula to mainland Russia came under attack overnight. Russia's transport ministry temporarily suspended train services on the bridge's railway section and did not disclose the extent of the damage; Kyiv did not immediately claim responsibility. The attack comes ahead of US-brokered holiday truces covering Christmas, Orthodox Christmas and New Year.",
+  "caption_es": "El líder de Crimea designado por Moscú, Serguéi Aksiónov, dijo que el puente que une la península con el territorio continental ruso fue atacado durante la noche. El Ministerio de Transporte ruso suspendió temporalmente los trenes en el tramo ferroviario del puente y no precisó el alcance de los daños; Kiev no reivindicó de inmediato el ataque. Ocurre antes de las treguas navideñas mediadas por EE.UU. para Navidad, la Navidad ortodoxa y Año Nuevo.",
+  "summary_es": "El tráfico ferroviario se suspendió temporalmente; Rusia no detalló los daños y Kiev no reivindicó el ataque.",
+  "summary_en": "Rail traffic was temporarily suspended; Russia gave no damage details and Kyiv did not claim the attack.",
+  "highlight_es": "puente de Crimea",
+  "highlight_en": "Crimean Bridge",
+  "visual_label": "Puente de Crimea",
+  "image_prompt": "Long road and rail bridge stretching across a calm grey strait at dawn, empty railway tracks, low clouds and distant coastline, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": [
+      "Ukraine",
+      "Russia"
+    ],
+    "marker": {
+      "lat": 45.31,
+      "lon": 36.51,
+      "label": "Estrecho de Kerch"
+    },
+    "labels": {
+      "Ukraine": "Ucrania",
+      "Russia": "Rusia"
+    }
+  },
+  "source_urls": [
+    "https://www.sbs.com.au/news/article/russia-accuses-ukraine-of-striking-key-bridge-to-occupied-crimea/52iudd9me",
+    "https://tribune.com.pk/story/2646311/ukraine-strikes-crimea-bridge-ahead-of-ceasefire"
+  ],
+  "source_names": [
+    "SBS News (AFP)",
+    "The Express Tribune"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Crimea",
+    "#Ucrania",
+    "#Rusia",
+    "#Ukraine"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-19T12:55:40Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261219-floods-kill-11-in-western-ecuador",
+  "category": "Colombia / Latin America",
+  "headline": "Floods kill at least 11 in western Ecuador as 12 people remain missing",
+  "headline_es": "Inundaciones dejan al menos 11 muertos en el oeste de Ecuador y 12 desaparecidos",
+  "caption_en": "Intense flooding in the western Ecuadorian towns of San Vicente and Manta has left at least 11 people dead and 12 missing, emergency services said. Nine of the bodies were recovered in San Vicente. Ecuador is under a state of emergency declared by President Daniel Noboa over heavy rains linked to El Niño.",
+  "caption_es": "Fuertes inundaciones en las localidades de San Vicente y Manta, en el oeste de Ecuador, dejaron al menos 11 muertos y 12 desaparecidos, según los servicios de emergencia. Nueve de los cuerpos fueron recuperados en San Vicente. Ecuador está en estado de excepción, decretado por el presidente Daniel Noboa, por las intensas lluvias vinculadas a El Niño.",
+  "summary_es": "Las lluvias vinculadas a El Niño golpean San Vicente y Manta; los rescatistas buscan a 12 desaparecidos.",
+  "summary_en": "El Niño-linked rains hit San Vicente and Manta; rescuers are searching for 12 missing people.",
+  "highlight_es": "Inundaciones",
+  "highlight_en": "Floods kill at least 11",
+  "visual_label": "El Niño",
+  "image_prompt": "Flooded coastal town street with brown muddy water up to doorways, palm trees bending under heavy rain, overturned plastic chairs floating, grey stormy sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Ecuador"
+    ],
+    "marker": {
+      "lat": -0.596,
+      "lon": -80.408,
+      "label": "San Vicente"
+    },
+    "labels": {
+      "Ecuador": "Ecuador"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador",
+    "https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms"
+  ],
+  "source_names": [
+    "Al Jazeera (AFP)",
+    "South China Morning Post (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ecuador",
+    "#ElNiño",
+    "#Inundaciones",
+    "#Floods"
+  ]
+}

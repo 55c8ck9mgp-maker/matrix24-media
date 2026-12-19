@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-19T12:55:40Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261219-us-judge-bars-guantanamo-migrant-detention",
+  "category": "World",
+  "headline": "US judge bars the government from holding immigration detainees at Guantanamo Bay",
+  "headline_es": "Una jueza de EE.UU. prohíbe al Gobierno retener a migrantes detenidos en Guantánamo",
+  "caption_en": "US District Judge Sparkle Sooknanan ruled on Friday that the Department of Homeland Security exceeded its legal authority by holding immigrants awaiting deportation at the Guantanamo Bay naval base in Cuba. The ruling blocks use of the base for civil immigration detention, a policy launched early in President Donald Trump's second term.",
+  "caption_es": "La jueza federal Sparkle Sooknanan dictaminó el viernes que el Departamento de Seguridad Nacional excedió su autoridad legal al retener en la base naval de Guantánamo, en Cuba, a inmigrantes pendientes de deportación. El fallo bloquea el uso de la base para la detención migratoria civil, una política lanzada al inicio del segundo mandato del presidente Donald Trump.",
+  "summary_es": "El fallo concluye que el DHS no puede usar la base naval en Cuba para retener a migrantes en espera de deportación.",
+  "summary_en": "The ruling finds DHS cannot use the naval base in Cuba to hold migrants awaiting deportation.",
+  "highlight_es": "Guantánamo",
+  "highlight_en": "Guantanamo Bay",
+  "visual_label": "Guantánamo",
+  "image_prompt": "Empty courtroom with wooden judge's bench and gavel in soft light, a window showing a distant coastal military base with fences under a blue Caribbean sky, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": [
+      "Cuba"
+    ],
+    "marker": {
+      "lat": 19.9,
+      "lon": -75.13,
+      "label": "Guantánamo"
+    },
+    "labels": {
+      "Cuba": "Cuba"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation",
+    "https://www.trtworld.com/article/fa6f16a6ae86"
+  ],
+  "source_names": [
+    "Al Jazeera (AP)",
+    "TRT World (Anadolu)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Guantánamo",
+    "#EEUU",
+    "#Migración",
+    "#Guantanamo"
+  ]
+}
