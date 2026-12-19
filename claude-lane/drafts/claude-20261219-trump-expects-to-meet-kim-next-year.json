@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261219-trump-expects-to-meet-kim-next-year",
+  "status": "draft",
+  "created_at": "2026-12-19T07:00:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Trump says he expects to meet North Korea's Kim Jong Un sometime next year",
+  "headline_es": "Trump dice que espera reunirse con Kim Jong Un, de Corea del Norte, en algún momento del próximo año",
+  "caption_en": "US President Donald Trump said on Friday, while hosting South Korean President Lee Jae Myung, that he expects to meet North Korean leader Kim Jong Un sometime next year, adding he did not know where. Trump also questioned the US troop presence in South Korea, citing 45,000 soldiers; official US figures put the number at about 28,500. He linked the issue to the US trade deficit with South Korea.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, dijo el viernes, al recibir al presidente surcoreano Lee Jae Myung, que espera reunirse con el líder norcoreano Kim Jong Un en algún momento del próximo año, y añadió que no sabe dónde. Trump también cuestionó la presencia de tropas estadounidenses en Corea del Sur, al citar 45.000 soldados; las cifras oficiales de EE. UU. la sitúan en unos 28.500. Vinculó el asunto al déficit comercial de EE. UU. con Corea del Sur.",
+  "summary_es": "Sería su primer encuentro con Kim en su segundo mandato. Trump volvió a cuestionar el despliegue de tropas de EE. UU. en Corea del Sur.",
+  "summary_en": "It would be his first meeting with Kim in his second term. Trump again questioned the US troop presence in South Korea.",
+  "highlight_es": "Kim Jong Un",
+  "highlight_en": "Kim Jong Un",
+  "visual_label": "Península coreana",
+  "image_prompt": "Empty diplomatic meeting room with a long polished table, two chairs facing each other, tall windows with soft daylight and a coastal palm garden outside, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["North Korea", "South Korea"],
+    "labels": {"North Korea": "Corea del Norte", "South Korea": "Corea del Sur"}
+  },
+  "source_urls": [
+    "https://www.yahoo.com/news/politics/articles/trump-says-meet-n-koreas-223305588.html",
+    "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year",
+    "https://tribuneindia.com/news/usa-news/trump-expects-to-meet-kim-jong-un-next-year-urges-dialogue-between-seoul-and-pyongyang"
+  ],
+  "source_names": ["AFP (via Yahoo News)", "The Korea Times", "ANI (via The Tribune)"],
+  "hashtags": ["#MATRIX24", "#Trump", "#CoreaDelNorte", "#KimJongUn", "#NorthKorea"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261219-belgium-seizes-thousands-of-suspected-fake-artworks",
+  "status": "draft",
+  "created_at": "2026-12-19T07:00:00Z",
+  "category": "World",
+  "headline": "Belgium seizes up to 6,500 artworks in an international forgery investigation",
+  "headline_es": "Bélgica incauta hasta 6.500 obras de arte en una investigación internacional por falsificación",
+  "caption_en": "Prosecutors in Liège said investigators seized between 5,500 and 6,500 artworks, including pieces attributed to Picasso, Monet and Dalí, in searches earlier in December. The suspected network operated across Belgium, France, Italy and Turkey, and a Picasso exhibition in Brittany was shut after experts found nearly all inspected works were fake. The main suspect has died, ending proceedings against him.",
+  "caption_es": "La fiscalía de Lieja informó que los investigadores incautaron entre 5.500 y 6.500 obras de arte, entre ellas piezas atribuidas a Picasso, Monet y Dalí, en registros realizados a comienzos de diciembre. La presunta red operaba en Bélgica, Francia, Italia y Turquía, y una exposición de Picasso en Bretaña fue cerrada después de que expertos hallaran falsas casi todas las obras examinadas. El principal sospechoso murió, lo que pone fin al proceso en su contra.",
+  "summary_es": "La red de presuntos falsificadores operaba en Bélgica, Francia, Italia y Turquía. Una muestra de Picasso en Francia fue clausurada.",
+  "summary_en": "The suspected forgery network operated in Belgium, France, Italy and Turkey. A Picasso show in France was shut down.",
+  "highlight_es": "6.500 obras de arte",
+  "highlight_en": "6,500 artworks",
+  "visual_label": "Arte falso",
+  "image_prompt": "Dim storage warehouse filled with stacked framed paintings and canvases wrapped in plastic, evidence tags hanging from frames, a magnifying glass on a wooden crate, cinematic lighting, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Belgium"],
+    "marker": {"lat": 50.63, "lon": 5.57, "label": "Lieja"},
+    "labels": {"Belgium": "Bélgica"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks",
+    "https://www.occrp.org/en/news/belgium-seizes-up-to-6500-artworks-in-forgery-probe"
+  ],
+  "source_names": ["Al Jazeera (with AFP)", "OCCRP"],
+  "hashtags": ["#MATRIX24", "#Bélgica", "#Arte", "#Picasso", "#Forgery"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

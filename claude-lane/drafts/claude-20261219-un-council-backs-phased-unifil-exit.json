@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261219-un-council-backs-phased-unifil-exit",
+  "status": "draft",
+  "created_at": "2026-12-19T07:00:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "UN Security Council backs phased withdrawal of UNIFIL peacekeepers from Lebanon in 2027",
+  "headline_es": "El Consejo de Seguridad de la ONU respalda la retirada gradual de la FINUL del Líbano en 2027",
+  "caption_en": "The UN Security Council on Friday adopted a French-drafted resolution for the gradual withdrawal of the UNIFIL peacekeeping force from Lebanon. The mission's mandate expires on December 31, and the drawdown is set to take place during 2027. French Foreign Minister Jean-Noel Barrot called the decision good news, and Lebanese Prime Minister Nawaf Salam welcomed it.",
+  "caption_es": "El Consejo de Seguridad de la ONU aprobó el viernes una resolución redactada por Francia para la retirada gradual de la fuerza de paz FINUL del Líbano. El mandato de la misión vence el 31 de diciembre y la retirada se realizará a lo largo de 2027. El canciller francés, Jean-Noël Barrot, calificó la decisión de buena noticia, y el primer ministro libanés, Nawaf Salam, la recibió con satisfacción.",
+  "summary_es": "La resolución, propuesta por Francia, pone fin al mandato de la FINUL el 31 de diciembre y prevé una retirada escalonada durante 2027.",
+  "summary_en": "The French-drafted resolution ends UNIFIL's mandate on December 31 and sets a staggered withdrawal during 2027.",
+  "highlight_es": "retirada gradual",
+  "highlight_en": "phased withdrawal",
+  "visual_label": "FINUL",
+  "image_prompt": "Row of white armored vehicles parked at a hilltop outpost overlooking green hills and olive groves at sunset, watchtower and fencing, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Lebanon"],
+    "labels": {"Lebanon": "Líbano"}
+  },
+  "source_urls": [
+    "https://www.aa.com.tr/en/world/un-security-council-adopts-resolution-on-gradual-unifil-withdrawal-from-lebanon/4164140",
+    "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon"
+  ],
+  "source_names": ["Anadolu Agency", "Reuters (via Al-Monitor)"],
+  "hashtags": ["#MATRIX24", "#Líbano", "#ONU", "#UNIFIL", "#Lebanon"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
