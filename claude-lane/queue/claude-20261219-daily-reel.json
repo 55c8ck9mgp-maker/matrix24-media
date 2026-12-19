@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261219-daily-reel",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-19T00:52:51.287Z",
   "category": "Daily summary",
   "headline": "MATRIX 24 daily news summary — 2026-12-19",
@@ -60,7 +60,7 @@
     "total_seconds": 77
   },
   "publish_attempt_id": "9f5136ac-9f6a-4245-a5a4-eea3bafd940f",
-  "ig_media_id": null,
+  "ig_media_id": "17976406107076690",
   "history": [
     {
       "at": "2026-12-19T00:53:38.808Z",
@@ -70,7 +70,14 @@
       "at": "2026-12-19T00:53:38.808Z",
       "event": "reserved",
       "publish_attempt_id": "9f5136ac-9f6a-4245-a5a4-eea3bafd940f"
+    },
+    {
+      "at": "2026-12-19T00:55:36.864Z",
+      "event": "published",
+      "publish_attempt_id": "9f5136ac-9f6a-4245-a5a4-eea3bafd940f",
+      "ig_media_id": "17976406107076690"
     }
   ],
-  "reserved_at": "2026-12-19T00:53:38.808Z"
+  "reserved_at": "2026-12-19T00:53:38.808Z",
+  "permalink": "https://www.instagram.com/reel/DhHFoGEhEa2/"
 }
