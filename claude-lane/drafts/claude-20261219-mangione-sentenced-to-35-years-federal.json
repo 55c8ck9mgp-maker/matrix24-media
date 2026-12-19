@@ -1,0 +1,37 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261219-mangione-sentenced-to-35-years-federal",
+  "status": "draft",
+  "created_at": "2026-12-19T01:10:00Z",
+  "category": "World",
+  "headline": "US judge sentences Luigi Mangione to 35 years over killing of UnitedHealthcare CEO",
+  "headline_es": "Jueza de EE.UU. condena a Luigi Mangione a 35 años por la muerte del CEO de UnitedHealthcare",
+  "caption_en": "US District Judge Margaret Garnett sentenced Luigi Mangione to about 35 years in federal prison on Friday in New York, above federal sentencing guidelines. Mangione pleaded guilty in August to federal stalking charges and admitted shooting UnitedHealthcare CEO Brian Thompson outside a Manhattan hotel in December 2024. He still faces a separate New York state murder trial set for February 9.",
+  "caption_es": "La jueza federal Margaret Garnett condenó el viernes en Nueva York a Luigi Mangione a unos 35 años de prisión federal, por encima de lo que fijan las pautas de sentencia. Mangione se declaró culpable en agosto de cargos federales de acoso y admitió haber disparado contra el CEO de UnitedHealthcare, Brian Thompson, frente a un hotel de Manhattan en diciembre de 2024. Aún enfrenta un juicio estatal por asesinato en Nueva York, previsto para el 9 de febrero.",
+  "source_urls": [
+    "https://www.kosu.org/news/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison",
+    "https://www.fox5ny.com/news/luigi-mangione-sentenced-what-know-state-trial",
+    "https://www.yahoo.com/news/us/article/luigi-mangione-set-to-be-sentenced-for-the-killing-of-unitedhealthcare-ceo-140622523.html"
+  ],
+  "source_names": [
+    "NPR (via KOSU)",
+    "FOX 5 New York",
+    "Yahoo News"
+  ],
+  "hashtags": ["#MATRIX24", "#Mangione", "#NuevaYork", "#Justicia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Una jueza federal impuso unos 35 años de prisión a Mangione, que admitió haber disparado contra el CEO de UnitedHealthcare en 2024. Su juicio estatal por asesinato está previsto para febrero.",
+  "summary_en": "A federal judge imposed about 35 years on Mangione, who admitted shooting the UnitedHealthcare CEO in 2024. His state murder trial is set for February.",
+  "highlight_es": "35 años",
+  "highlight_en": "35 years",
+  "visual_label": "Corte federal",
+  "image_prompt": "Exterior of a classical stone federal courthouse with tall columns and wide steps on a grey winter afternoon in a large city, bare trees, wet pavement reflecting soft light, wide cinematic view, no people in focus",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 40.71, "lon": -74.0, "label": "Nueva York"},
+    "labels": {"United States of America": "Estados Unidos"}
+  }
+}
