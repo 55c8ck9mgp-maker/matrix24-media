@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T13:55:05Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-storm-threatens-us-christmas-travel",
+  "category": "World",
+  "headline": "Massive storm set to hit the eastern US on the busiest Christmas travel day",
+  "headline_es": "Una gran tormenta golpeará el este de EE. UU. en el día de más viajes navideños",
+  "caption_en": "A large storm system crossing the United States is expected to bring rain, thunderstorms and strong winds to much of the East and Southeast from Wednesday, December 23, with snow in the Upper Midwest. New York City officials warned of heavy rain into Christmas Eve and possible coastal flooding. The FAA expects nearly 50,000 flights on Wednesday, the peak of holiday air travel.",
+  "caption_es": "Un gran sistema de tormentas que cruza Estados Unidos traerá lluvia, tormentas eléctricas y fuertes vientos a gran parte del este y el sureste desde el miércoles 23 de diciembre, con nieve en el Alto Medio Oeste. Las autoridades de Nueva York advirtieron de lluvias intensas hasta Nochebuena y posibles inundaciones costeras. La FAA prevé cerca de 50.000 vuelos el miércoles, el pico de los viajes aéreos de las fiestas.",
+  "summary_es": "Lluvia, viento y nieve amenazan con retrasos y cancelaciones en plena operación salida de Navidad en Estados Unidos.",
+  "summary_en": "Rain, wind and snow threaten delays and cancellations at the peak of US Christmas travel.",
+  "highlight_es": "gran tormenta",
+  "highlight_en": "Massive storm",
+  "visual_label": "Tormenta",
+  "image_prompt": "Busy airport apron under dark storm clouds, rain streaking across parked passenger jets, wet runway reflecting lights, a highway with headlights in the background, dramatic winter weather, wide cinematic view, no identifiable people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 40.71,
+      "lon": -74.01,
+      "label": "Nueva York"
+    },
+    "labels": {
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
+    "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Yahoo News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#EstadosUnidos",
+    "#Navidad",
+    "#Weather"
+  ]
+}

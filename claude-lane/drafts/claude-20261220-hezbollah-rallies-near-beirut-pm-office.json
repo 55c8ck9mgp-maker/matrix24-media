@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T13:55:05Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-hezbollah-rallies-near-beirut-pm-office",
+  "category": "Security / Geopolitics",
+  "headline": "Hezbollah stages a mass rally near the prime minister's office in central Beirut",
+  "headline_es": "Hezbolá celebra una gran concentración junto a la sede del primer ministro en Beirut",
+  "caption_en": "Hezbollah supporters rallied on Sunday in central Beirut, near the prime minister's headquarters, where leader Naim Qassem addressed them on giant screens. The group, which has led road-blocking protests since December 1, demands the release of those held in a seized-explosives case and a reversal of the government's March decision against its armed activities. More than 150 soldiers and security officers have been wounded in the protests.",
+  "caption_es": "Simpatizantes de Hezbolá se concentraron el domingo en el centro de Beirut, cerca de la sede del primer ministro, donde su líder, Naim Qasem, les habló en pantallas gigantes. El grupo, que encabeza protestas con bloqueos de carreteras desde el 1 de diciembre, exige liberar a los detenidos en un caso de explosivos incautados y revertir la decisión del Gobierno de marzo contra sus actividades armadas. Más de 150 soldados y agentes han resultado heridos en las protestas.",
+  "summary_es": "Hezbolá lleva su pulso con el Gobierno libanés al centro de Beirut con una gran concentración y un discurso de Naim Qasem.",
+  "summary_en": "Hezbollah takes its standoff with Lebanon's government to central Beirut with a mass rally and a speech by Naim Qassem.",
+  "highlight_es": "gran concentración",
+  "highlight_en": "mass rally",
+  "visual_label": "Beirut",
+  "image_prompt": "Wide city square in a Mediterranean capital at midday, large outdoor video screens on scaffolding, parked buses lining the avenues, government buildings and palm trees in the background, hazy light, aerial cinematic view, no identifiable people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Lebanon"
+    ],
+    "marker": {
+      "lat": 33.8965,
+      "lon": 35.5012,
+      "label": "Beirut"
+    },
+    "labels": {
+      "Lebanon": "Líbano"
+    }
+  },
+  "source_urls": [
+    "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+    "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-rally-near-lebanese-pm-s-office"
+  ],
+  "source_names": [
+    "Al-Monitor",
+    "France 24"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Líbano",
+    "#Lebanon",
+    "#Beirut",
+    "#Hezbollah"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T13:55:05Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-car-blast-near-tehran-kills-two",
+  "category": "Security / Geopolitics",
+  "headline": "Vehicle blast west of Tehran kills a tech company expert and his driver",
+  "headline_es": "Una explosión al oeste de Teherán mata a un experto tecnológico y a su chófer",
+  "caption_en": "Two people were killed on Sunday morning when a vehicle exploded in Safadasht, west of Tehran, Iranian news agencies reported. The victims were a senior expert at a private knowledge-based company and his driver, who were not named. Iranian agencies said the blast had a security dimension and described it as an assassination; no one has claimed responsibility.",
+  "caption_es": "Dos personas murieron el domingo por la mañana al explotar un vehículo en Safadasht, al oeste de Teherán, según agencias de noticias iraníes. Las víctimas, cuyos nombres no se dieron a conocer, eran un alto experto de una empresa privada de base tecnológica y su chófer. Agencias iraníes afirmaron que la explosión tuvo una dimensión de seguridad y la calificaron de asesinato; nadie la ha reivindicado.",
+  "summary_es": "Medios iraníes califican de asesinato la explosión que mató a un experto de una empresa tecnológica y a su chófer cerca de Teherán.",
+  "summary_en": "Iranian media call it an assassination: a blast near Tehran killed a tech company expert and his driver.",
+  "highlight_es": "explosión al oeste de Teherán",
+  "highlight_en": "Vehicle blast",
+  "visual_label": "Safadasht",
+  "image_prompt": "Empty suburban road on the outskirts of a large city at morning, low industrial buildings and dry mountains in the distance, a thin column of grey smoke rising far away, overcast muted light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Iran"
+    ],
+    "marker": {
+      "lat": 35.69,
+      "lon": 50.83,
+      "label": "Safadasht"
+    },
+    "labels": {
+      "Iran": "Irán"
+    }
+  },
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/two-killed-in-vehicle-explosion-near-irans-capital-3017164",
+    "https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination"
+  ],
+  "source_names": [
+    "Arab News (Reuters)",
+    "The Times of Israel"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Irán",
+    "#Iran",
+    "#Tehran"
+  ]
+}
