@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T19:54:01Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-houthis-say-saudi-strikes-near-sanaa-kill-seven",
+  "category": "Security / Geopolitics",
+  "headline": "Houthis say Saudi strikes near Yemen's capital Sanaa killed at least seven people",
+  "headline_es": "Los hutíes dicen que ataques saudíes cerca de Saná mataron al menos a siete personas",
+  "caption_en": "Houthi media said Saudi strikes on Saturday hit a gas station north of Sanaa, Yemen's capital, killing at least seven people and wounding at least 20; later Houthi figures put the toll at 10 dead. The Saudi-led coalition did not report strikes on Sanaa. The Houthis and Saudi Arabia have exchanged intensifying attacks since a truce collapsed in July.",
+  "caption_es": "Medios hutíes informaron de que ataques saudíes alcanzaron el sábado una gasolinera al norte de Saná, la capital de Yemen, y mataron al menos a siete personas e hirieron a al menos 20; cifras hutíes posteriores elevaron el balance a 10 muertos. La coalición liderada por Arabia Saudí no informó de ataques sobre Saná. Hutíes y saudíes intercambian ataques cada vez más intensos desde que una tregua colapsó en julio.",
+  "summary_es": "Según los hutíes, ataques saudíes contra una gasolinera al norte de Saná dejaron al menos siete muertos.",
+  "summary_en": "Houthis say Saudi strikes on a gas station north of Sanaa killed at least seven people.",
+  "highlight_es": "ataques saudíes",
+  "highlight_en": "Saudi strikes",
+  "visual_label": "Saná",
+  "image_prompt": "Roadside fuel station on a dusty highway in an arid mountainous landscape at dusk, distant haze over a city on the horizon, empty road, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Yemen",
+      "Saudi Arabia"
+    ],
+    "marker": {
+      "lat": 15.37,
+      "lon": 44.19,
+      "label": "Saná"
+    },
+    "labels": {
+      "Yemen": "Yemen",
+      "Saudi Arabia": "Arabia Saudí"
+    }
+  },
+  "source_urls": [
+    "https://www.dawn.com/news/2052470/houthis-say-saudi-strikes-kill-seven-in-sanaa",
+    "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say"
+  ],
+  "source_names": [
+    "Dawn (AFP)",
+    "Euronews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Yemen",
+    "#Saná",
+    "#ArabiaSaudí"
+  ]
+}

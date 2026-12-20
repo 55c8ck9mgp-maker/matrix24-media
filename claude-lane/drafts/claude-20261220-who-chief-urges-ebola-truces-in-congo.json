@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T19:54:01Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-who-chief-urges-ebola-truces-in-congo",
+  "category": "World",
+  "headline": "WHO chief Tedros visits eastern Congo and urges truces to contain Ebola",
+  "headline_es": "El jefe de la OMS visita el este del Congo y pide treguas para frenar el ébola",
+  "caption_en": "WHO Director-General Tedros Adhanom Ghebreyesus visited Ebola-hit eastern Congo this weekend, calling on armed groups and government forces to pause fighting so health workers can reach patients. More than 13,000 cases have been recorded in the outbreak declared in May, and Tedros has called insecurity the biggest obstacle to ending it.",
+  "caption_es": "El director general de la OMS, Tedros Adhanom Ghebreyesus, visitó este fin de semana el este del Congo, afectado por el ébola, y pidió a los grupos armados y a las fuerzas del Gobierno detener los combates para que el personal sanitario pueda llegar a los pacientes. El brote, declarado en mayo, suma más de 13.000 casos, y Tedros ha señalado la inseguridad como el mayor obstáculo para acabar con él.",
+  "summary_es": "Tedros visitó el este del Congo y pidió pausas en los combates para que los sanitarios contengan un brote de ébola con más de 13.000 casos.",
+  "summary_en": "Tedros toured eastern Congo, urging pauses in fighting so health workers can contain an Ebola outbreak with over 13,000 cases.",
+  "highlight_es": "pide treguas",
+  "highlight_en": "urges truces",
+  "visual_label": "Ébola",
+  "image_prompt": "Field medical tent camp with white tents and a parked white off-road vehicle on a red dirt road, green hills of a tropical forest in the background under a cloudy sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Dem. Rep. Congo"
+    ],
+    "marker": {
+      "lat": 1.56,
+      "lon": 30.25,
+      "label": "Bunia"
+    },
+    "labels": {
+      "Dem. Rep. Congo": "RD del Congo"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+    "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response"
+  ],
+  "source_names": [
+    "Euronews",
+    "PBS NewsHour (AP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ebola",
+    "#Congo",
+    "#OMS"
+  ]
+}

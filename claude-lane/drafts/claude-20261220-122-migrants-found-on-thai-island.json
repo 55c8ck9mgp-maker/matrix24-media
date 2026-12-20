@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T19:54:01Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-122-migrants-found-on-thai-island",
+  "category": "World",
+  "headline": "Thai police find 122 migrants from Bangladesh and Myanmar on a small island off Krabi",
+  "headline_es": "La policía tailandesa halla a 122 migrantes de Bangladés y Myanmar en una isla de Krabi",
+  "caption_en": "Thai border police found 122 migrants from Bangladesh and Myanmar, including Rohingya, on Koh Kam, a small island off southern Thailand's Krabi province, on Saturday and Sunday. The discovery prompted a human trafficking investigation that police say will be widened to other islands; no charges had been filed as of Sunday.",
+  "caption_es": "La policía fronteriza de Tailandia encontró el sábado y el domingo a 122 migrantes de Bangladés y Myanmar, entre ellos rohinyás, en Koh Kam, una pequeña isla frente a la provincia de Krabi, en el sur del país. El hallazgo abrió una investigación por trata de personas que, según la policía, se extenderá a otras islas; hasta el domingo no se habían presentado cargos.",
+  "summary_es": "Tailandia investiga una posible red de trata tras hallar a 122 migrantes de Bangladés y Myanmar en una isla de Krabi.",
+  "summary_en": "Thailand opens a trafficking probe after 122 migrants from Bangladesh and Myanmar were found on an island off Krabi.",
+  "highlight_es": "122 migrantes",
+  "highlight_en": "122 migrants",
+  "visual_label": "Krabi",
+  "image_prompt": "Small uninhabited tropical island with dense jungle and limestone cliffs in the Andaman Sea, a wooden longtail boat anchored near an empty beach, overcast sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Thailand"
+    ],
+    "marker": {
+      "lat": 8.06,
+      "lon": 98.91,
+      "label": "Krabi"
+    },
+    "labels": {
+      "Thailand": "Tailandia"
+    }
+  },
+  "source_urls": [
+    "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
+    "https://www.arabnews.com/world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-3017156"
+  ],
+  "source_names": [
+    "Euronews",
+    "Arab News (AFP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Tailandia",
+    "#Thailand",
+    "#Migración"
+  ]
+}
