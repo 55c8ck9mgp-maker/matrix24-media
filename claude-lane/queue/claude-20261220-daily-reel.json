@@ -1,0 +1,75 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261220-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-20T18:16:00.721Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-20",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-20",
+  "caption_es": "Resumen del día:\n1️⃣ Una explosión al oeste de Teherán mata a un experto tecnológico y a su chófer\n2️⃣ La mayor protesta contra el gobierno de Eisenkot se vuelve violenta en Tel Aviv\n3️⃣ Díaz-Canel advierte de un 'infierno' si Cuba es atacada, pero ofrece diálogo a EE.UU.\n4️⃣ Sube a 19 la cifra de muertos en un naufragio de migrantes frente a Lampedusa",
+  "caption_en": "Today's summary:\n1️⃣ Vehicle blast west of Tehran kills a tech company expert and his driver\n2️⃣ Israel's biggest protest yet against Eisenkot's government turns violent in Tel Aviv\n3️⃣ Cuba's Díaz-Canel warns of 'hell on earth' if attacked, but offers dialogue with US\n4️⃣ Death toll in migrant shipwreck off Italy's Lampedusa rises to 19",
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/two-killed-in-vehicle-explosion-near-irans-capital-3017164",
+    "https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination",
+    "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+    "https://www.dawn.com/news/2052543/twenty-nine-cops-wounded-as-protests-against-new-israeli-govt-turns-violent",
+    "https://www.ynetnews.com/article/r1m3z2ezql",
+    "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+    "https://en.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion",
+    "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island",
+    "https://gulfnews.com/world/europe/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-9-children-1.500789795"
+  ],
+  "source_names": [
+    "Arab News (Reuters)",
+    "The Times of Israel",
+    "Al Jazeera",
+    "Dawn",
+    "Ynetnews",
+    "CiberCuba",
+    "Euronews",
+    "Gulf News (AP)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Irán",
+    "#Iran",
+    "#Tehran",
+    "#Israel",
+    "#TelAviv",
+    "#Protestas",
+    "#Cuba",
+    "#EEUU",
+    "#DíazCanel",
+    "#Trump",
+    "#Lampedusa",
+    "#Mediterráneo"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261220-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261220-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261220-car-blast-near-tehran-kills-two",
+      "claude-20261220-tel-aviv-protest-against-eisenkot-turns-violent",
+      "claude-20261220-cuba-leader-warns-of-hell-on-earth",
+      "claude-20261219-lampedusa-shipwreck-death-toll-rises-to-19"
+    ],
+    "total_seconds": 56
+  },
+  "publish_attempt_id": "6e41270c-6e46-448b-805c-0ba063a664c9",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-20T18:16:44.610Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-20T18:16:44.610Z",
+      "event": "reserved",
+      "publish_attempt_id": "6e41270c-6e46-448b-805c-0ba063a664c9"
+    }
+  ],
+  "reserved_at": "2026-12-20T18:16:44.610Z"
+}
