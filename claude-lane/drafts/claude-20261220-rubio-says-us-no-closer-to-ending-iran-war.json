@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T07:56:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-rubio-says-us-no-closer-to-ending-iran-war",
+  "category": "Security / Geopolitics",
+  "headline": "Rubio says the US is no closer to ending the Iran war; Hormuz oil flows back to 80%",
+  "headline_es": "Rubio dice que EE. UU. no está más cerca de terminar la guerra con Irán",
+  "caption_en": "US Secretary of State Marco Rubio told Fox News that Washington is not any closer to a resolution of the war with Iran. He said oil and energy flows through the Strait of Hormuz have been restored to about 80%, with Iranian oil the only oil not getting out, while natural gas is tougher. Rubio added that President Trump will meet Israel's new prime minister, Gadi Eisenkot, in the coming week.",
+  "caption_es": "El secretario de Estado de EE. UU., Marco Rubio, dijo a Fox News que Washington no está más cerca de resolver la guerra con Irán. Afirmó que los flujos de petróleo y energía por el estrecho de Ormuz se han restablecido en torno al 80 %, y que el único crudo que no sale es el iraní, mientras que el gas natural lo tiene más difícil. Rubio añadió que el presidente Trump se reunirá la próxima semana con el nuevo primer ministro israelí, Gadi Eisenkot.",
+  "summary_es": "Rubio afirma que no hay avances para terminar la guerra con Irán, aunque el 80 % del flujo energético por Ormuz se ha restablecido.",
+  "summary_en": "Rubio says there is no progress toward ending the Iran war, though about 80% of Hormuz energy flows are restored.",
+  "highlight_es": "terminar la guerra con Irán",
+  "highlight_en": "no closer",
+  "visual_label": "Ormuz",
+  "image_prompt": "Oil tankers sailing in a line through a narrow strait between rocky desert coastlines at sunrise, calm water, distant naval vessel on the horizon, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Iran",
+      "Oman"
+    ],
+    "marker": {
+      "lat": 26.57,
+      "lon": 56.25,
+      "label": "Estrecho de Ormuz"
+    },
+    "labels": {
+      "Iran": "Irán",
+      "Oman": "Omán"
+    }
+  },
+  "source_urls": [
+    "https://www.turkiyetoday.com/world/rubio-says-us-no-closer-to-resolving-iran-war-3234888",
+    "https://www.azernews.az/region/269555.html"
+  ],
+  "source_names": [
+    "Türkiye Today",
+    "AzerNews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Iran",
+    "#Ormuz",
+    "#Hormuz",
+    "#EEUU"
+  ]
+}

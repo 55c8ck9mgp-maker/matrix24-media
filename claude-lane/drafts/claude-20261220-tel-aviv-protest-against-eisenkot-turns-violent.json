@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T07:56:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-tel-aviv-protest-against-eisenkot-turns-violent",
+  "category": "World",
+  "headline": "Israel's biggest protest yet against Eisenkot's government turns violent in Tel Aviv",
+  "headline_es": "La mayor protesta contra el gobierno de Eisenkot se vuelve violenta en Tel Aviv",
+  "caption_en": "Thousands of people protested in Tel Aviv on Saturday night against Prime Minister Gadi Eisenkot's new government, in the largest rally since he took office this month. Protesters spilled onto the Ayalon Highway, police used a water cannon, dozens of officers were injured and more than 20 people were arrested. Opposition leader Benjamin Netanyahu addressed the crowd by video and urged supporters to rally again next Saturday.",
+  "caption_es": "Miles de personas protestaron el sábado por la noche en Tel Aviv contra el nuevo gobierno del primer ministro Gadi Eisenkot, en la mayor manifestación desde que asumió el cargo este mes. Los manifestantes invadieron la autopista Ayalon, la policía usó un cañón de agua, decenas de agentes resultaron heridos y más de 20 personas fueron detenidas. El líder opositor Benjamin Netanyahu habló a la multitud por video y pidió volver a protestar el próximo sábado.",
+  "summary_es": "Miles protestan en Tel Aviv contra el gobierno de Eisenkot; decenas de policías heridos y más de 20 detenidos.",
+  "summary_en": "Thousands protest in Tel Aviv against Eisenkot's government; dozens of police hurt and more than 20 arrested.",
+  "highlight_es": "se vuelve violenta",
+  "highlight_en": "turns violent",
+  "visual_label": "Tel Aviv",
+  "image_prompt": "Empty multi-lane city highway at night lit by orange streetlights, a police water cannon truck parked in the distance, scattered debris and smoke haze, modern skyline in the background, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Israel"
+    ],
+    "marker": {
+      "lat": 32.08,
+      "lon": 34.78,
+      "label": "Tel Aviv"
+    },
+    "labels": {
+      "Israel": "Israel"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+    "https://www.dawn.com/news/2052543/twenty-nine-cops-wounded-as-protests-against-new-israeli-govt-turns-violent",
+    "https://www.ynetnews.com/article/r1m3z2ezql"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Dawn",
+    "Ynetnews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Israel",
+    "#TelAviv",
+    "#Protestas"
+  ]
+}

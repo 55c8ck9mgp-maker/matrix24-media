@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T07:56:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-jordan-executes-three-over-church-attack",
+  "category": "World",
+  "headline": "Jordan hangs three men over October's deadly attack on a church funeral in Karak",
+  "headline_es": "Jordania ahorca a tres hombres por el ataque mortal contra una iglesia en Karak",
+  "caption_en": "Jordan executed nine people by hanging early on Sunday at the Swaqa prison for terrorism-related offences, state media reported. Three of them were convicted over the October 23 shooting at a funeral at St George's Greek Orthodox Church in the village of Hmoud, in Karak governorate. The six others were convicted in separate cases, including the 2016 Karak castle attack.",
+  "caption_es": "Jordania ejecutó en la horca a nueve personas en la madrugada del domingo en la prisión de Swaqa por delitos de terrorismo, según medios estatales. Tres de ellas fueron condenadas por el tiroteo del 23 de octubre en un funeral en la iglesia ortodoxa griega de San Jorge, en la aldea de Hmoud, gobernación de Karak. Las otras seis fueron condenadas en casos distintos, entre ellos el ataque de 2016 en el castillo de Karak.",
+  "summary_es": "Jordania ejecuta a nueve condenados por terrorismo, entre ellos tres hombres por el ataque de octubre contra un funeral en una iglesia.",
+  "summary_en": "Jordan executes nine people convicted of terrorism, including three men over October's attack on a church funeral.",
+  "highlight_es": "ahorca a tres hombres",
+  "highlight_en": "hangs three men",
+  "visual_label": "Karak",
+  "image_prompt": "Old stone church with a bell tower on a dry hillside village at dusk, olive trees and a quiet empty road, a distant hilltop castle silhouette, somber muted colors, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Jordan"
+    ],
+    "marker": {
+      "lat": 31.18,
+      "lon": 35.7,
+      "label": "Karak"
+    },
+    "labels": {
+      "Jordan": "Jordania"
+    }
+  },
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/jordan-executes-three-men-over-deadly-church-attack-state-media-says-3017114",
+    "https://www.trtworld.com/article/0c3005d2527a"
+  ],
+  "source_names": [
+    "Arab News",
+    "TRT World"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Jordania",
+    "#Jordan",
+    "#Karak"
+  ]
+}
