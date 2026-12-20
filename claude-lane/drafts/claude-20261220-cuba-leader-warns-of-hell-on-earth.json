@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T01:54:23Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-cuba-leader-warns-of-hell-on-earth",
+  "category": "Colombia / Latin America",
+  "headline": "Cuba's Díaz-Canel warns of 'hell on earth' if attacked, but offers dialogue with US",
+  "headline_es": "Díaz-Canel advierte de un 'infierno' si Cuba es atacada, pero ofrece diálogo a EE.UU.",
+  "caption_en": "Cuban President Miguel Díaz-Canel told the National Assembly on Saturday that any force invading the island would face 'hell on earth', while saying Cuba does not seek confrontation with the United States and remains open to dialogue. He spoke at the closing session of parliament a day after President Trump said something very dramatic would happen in Cuba within two years.",
+  "caption_es": "El presidente cubano, Miguel Díaz-Canel, dijo el sábado ante la Asamblea Nacional que cualquier fuerza que invada la isla encontraría un 'infierno en la tierra', aunque aseguró que Cuba no busca la confrontación con Estados Unidos y sigue abierta al diálogo. Habló en la sesión de clausura del Parlamento, un día después de que el presidente Trump afirmara que algo muy dramático ocurrirá en Cuba en los próximos dos años.",
+  "summary_es": "El mandatario cubano habló ante el Parlamento un día después de que Trump anticipara cambios drásticos en la isla.",
+  "summary_en": "Cuba's leader spoke to parliament a day after Trump predicted dramatic change on the island.",
+  "highlight_es": "infierno",
+  "highlight_en": "hell on earth",
+  "visual_label": "Cuba",
+  "image_prompt": "Havana seafront promenade at dusk with waves breaking over the sea wall, colonial buildings along the coast, a distant naval patrol boat on the horizon, dramatic clouds, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Cuba"
+    ],
+    "marker": {
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "label": "La Habana"
+    },
+    "labels": {
+      "Cuba": "Cuba"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+    "https://en.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "CiberCuba"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Cuba",
+    "#EEUU",
+    "#DíazCanel",
+    "#Trump"
+  ]
+}

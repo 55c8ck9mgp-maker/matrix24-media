@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T01:54:23Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-france-cost-of-living-protests-hundreds-arrested",
+  "category": "World",
+  "headline": "France deploys 70,000 police as hundreds are arrested in cost-of-living protests",
+  "headline_es": "Francia despliega 70.000 policías y cientos de detenidos en protestas por el costo de vida",
+  "caption_en": "French authorities deployed about 70,000 police and security forces on Saturday as cost-of-living protests took place in Paris, Marseille, Lyon and other cities. Hundreds of people were arrested, and an estimated 73,000 joined the demonstrations, including 5,500 in Paris. A march through Paris was banned, but a static rally in the east of the city was allowed. The protests grew out of student demonstrations that began in September.",
+  "caption_es": "Las autoridades francesas desplegaron unos 70.000 policías y agentes de seguridad el sábado durante protestas por el costo de vida en París, Marsella, Lyon y otras ciudades. Cientos de personas fueron detenidas y unas 73.000 se sumaron a las manifestaciones, 5.500 de ellas en París. Se prohibió una marcha por París, aunque se permitió una concentración estática en el este de la ciudad. Las protestas surgieron de manifestaciones estudiantiles iniciadas en septiembre.",
+  "summary_es": "Unas 73.000 personas protestaron en Francia, 5.500 en París, en el último fin de semana de compras antes de Navidad.",
+  "summary_en": "About 73,000 people protested across France, 5,500 in Paris, on the last shopping weekend before Christmas.",
+  "highlight_es": "costo de vida",
+  "highlight_en": "cost-of-living protests",
+  "visual_label": "Francia",
+  "image_prompt": "Empty Parisian boulevard at dusk decorated with Christmas lights, a line of police vans parked along the curb, closed shop fronts, wet cobblestones reflecting the lights, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "France"
+    ],
+    "marker": {
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "label": "París"
+    },
+    "labels": {
+      "France": "Francia"
+    }
+  },
+  "source_urls": [
+    "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/",
+    "https://uk.news.yahoo.com/france-braces-fresh-cost-living-121600845.html"
+  ],
+  "source_names": [
+    "Reuters",
+    "DW"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Francia",
+    "#France",
+    "#París",
+    "#Protestas"
+  ]
+}

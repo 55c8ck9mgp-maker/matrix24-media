@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-20T01:54:23Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261220-houthis-tell-saudi-red-sea-ports-to-evacuate",
+  "category": "Security / Geopolitics",
+  "headline": "Houthis claim strikes on Saudi power stations and tell Red Sea ports to evacuate",
+  "headline_es": "Los hutíes dicen atacar centrales eléctricas saudíes y piden evacuar puertos del mar Rojo",
+  "caption_en": "Yemen's Houthis said they struck three power stations in Saudi Arabia's Jazan region, including al-Madaya, and declared Saudi ports along the Red Sea coast targets, urging workers and shipping firms to leave. Saudi Arabia's energy ministry had said a projectile set a transformer on fire at al-Madaya on Friday, briefly cutting power to a small number of customers. The Saudi-led coalition said it acted against three vessels at the Houthi-held port of Ras Isa.",
+  "caption_es": "Los hutíes de Yemen afirmaron haber atacado tres centrales eléctricas en la región saudí de Jazán, entre ellas la de al-Madaya, y declararon objetivos los puertos saudíes de la costa del mar Rojo, pidiendo a trabajadores y navieras que se retiren. El Ministerio de Energía saudí había informado de que un proyectil incendió un transformador en al-Madaya el viernes y cortó brevemente la luz a pocos clientes. La coalición liderada por Arabia Saudí dijo haber actuado contra tres buques en el puerto hutí de Ras Isa.",
+  "summary_es": "Los hutíes declaran objetivos los puertos saudíes del mar Rojo tras reivindicar ataques contra centrales eléctricas en Jazán.",
+  "summary_en": "The Houthis declare Saudi Red Sea ports targets after claiming strikes on power stations in Jazan.",
+  "highlight_es": "evacuar puertos del mar Rojo",
+  "highlight_en": "Red Sea ports to evacuate",
+  "visual_label": "Mar Rojo",
+  "image_prompt": "Large container port on a calm Red Sea coast at dusk, gantry cranes idle, empty berths, a power substation with transformers in the foreground, faint haze on the horizon, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "marker": {
+      "lat": 16.89,
+      "lon": 42.55,
+      "label": "Jazán"
+    },
+    "labels": {
+      "Saudi Arabia": "Arabia Saudí",
+      "Yemen": "Yemen"
+    }
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+    "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "The Defense Post"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Yemen",
+    "#ArabiaSaudí",
+    "#MarRojo",
+    "#RedSea"
+  ]
+}
