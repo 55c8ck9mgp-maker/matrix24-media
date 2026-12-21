@@ -90,7 +90,7 @@ test('kill switch: live without enabled does nothing', async () => {
 test('dry-run never writes or calls Instagram', async () => {
   const store = fakeStore(); const ig = fakeIg();
   const r = await run({ mode: 'dry-run', store, ig });
-  assert.equal(r.outcome, 'would_publish'); assert.match(r.caption, /🇪🇸 Resumen del día/);
+  assert.equal(r.outcome, 'would_publish'); assert.match(r.caption, /🇪🇸 🔴 /); assert.match(r.caption, /Resumen del día:/); assert.match(r.caption, /@matrix24global/);
   assert.deepEqual(ig.calls, []); assert.equal(store.writes.length, 0);
 });
 
@@ -176,14 +176,41 @@ test('invalid record (e.g. one source) fails before any write or call', async ()
   assert.deepEqual(ig.calls, []); assert.equal(store.writes.length, 0);
 });
 
-test('Facebook mirror skips Reel records (it posts photos only)', async () => {
+// Since 2026-12-21 (Justen) the daily Reel is mirrored to the Page as a video,
+// once, from the same MP4; before that the photo-only mirror skipped Reels.
+const publishedReel = (patch = {}) => {
   const at = NOW - 10 * 60 * 1000;
-  const reel = { ...draft(), status: 'published', publish_attempt_id: 'att-1', ig_media_id: '999', reserved_at: new Date(at - 60000).toISOString(),
-    history: [{ at: new Date(at - 60000).toISOString(), event: 'reserved' }, { at: new Date(at).toISOString(), event: 'published', ig_media_id: '999' }] };
+  return { ...draft(), status: 'published', publish_attempt_id: 'att-1', ig_media_id: '999', reserved_at: new Date(at - 60000).toISOString(),
+    history: [{ at: new Date(at - 60000).toISOString(), event: 'reserved' }, { at: new Date(at).toISOString(), event: 'published', ig_media_id: '999' }], ...patch };
+};
+const fakeFb = () => ({ calls: [], async pageAccess() { this.calls.push('access'); return { ok: true }; },
+  async postPhoto() { this.calls.push('photo'); return { outcome: 'published', post_id: '1_2', photo_id: '2' }; },
+  async postVideo(a) { this.calls.push(['video', a.url]); return { outcome: 'published', post_id: '77', photo_id: '77' }; } });
+
+test('Facebook mirror posts a Reel once, as a Page video from the Reel MP4', async () => {
+  const reel = publishedReel();
   const store = fakeStore([reel]);
-  const fb = { calls: [], async pageAccess() { this.calls.push('access'); return { ok: true }; }, async postPhoto() { this.calls.push('post'); return { outcome: 'published', post_id: '1_2' }; } };
-  const r = await runFacebook({ mode: 'live', enabled: true, store, fb, now: NOW, clock: () => NOW });
-  assert.equal(r.outcome, 'no_candidate'); assert.ok(!fb.calls.includes('post'));
+  const fb = fakeFb();
+  const r = await runFacebook({ mode: 'live', enabled: true, store, fb, now: NOW, clock: () => NOW, newAttemptId: () => 'fb-1' });
+  assert.equal(r.outcome, 'facebook_published');
+  assert.deepEqual(fb.calls.filter(c => c !== 'access'), [['video', reel.video_url]], 'exactly one video call, no photo call');
+  const saved = store.state.get(reel.content_id).record;
+  assert.equal(saved.facebook.status, 'published'); assert.equal(saved.facebook.video_id, '77'); assert.equal(saved.facebook.photo_id, undefined);
+  assert.equal(saved.status, 'published', 'Instagram status untouched');
+  // The claim was durable before the call (two writes: reserve, then result), all schema-valid.
+  assert.equal(store.writes.length, 2); assert.match(store.writes[0].message, /facebook reserve/);
+  for (const w of store.writes) assert.deepEqual(w.errors, []);
+  // A second run never posts again.
+  const again = await runFacebook({ mode: 'live', enabled: true, store: fakeStore([saved]), fb: fakeFb(), now: NOW + 20 * 60 * 1000, clock: () => NOW });
+  assert.equal(again.outcome, 'no_candidate');
+});
+
+test('Facebook mirror skips a Reel without an https MP4, and dry runs name the video', async () => {
+  const fb = fakeFb();
+  const r = await runFacebook({ mode: 'live', enabled: true, store: fakeStore([publishedReel({ video_url: 'http://x/y.mp4' })]), fb, now: NOW, clock: () => NOW });
+  assert.equal(r.outcome, 'no_candidate'); assert.equal(fb.calls.filter(c => c !== 'access').length, 0);
+  const dry = await runFacebook({ mode: 'dry-run', store: fakeStore([publishedReel()]), fb: fakeFb(), now: NOW, clock: () => NOW });
+  assert.equal(dry.outcome, 'would_post'); assert.equal(dry.kind, 'video'); assert.match(dry.media_url, /\.mp4$/);
 });
 
 test('legacy daily-Reel record (2026-11-11, pre-hardening) is accepted only by id and exact shape', async () => {
@@ -202,4 +229,21 @@ test('legacy daily-Reel record (2026-11-11, pre-hardening) is accepted only by i
   const fb = { calls: [], async pageAccess() { return { ok: true }; }, async postPhoto() { this.calls.push('post'); return {}; } };
   const r = await runFacebook({ mode: 'live', enabled: true, store: fakeStore([legacy]), fb, now: NOW, clock: () => NOW });
   assert.equal(r.outcome, 'no_candidate');
+});
+
+test('preflight: stops outside the publication window (late slot after midnight UTC)', async () => {
+  const { PUBLISH_WINDOW_START_UTC } = await import('../scripts/claude-lane/daily-reel-publish.mjs');
+  const late = Date.parse('2026-12-21T00:41:00Z');
+  assert.equal(preflight([], { contentId: 'claude-20261221-daily-reel', now: late }).outcome, 'outside_window');
+  const open = Date.parse(`2026-12-21T${String(PUBLISH_WINDOW_START_UTC).padStart(2, '0')}:00:00Z`);
+  assert.equal(preflight([], { contentId: 'claude-20261221-daily-reel', now: open }).proceed, true);
+});
+
+test('mirrorable: images and carousels unchanged, Reels need an https MP4', async () => {
+  const { mirrorable } = await import('../scripts/claude-lane/facebook.mjs');
+  assert.equal(mirrorable({}), true);
+  assert.equal(mirrorable({ media_format: 'image' }), true);
+  assert.equal(mirrorable({ media_format: 'carousel' }), true);
+  assert.equal(mirrorable({ media_format: 'reel', video_url: 'https://x/y.mp4' }), true);
+  assert.equal(mirrorable({ media_format: 'reel' }), false);
 });

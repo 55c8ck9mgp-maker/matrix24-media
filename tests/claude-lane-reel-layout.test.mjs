@@ -79,3 +79,39 @@ test('buildSegmentArgs: Ken Burns zoom is small enough not to crop the logo', ()
   assert.equal(r.ok, true);
   assert.ok(r.args.join(' ').includes(`z='1+${KEN_BURNS_ZOOM}*on/`));
 });
+
+// ── Spanish narration (Justen, 2026-12-21) ───────────────────────────────────
+import { spokenTextEs } from '../scripts/claude-lane/daily-reel-video.mjs';
+import { generateEsTTSWithTiming, ES_VOICE_EDGE } from '../scripts/claude-lane/reel-tts.mjs';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+test('spokenTextEs: headline then summary, one final period', () => {
+  assert.equal(spokenTextEs({ headline_es: 'Sismo en Chile', summary_es: 'No hay víctimas.' }), 'Sismo en Chile. No hay víctimas.');
+  assert.equal(spokenTextEs({ headline_es: 'Solo título' }), 'Solo título.');
+  assert.equal(spokenTextEs({}), '');
+});
+
+test('generateEsTTSWithTiming: uses the Spanish voice', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'tts-es-'));
+  const out = join(dir, 'v.mp3'); const timing = join(dir, 't.json');
+  const scripts = [];
+  const exec = (cmd, args) => { scripts.push(args.join(' ')); writeFileSync(out, 'x'); writeFileSync(timing, '[]'); };
+  const r = await generateEsTTSWithTiming({ text: 'Hola mundo.', outPath: out, timingPath: timing }, { exec });
+  assert.equal(r.file, out);
+  assert.ok(scripts[0].includes(ES_VOICE_EDGE), 'edge-tts called with the Spanish voice');
+  assert.ok(!scripts[0].includes('en-US'), 'not the English voice');
+});
+
+test('buildSubtitleFilters: timed chunks follow the spoken words in order', () => {
+  const text = 'Uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis';
+  const words = text.split(' ').map((w, i) => ({ text: w, offset: i * 5_000_000, duration: 4_000_000 }));
+  const f = buildSubtitleFilters({ esText: text, wordTimings: words, fontPath: '/f.ttf', totalSec: 10 });
+  assert.ok(f.length >= 2);
+  const starts = f.map(x => +x.match(/between\(t,([\d.]+),/)[1]);
+  for (let i = 1; i < starts.length; i++) assert.ok(starts[i] > starts[i - 1], `chunk ${i} starts after chunk ${i - 1}`);
+  // The second chunk starts at the word it begins with (word index = words in chunk 1).
+  const firstChunkWords = f[0].match(/text='([^']*)'/)[1].split(' ').length;
+  assert.equal(starts[1], +(firstChunkWords * 0.5).toFixed(3));
+});

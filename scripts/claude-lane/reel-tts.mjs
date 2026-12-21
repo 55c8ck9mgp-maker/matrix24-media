@@ -111,7 +111,7 @@ export async function generateBilingualTTS(
  *               Empty array when timing is unavailable (fallback paths).
  */
 export async function generateEnTTSWithTiming(
-  { text, voice = EN_VOICE_EDGE, outPath, timingPath },
+  { text, voice = EN_VOICE_EDGE, outPath, timingPath, rate = '-10%', espeakLang = EN_VOICE_SPEAK },
   { exec = execFileSync } = {},
 ) {
   if (!text || !String(text).trim()) return null;
@@ -122,7 +122,7 @@ export async function generateEnTTSWithTiming(
     'import asyncio, edge_tts, json',
     'async def _():',
     '    timings = []',
-    `    c = edge_tts.Communicate(${JSON.stringify(String(text))}, ${JSON.stringify(voice)}, rate="-10%")`,
+    `    c = edge_tts.Communicate(${JSON.stringify(String(text))}, ${JSON.stringify(voice)}, rate=${JSON.stringify(rate)})`,
     `    with open(${JSON.stringify(outPath)}, "wb") as f:`,
     '        async for chunk in c.stream():',
     '            if chunk["type"] == "audio":',
@@ -149,12 +149,21 @@ export async function generateEnTTSWithTiming(
   }
 
   // ── Fallback 1: non-streaming save() (no timing) ───────────────────────────
-  if (tryEdgeTTS(String(text), voice, outPath, { exec, rate: '-10%' }))
+  if (tryEdgeTTS(String(text), voice, outPath, { exec, rate }))
     return { file: outPath, wordTimings: [] };
 
   // ── Fallback 2: espeak (robotic but offline) ───────────────────────────────
-  if (tryEspeak(String(text), EN_VOICE_SPEAK, outPath, { exec }))
+  if (tryEspeak(String(text), espeakLang, outPath, { exec }))
     return { file: outPath, wordTimings: [] };
 
   return null;
+}
+
+/**
+ * Spanish narration with word timing (Justen, 2026-12-21: the audience reads
+ * Spanish first, so the daily Reel is narrated in Spanish). Same engine and
+ * fallbacks as generateEnTTSWithTiming, with the Spanish voice.
+ */
+export function generateEsTTSWithTiming({ text, outPath, timingPath }, opts = {}) {
+  return generateEnTTSWithTiming({ text, voice: ES_VOICE_EDGE, outPath, timingPath, rate: '-5%', espeakLang: ES_VOICE_SPEAK }, opts);
 }

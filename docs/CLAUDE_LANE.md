@@ -292,6 +292,25 @@ Ken Burns zoom is 3% instead of 8% (it cropped the logo); the nav leaves room
 for the 1/N badge and the footer source line is ellipsized. Rollback: revert
 the PR; no records or published posts change.
 
+### Owner decisions of 2026-12-21 (Justen; implemented by Claude)
+- **Facebook mirrors the daily Reel** as a Page video (`POST /{page}/videos`
+  with the Reel MP4 as `file_url`), once, with the same claim model as photos:
+  `facebook.status = publishing` committed first, one call, never retried;
+  the record gets `facebook.video_id`. The Facebook workflow also runs right
+  after each daily Reel run so the 1-hour window is met. Images and
+  carousels are mirrored as before (photo of `image_url`). Rollback: set `CLAUDE_LANE_FB_ENABLED` to `false`, or revert.
+- **Spanish narration**: the daily Reel is narrated with `es-MX-DaliaNeural`
+  (headline + summary in Spanish); the burned-in subtitles show the same
+  spoken text, each chunk timed from its own words.
+- **Caption hook**: `caption_es`/`caption_en` start with the lead story
+  (`🔴 <titular> + N noticias más 👇`), then the numbered list; the Spanish
+  caption ends with a follow/comment call to action.
+- **Publication window**: the daily Reel preflight stops before 13:00 UTC, so
+  a slot GitHub delays past midnight no longer publishes the next day's Reel
+  at night.
+- **Growth report**: manual runs take `window_days` (7-120) and the report
+  adds a per-month table.
+
 ## Recovery: discarding a `publish_unknown` (owner only, added 2026-10-08)
 
 A `publish_unknown` record blocks the whole lane until it is resolved. The

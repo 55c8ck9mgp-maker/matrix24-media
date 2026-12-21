@@ -14,8 +14,10 @@ on:
   # so stories fell outside the 1-hour window. Also run right after each
   # Instagram pipeline run on main (watchdog fix 2026-10-16); same gate, same
   # once-only facebook claim, same concurrency group.
+  # The daily Reel is mirrored as a Page video (Justen, 2026-12-21), so also
+  # run right after each daily Reel run.
   workflow_run:
-    workflows: ['Claude Lane Pipeline']
+    workflows: ['Claude Lane Pipeline', 'Claude Lane — Daily News Reel']
     types: [completed]
     branches: [main]
   workflow_dispatch:

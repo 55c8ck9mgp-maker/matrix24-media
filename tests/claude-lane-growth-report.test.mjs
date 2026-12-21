@@ -44,3 +44,23 @@ test('markdown states it changes nothing and never includes a token-like string'
   assert.match(md, /Followers: 59/);
   assert.equal(/Bearer|EAA|IGQ/.test(md), false);
 });
+
+import { byMonth, windowFromEnv, WINDOW_DAYS, MAX_WINDOW_DAYS } from '../scripts/claude-lane/growth-report.mjs';
+
+test('windowFromEnv: default, clamp and minimum', () => {
+  assert.equal(windowFromEnv(undefined), WINDOW_DAYS);
+  assert.equal(windowFromEnv(''), WINDOW_DAYS);
+  assert.equal(windowFromEnv('3'), WINDOW_DAYS);
+  assert.equal(windowFromEnv('90'), 90);
+  assert.equal(windowFromEnv('999'), MAX_WINDOW_DAYS);
+});
+
+test('byMonth: groups by UTC month with averages, oldest first', () => {
+  const rows = byMonth([
+    { timestamp: '2026-11-02T00:00:00+0000', media_type: 'VIDEO', reach: 10, like_count: 2 },
+    { timestamp: '2026-10-05T00:00:00+0000', media_type: 'IMAGE', reach: 40, like_count: 4 },
+    { timestamp: '2026-11-20T00:00:00+0000', media_type: 'VIDEO', reach: 30, like_count: null },
+  ]);
+  assert.deepEqual(rows.map(r => [r.month, r.posts, r.avg_reach, r.avg_likes, r.types]),
+    [['2026-10', 1, 40, 4, 'IMAGE'], ['2026-11', 2, 20, 1, 'VIDEO']]);
+});

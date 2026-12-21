@@ -18,7 +18,7 @@ import { readBranchDrafts }                  from './run-lane.mjs';
 import { renderReelCard }                    from '../../claude-lane/render/render-card.mjs';
 import { generateImage }                     from '../../claude-lane/render/ai-image.mjs';
 import { selectTopStories }                  from './story-ranker.mjs';
-import { generateEnTTSWithTiming }           from './reel-tts.mjs';
+import { generateEsTTSWithTiming }           from './reel-tts.mjs';
 import {
   buildSegmentArgs,
   buildConcatArgs,
@@ -27,6 +27,7 @@ import {
   buildDailyReelCaption,
   measureAudioDuration,
   buildSubtitleFilters,
+  spokenTextEs,
   FONT_PATH,
   DAILY_MAX_SECONDS,
   STORY_DURATION_SEC,
@@ -101,9 +102,10 @@ async function main() {
   const usedCards   = validIndices.map(i => cardPaths[i]);
   log('cards-ready', { count: usedCards.length });
 
-  // ── 3. Generate English TTS with word-boundary timing ─────────────────────
-  // Uses en-US-GuyNeural at -10% rate (news anchor style).
-  // Captures WordBoundary events for synced Spanish subtitle overlays.
+  // ── 3. Generate Spanish TTS with word-boundary timing ─────────────────────
+  // Uses es-MX-DaliaNeural (Justen, 2026-12-21: narrate in Spanish, the
+  // account's first language). The subtitles show the same spoken text, timed
+  // from the WordBoundary events.
   const ttsResults = [];
   const ttsTmpDir = path.join(TMP, 'tts');
   fs.mkdirSync(ttsTmpDir, { recursive: true });
@@ -111,18 +113,17 @@ async function main() {
   for (let i = 0; i < usedStories.length; i++) {
     const s = usedStories[i];
     log('tts', { story: i + 1 });
-    const textEn = [s?.headline_en || s?.headline || '', s?.summary_en || '']
-      .filter(Boolean).map(x => x.trim()).join('. ').replace(/\.{2,}/g, '.');
-    if (!textEn) {
+    const textEs = spokenTextEs(s);
+    if (!textEs) {
       ttsResults.push(null);
       continue;
     }
     const storyTmp = path.join(ttsTmpDir, `s${i}`);
     fs.mkdirSync(storyTmp, { recursive: true });
     try {
-      const r = await generateEnTTSWithTiming({
-        text:        textEn,
-        outPath:     path.join(storyTmp, 'voice-en.mp3'),
+      const r = await generateEsTTSWithTiming({
+        text:        textEs,
+        outPath:     path.join(storyTmp, 'voice-es.mp3'),
         timingPath:  path.join(storyTmp, 'timing.json'),
       });
       ttsResults.push(r);
@@ -164,10 +165,10 @@ async function main() {
   for (let i = 0; i < usedStories.length; i++) {
     const segPath = path.join(TMP, `seg-${i}.mp4`);
 
-    // Build timed Spanish subtitle filters (synced to English speech rhythm).
+    // Timed Spanish subtitles: the spoken text, synced to the Spanish speech.
     const wordTimings = ttsResults[i]?.wordTimings || null;
     const subtitleFilters = buildSubtitleFilters({
-      esText:      usedStories[i]?.headline_es || usedStories[i]?.headline_en || '',
+      esText:      spokenTextEs(usedStories[i]) || usedStories[i]?.headline_en || '',
       wordTimings,
       fontPath:    FONT_PATH,
       totalSec:    finalDurations[i],

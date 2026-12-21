@@ -35,6 +35,17 @@ function assertWritable(prev, rec) {
   if (!t.ok) throw new Error(`INVALID_LANE_TRANSITION:${rec.content_id}:${t.error}`);
 }
 
+export const CTA_ES = '👉 Sigue a @matrix24global: el mundo en 1 minuto, cada día. ¿Qué noticia te preocupa más? Coméntalo 👇';
+
+// "🔴 <lead headline> + N noticias más 👇"; empty when there is no story.
+export function hookLine(used, pick, lang) {
+  const lead = used[0] ? (pick(used[0]) || headEn(used[0]) || headEs(used[0])) : '';
+  if (!lead) return '';
+  const more = used.length - 1;
+  if (more < 1) return `🔴 ${lead}`;
+  return lang === 'es' ? `🔴 ${lead} + ${more} noticias más 👇` : `🔴 ${lead} + ${more} more stories 👇`;
+}
+
 // Builds a schema-valid lane record (status draft) for the day's Reel from the
 // stories actually used in the video. Sources are the union of the stories'
 // sources, so the record carries the same attribution as the single posts.
@@ -58,8 +69,10 @@ export function buildDailyReelRecord({ contentId, createdAt, stories, videoUrl, 
     category: 'Daily summary',
     headline: `MATRIX 24 daily news summary — ${day}`,
     headline_es: `Resumen diario de noticias MATRIX 24 — ${day}`,
-    caption_es: `Resumen del día:\n${used.map((s, i) => line(s, i, headEs)).join('\n')}`,
-    caption_en: `Today's summary:\n${used.map((s, i) => line(s, i, headEn)).join('\n')}`,
+    // First line = the lead story, so the feed preview shows news, not a label
+    // (Justen, 2026-12-21). The numbered list and the follow CTA come after.
+    caption_es: [hookLine(used, headEs, 'es'), `Resumen del día:\n${used.map((s, i) => line(s, i, headEs)).join('\n')}`, CTA_ES].filter(Boolean).join('\n\n'),
+    caption_en: [hookLine(used, headEn, 'en'), `Today's summary:\n${used.map((s, i) => line(s, i, headEn)).join('\n')}`].filter(Boolean).join('\n\n'),
     source_urls: urls,
     source_names: names,
     hashtags: tags.slice(0, 15),
@@ -74,8 +87,16 @@ export function buildDailyReelRecord({ contentId, createdAt, stories, videoUrl, 
   };
 }
 
+// Publication window (UTC hours, start inclusive). GitHub often delays the
+// scheduled slots by hours; the 21:37 slot of 2026-12-20 ran at 00:41 UTC and
+// published the 2026-12-21 Reel at night, using up that day. Outside the window
+// the run stops before rendering; the day's later slots publish instead.
+export const PUBLISH_WINDOW_START_UTC = 13;
+
 // Read-only gate used before the (slow) render and again before publishing.
 export function preflight(entries, { contentId, now = Date.now() }) {
+  const hour = new Date(now).getUTCHours();
+  if (hour < PUBLISH_WINDOW_START_UTC) return { proceed: false, outcome: 'outside_window', window_start_utc: PUBLISH_WINDOW_START_UTC };
   const unresolved = entries.filter(e => ['publishing', 'publish_unknown'].includes(e.record.status));
   if (unresolved.length) return { proceed: false, outcome: 'unresolved_attempt', ids: unresolved.map(e => e.record.content_id) };
   const existing = entries.find(e => e.record.content_id === contentId);

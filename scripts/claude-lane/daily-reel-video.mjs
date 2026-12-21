@@ -358,6 +358,16 @@ function splitSubtitlePhrases(text) {
 }
 
 /**
+ * The Spanish text narrated for one story: headline, then summary.
+ * @param {object} s story/draft
+ * @returns {string}
+ */
+export function spokenTextEs(s) {
+  const clean = x => String(x || '').trim().replace(/[.\s]+$/, '');
+  return [clean(s?.headline_es), clean(s?.summary_es)].filter(Boolean).join('. ').concat(s?.headline_es || s?.summary_es ? '.' : '');
+}
+
+/**
  * Break a phrase into chunks of at most maxChars, on word boundaries, so each
  * drawtext line fits the frame. A single word longer than maxChars stays whole.
  * @param {string} phrase
@@ -419,15 +429,19 @@ export function buildSubtitleFilters({ esText, wordTimings, fontPath, totalSec }
     });
   }
 
-  // Timing available: map phrases proportionally to English word-boundary timeline.
-  const lastWt   = wordTimings[wordTimings.length - 1];
-  const speechEnd = Math.min((lastWt.offset + lastWt.duration) / 10_000_000, totalSec);
-  void speechEnd; // used only for reference
-  const perPhrase = Math.max(1, wordTimings.length / phrases.length);
+  // Timing available: each chunk gets the spoken words it contains. Chunks are
+  // the narrated text itself, so cumulative word counts index the word
+  // boundaries; the scale absorbs small count differences (punctuation, etc.).
+  const counts = phrases.map(p => Math.max(1, p.split(/\s+/).filter(Boolean).length));
+  const totalWords = counts.reduce((a, b) => a + b, 0);
+  const scale = wordTimings.length / totalWords;
+  let acc = 0;
+  const bounds = counts.map(c => { const from = acc; acc += c; return [from, acc]; });
 
   return phrases.map((phrase, i) => {
-    const wStart = Math.min(Math.floor(i * perPhrase), wordTimings.length - 1);
-    const wEnd   = Math.min(Math.floor((i + 1) * perPhrase) - 1, wordTimings.length - 1);
+    const [from, to] = bounds[i];
+    const wStart = Math.min(Math.floor(from * scale), wordTimings.length - 1);
+    const wEnd   = Math.max(wStart, Math.min(Math.ceil(to * scale) - 1, wordTimings.length - 1));
     const rawStart = wordTimings[wStart].offset / 10_000_000;
     const wtEnd    = wordTimings[wEnd];
     const rawEnd   = Math.min((wtEnd.offset + wtEnd.duration) / 10_000_000, totalSec - 0.05);

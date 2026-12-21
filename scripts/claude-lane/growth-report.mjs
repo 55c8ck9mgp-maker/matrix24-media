@@ -9,6 +9,30 @@ export const GRAPH = 'https://graph.instagram.com/v23.0';
 export const DEFAULT_IG_USER_ID = '17841423605720355'; // @matrix24global (not a secret)
 export const WINDOW_DAYS = 30;
 export const MAX_MEDIA = 100;
+// Optional longer look-back for a manual run (workflow input window_days).
+export const MAX_WINDOW_DAYS = 120;
+export const MAX_MEDIA_LONG = 400;
+export function windowFromEnv(v) {
+  const n = Number.parseInt(String(v ?? ''), 10);
+  return Number.isInteger(n) && n >= 7 ? Math.min(n, MAX_WINDOW_DAYS) : WINDOW_DAYS;
+}
+
+// Per calendar month (UTC): posts and averages, oldest first. Lets the owner
+// compare the image period (Oct) with the daily-Reel period (Nov-Dec).
+export function byMonth(items) {
+  const num = v => (Number.isFinite(v) ? v : 0);
+  const m = {};
+  for (const i of items) {
+    const k = String(i?.timestamp || '').slice(0, 7);
+    if (!/^\d{4}-\d{2}$/.test(k)) continue;
+    (m[k] ??= []).push(i);
+  }
+  return Object.keys(m).sort().map(k => {
+    const l = m[k]; const a = f => Math.round(l.reduce((s, x) => s + num(f(x)), 0) / l.length * 10) / 10;
+    return { month: k, posts: l.length, avg_reach: a(x => x.reach), avg_likes: a(x => x.like_count), avg_comments: a(x => x.comments_count),
+      avg_saved: a(x => x.saved), avg_shares: a(x => x.shares), types: [...new Set(l.map(x => x.media_type))].join('/') };
+  });
+}
 
 // Pure: turns raw media rows + per-media insights into a summary object.
 // `items` = [{ id, timestamp, media_type, permalink, like_count, comments_count,
@@ -69,6 +93,9 @@ export function toMarkdown(s, { followers = null, generatedAt = new Date().toISO
     `## Top 5 by reach`,
     ...s.top.map(t => `- ${t.timestamp} ${t.media_type}: reach ${t.reach}, saves ${t.saved}, shares ${t.shares}${t.permalink ? ` — ${t.permalink}` : ''}`),
     ``,
+    ...(s.by_month?.length ? [``, `## By month`, `| Month | Posts | Types | Reach | Likes | Comments | Saves | Shares |`, `|---|---|---|---|---|---|---|---|`,
+      ...s.by_month.map(m => `| ${m.month} | ${m.posts} | ${m.types} | ${m.avg_reach} | ${m.avg_likes} | ${m.avg_comments} | ${m.avg_saved} | ${m.avg_shares} |`)] : []),
+    ``,
     `This report changes nothing. Decisions on volume, format or language stay with the owner.`,
   ];
   return lines.join('\n');
@@ -96,16 +123,28 @@ async function main() {
   const userId = process.env.CLAUDE_LANE_IG_USER_ID || DEFAULT_IG_USER_ID;
 
   const profile = await getJson(`${GRAPH}/${userId}?fields=followers_count`, token);
-  const list = await getJson(`${GRAPH}/${userId}/media?fields=id,timestamp,media_type,permalink,like_count,comments_count&limit=${MAX_MEDIA}`, token);
+  const windowDays = windowFromEnv(process.env.GROWTH_WINDOW_DAYS);
+  const maxMedia = windowDays > WINDOW_DAYS ? MAX_MEDIA_LONG : MAX_MEDIA;
+  const cutoff = Date.now() - windowDays * 86400_000;
+  // Page through the media list (newest first) until the window or the cap.
+  const media = [];
+  let url = `${GRAPH}/${userId}/media?fields=id,timestamp,media_type,permalink,like_count,comments_count&limit=100`;
+  while (url && media.length < maxMedia) {
+    const page = await getJson(url, token);
+    const rows = page.data ?? [];
+    media.push(...rows);
+    if (!rows.length || Date.parse(rows.at(-1).timestamp) < cutoff) break;
+    url = page.paging?.next && page.paging.next.startsWith('https://graph.instagram.com/') ? page.paging.next : null;
+  }
   const items = [];
-  for (const m of (list.data ?? []).slice(0, MAX_MEDIA)) {
+  for (const m of media.filter(x => Date.parse(x.timestamp) >= cutoff).slice(0, maxMedia)) {
     let ins = { reach: null, saved: null, shares: null };
     try {
       ins = parseInsights(await getJson(`${GRAPH}/${m.id}/insights?metric=reach,saved,shares`, token));
     } catch { /* leave null: one post's insights never fail the report */ }
     items.push({ ...m, ...ins });
   }
-  const s = summarize(items);
+  const s = { ...summarize(items, { windowDays }), by_month: byMonth(items) };
   const md = toMarkdown(s, { followers: profile.followers_count ?? null });
   const summaryPath = process.env.GITHUB_STEP_SUMMARY;
   if (summaryPath) {
