@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261221-egyptian-singer-mohamed-mounir-dies",
+  "status": "draft",
+  "created_at": "2026-12-21T19:54:23Z",
+  "category": "World",
+  "headline": "Egyptian singer Mohamed Mounir, known to fans as 'the King', dies aged 72",
+  "headline_es": "Muere a los 72 años el cantante egipcio Mohamed Mounir, conocido por sus fans como 'el Rey'",
+  "caption_en": "Egypt's culture ministry announced on Monday the death of singer Mohamed Mounir at 72. Born in 1954 in a Nubian village near Aswan, he blended Nubian melodies with rock, jazz and reggae across more than four decades, releasing over 20 albums and acting in more than a dozen films. Acting Culture Minister Abdel Aziz Konsowa called his death a major loss.",
+  "caption_es": "El Ministerio de Cultura de Egipto anunció el lunes la muerte del cantante Mohamed Mounir a los 72 años. Nacido en 1954 en una aldea nubia cerca de Asuán, mezcló melodías nubias con rock, jazz y reggae durante más de cuatro décadas, publicó más de 20 álbumes y actuó en más de una docena de películas. El ministro interino de Cultura, Abdel Aziz Konsowa, calificó su muerte de gran pérdida.",
+  "source_urls": [
+    "https://www.arabnews.com/lifestyle/renowned-egyptian-singer-mohamed-mounir-dies-at-72-3017267",
+    "https://www.khaleejtimes.com/world/mena/egyptian-singer-mohamed-mounir-dies-aged-72"
+  ],
+  "source_names": ["Arab News (AP)", "Khaleej Times (AFP)"],
+  "hashtags": ["#MATRIX24", "#Egipto", "#MohamedMounir", "#Musica"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Su familia se mudó a El Cairo después de que el lago Nasser, creado por la presa de Asuán, inundara su aldea nubia. Grabó su primer disco en 1977.",
+  "summary_en": "His family moved to Cairo after Lake Nasser, created by the Aswan High Dam, flooded their Nubian village. He released his first album in 1977.",
+  "highlight_es": "Mohamed Mounir",
+  "highlight_en": "Mohamed Mounir",
+  "visual_label": "Nubia",
+  "image_prompt": "Empty concert stage with a single microphone stand under a warm spotlight, an oud resting on a chair, soft haze, Nile river at dusk visible through an open backdrop, wide cinematic view, no people",
+  "map": {
+    "focus": ["Egypt"],
+    "marker": {"lat": 24.089, "lon": 32.899, "label": "Asuán"},
+    "labels": {"Egypt": "Egipto"}
+  }
+}

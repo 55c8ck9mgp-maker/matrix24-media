@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261221-houthi-strike-on-jazan-port-kills-worker",
+  "status": "draft",
+  "created_at": "2026-12-21T19:54:23Z",
+  "category": "Security / Geopolitics",
+  "headline": "Projectile strike on Saudi Arabia's Jazan port kills a Filipino worker; coalition blames Houthis",
+  "headline_es": "Un ataque contra el puerto saudí de Yazán mata a un trabajador filipino; la coalición culpa a los hutíes",
+  "caption_en": "Saudi Arabia said a projectile hit a marine berth at the Jazan City port for Primary and Downstream Industries, killing a Filipino worker and injuring two others. The energy ministry said a limited fire was quickly controlled without affecting operations. Coalition spokesman Turki al-Malki blamed Yemen's Houthis and warned that attacks on civilian sites would be answered.",
+  "caption_es": "Arabia Saudí informó que un proyectil impactó en un muelle del puerto industrial de la ciudad de Yazán, matando a un trabajador filipino e hiriendo a otros dos. El Ministerio de Energía dijo que un incendio limitado se controló rápidamente sin afectar a las operaciones. El portavoz de la coalición, Turki al Malki, culpó a los hutíes de Yemen y advirtió que los ataques contra instalaciones civiles tendrán respuesta.",
+  "source_urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
+    "https://thedefensepost.com/2026/12/21/saudi-arabia-jazan-port-strike/"
+  ],
+  "source_names": ["The National", "The Defense Post"],
+  "hashtags": ["#MATRIX24", "#ArabiaSaudi", "#Yemen", "#MarRojo"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El proyectil alcanzó un muelle del puerto industrial de Yazán, junto al mar Rojo. La coalición liderada por Arabia Saudí atribuye el ataque a los hutíes y promete una respuesta.",
+  "summary_en": "The projectile hit a pier at Jazan's industrial port on the Red Sea. The Saudi-led coalition blames the Houthis and vows a response.",
+  "highlight_es": "puerto saudí de Yazán",
+  "highlight_en": "Jazan port",
+  "visual_label": "Yazán",
+  "image_prompt": "Industrial seaport pier on a calm Red Sea coast at dusk, storage tanks and loading arms, a thin column of grey smoke far in the distance, wide cinematic view, no people",
+  "map": {
+    "focus": ["Saudi Arabia", "Yemen"],
+    "marker": {"lat": 16.89, "lon": 42.55, "label": "Yazán"},
+    "labels": {"Saudi Arabia": "Arabia Saudí", "Yemen": "Yemen"}
+  }
+}

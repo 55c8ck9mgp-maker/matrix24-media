@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261221-french-minister-barrot-enters-gaza",
+  "status": "draft",
+  "created_at": "2026-12-21T19:54:23Z",
+  "category": "World",
+  "headline": "France's Barrot briefly enters Gaza with an aid convoy, a first for a foreign minister since the war",
+  "headline_es": "El canciller francés Barrot entra brevemente en Gaza con un convoy de ayuda, algo inédito desde la guerra",
+  "caption_en": "French Foreign Minister Jean-Noel Barrot briefly entered Gaza on Monday through the Kerem Shalom crossing, accompanying seven trucks carrying tents. CBS News called him the first foreign minister to publicly enter the enclave since the war began. Barrot said the door to Gaza had opened, and about 90 tonnes of French aid are due to follow in the coming days.",
+  "caption_es": "El ministro francés de Exteriores, Jean-Noël Barrot, entró brevemente en Gaza el lunes por el cruce de Kerem Shalom, acompañando a siete camiones con tiendas de campaña. CBS News lo describió como el primer canciller que entra públicamente en el enclave desde el inicio de la guerra. Barrot afirmó que la puerta de Gaza se había abierto, y en los próximos días deben llegar unas 90 toneladas de ayuda francesa.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+    "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/"
+  ],
+  "source_names": ["Al Jazeera (AFP)", "CBS News"],
+  "hashtags": ["#MATRIX24", "#Gaza", "#Francia", "#AyudaHumanitaria"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Barrot llegó al lado gazatí del cruce de Kerem Shalom con siete camiones de tiendas de campaña. Francia anuncia unas 90 toneladas de ayuda y ambulancias en los próximos días.",
+  "summary_en": "Barrot reached the Gaza side of the Kerem Shalom crossing with seven trucks of tents. France says about 90 tonnes of aid and ambulances will follow in the coming days.",
+  "highlight_es": "entra brevemente en Gaza",
+  "highlight_en": "briefly enters Gaza",
+  "visual_label": "Kerem Shalom",
+  "image_prompt": "Line of white humanitarian aid trucks loaded with folded tents waiting at a desert border crossing gate, concrete barriers and fences, dusty light, wide cinematic view",
+  "map": {
+    "focus": ["Palestine", "Israel"],
+    "marker": {"lat": 31.228, "lon": 34.284, "label": "Kerem Shalom"},
+    "labels": {"Palestine": "Palestina", "Israel": "Israel"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué importa que un canciller europeo cruce a Gaza por unos minutos?",
+    "context_es": "Desde octubre de 2023 ningún canciller extranjero había entrado públicamente en Gaza. Israel impide el acceso a la prensa internacional. El 10 de diciembre asumió un nuevo gobierno israelí, encabezado por Gadi Eisenkot, que sustituyó al de Netanyahu.",
+    "why_es": "Según la ONU, más de 1,4 millones de personas siguen desplazadas en Gaza. Francia sostiene que el acceso de ayuda está aumentando; Israel afirma que no hay asedio y que cientos de camiones entran cada día.",
+    "next_es": "Francia prevé enviar unas 90 toneladas de ayuda y ambulancias en los próximos días. Según CBS, Eisenkot tiene previsto reunirse con Donald Trump el martes para hablar de Gaza e Irán.",
+    "share_es": "Envíaselo a alguien que siga la situación humanitaria en Gaza"
+  }
+}
