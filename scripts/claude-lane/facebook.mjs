@@ -149,10 +149,11 @@ export function createFacebookClient({ userToken, pageId, fetchImpl = fetch, onS
 
 const isHttpsMp4 = u => typeof u === 'string' && /^https:\/\/[^\s]+\.mp4(\?|$)/i.test(u);
 export function mirrorable(record) {
+  // Images and carousels keep the previous behaviour (photo of image_url);
+  // a Reel needs its https MP4.
   const fmt = record?.media_format ?? 'image';
-  if (fmt === 'image') return true;
   if (fmt === 'reel') return isHttpsMp4(record.video_url);
-  return false;
+  return true;
 }
 
 function withFacebook(record, facebook, event, nowIso) {
@@ -174,7 +175,7 @@ export async function runFacebook({
   const eligible = entries
     // Reels (the daily summary) are mirrored as a Page video from the same MP4
     // (Justen, 2026-12-21). Until then they were skipped because the mirror only
-    // posted photos (watchdog 2026-11-11). Carousels are still not mirrored.
+    // posted photos (watchdog 2026-11-11). Images and carousels: unchanged.
     .filter(e => e.record.status === 'published' && e.record.facebook == null && mirrorable(e.record))
     .map(e => ({ ...e, at: instagramPublishedAt(e.record) }))
     .filter(e => e.at != null && now - e.at <= windowMs && now >= e.at)

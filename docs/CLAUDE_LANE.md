@@ -297,8 +297,8 @@ the PR; no records or published posts change.
   with the Reel MP4 as `file_url`), once, with the same claim model as photos:
   `facebook.status = publishing` committed first, one call, never retried;
   the record gets `facebook.video_id`. The Facebook workflow also runs right
-  after each daily Reel run so the 1-hour window is met. Carousels are still
-  not mirrored. Rollback: set `CLAUDE_LANE_FB_ENABLED` to `false`, or revert.
+  after each daily Reel run so the 1-hour window is met. Images and
+  carousels are mirrored as before (photo of `image_url`). Rollback: set `CLAUDE_LANE_FB_ENABLED` to `false`, or revert.
 - **Spanish narration**: the daily Reel is narrated with `es-MX-DaliaNeural`
   (headline + summary in Spanish); the burned-in subtitles show the same
   spoken text, each chunk timed from its own words.

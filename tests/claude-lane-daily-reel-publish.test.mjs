@@ -238,3 +238,12 @@ test('preflight: stops outside the publication window (late slot after midnight 
   const open = Date.parse(`2026-12-21T${String(PUBLISH_WINDOW_START_UTC).padStart(2, '0')}:00:00Z`);
   assert.equal(preflight([], { contentId: 'claude-20261221-daily-reel', now: open }).proceed, true);
 });
+
+test('mirrorable: images and carousels unchanged, Reels need an https MP4', async () => {
+  const { mirrorable } = await import('../scripts/claude-lane/facebook.mjs');
+  assert.equal(mirrorable({}), true);
+  assert.equal(mirrorable({ media_format: 'image' }), true);
+  assert.equal(mirrorable({ media_format: 'carousel' }), true);
+  assert.equal(mirrorable({ media_format: 'reel', video_url: 'https://x/y.mp4' }), true);
+  assert.equal(mirrorable({ media_format: 'reel' }), false);
+});
