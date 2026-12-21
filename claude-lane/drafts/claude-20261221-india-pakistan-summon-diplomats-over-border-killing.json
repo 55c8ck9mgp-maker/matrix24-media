@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261221-india-pakistan-summon-diplomats-over-border-killing",
+  "status": "draft",
+  "created_at": "2026-12-21T07:55:32Z",
+  "category": "Security / Geopolitics",
+  "headline": "India and Pakistan summon each other's diplomats after a deadly border shooting",
+  "headline_es": "India y Pakistán convocan a diplomáticos del otro tras un tiroteo mortal en la frontera",
+  "caption_en": "India and Pakistan have summoned each other's diplomats after a Pakistani man was shot dead by India's Border Security Force near Kasur, on the Punjab border, on December 17. Pakistan says he was an unarmed farmer who had not crossed the border and lodged a strong protest with India's deputy high commissioner. India says the man was an intruder and urged Pakistan to stop cross-border infiltration.",
+  "caption_es": "India y Pakistán convocaron a diplomáticos del otro país después de que un hombre pakistaní muriera por disparos de la Fuerza de Seguridad Fronteriza de India cerca de Kasur, en la frontera del Punyab, el 17 de diciembre. Pakistán afirma que era un agricultor desarmado que no había cruzado la frontera y presentó una fuerte protesta ante el alto comisionado adjunto de India. India sostiene que el hombre era un intruso y pidió a Pakistán frenar la infiltración transfronteriza.",
+  "summary_es": "Un hombre pakistaní murió por disparos de guardias fronterizos indios cerca de Kasur. Pakistán dice que era un agricultor desarmado; India, que era un intruso.",
+  "summary_en": "A Pakistani man was shot dead by Indian border guards near Kasur. Pakistan says he was an unarmed farmer; India says he was an intruder.",
+  "highlight_en": "summon each other's diplomats",
+  "highlight_es": "convocan a diplomáticos",
+  "visual_label": "Punyab",
+  "image_prompt": "Fenced international border running through flat farmland at dawn, dense fog over the fields, a distant watchtower and floodlight poles, muted cold light, wide cinematic view, no people",
+  "map": {
+    "focus": ["India", "Pakistan"],
+    "marker": {"lat": 31.12, "lon": 74.45, "label": "Kasur"},
+    "labels": {"India": "India", "Pakistan": "Pakistán"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+    "https://sg.news.yahoo.com/india-pakistan-summon-other-diplomats-050634833.html"
+  ],
+  "source_names": ["Al Jazeera", "The Independent"],
+  "hashtags": ["#MATRIX24", "#India", "#Pakistan", "#Punjab"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
