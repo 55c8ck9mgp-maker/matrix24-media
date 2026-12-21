@@ -281,6 +281,17 @@ Publishing goes through `scripts/claude-lane/daily-reel-publish.mjs`
   It is not edited by hand; `isLegacyDailyReel` accepts exactly that id and shape
   in the queue validator, and it closes 2026-11-11 for the new preflight.
 
+### Reel layout fixes (2026-12-21, Claude)
+Render-only fixes from the 2026-12-21 Reel review; publishing, claims and
+captions are unchanged. Headlines and summaries now flow in one block (they
+overlapped when the Spanish headline wrapped past 4 lines); the
+`Colombia / Latin America` research bucket is shown as `Latinoamérica / Latin
+America` unless the map focuses on Colombia; burned-in subtitles are split into
+chunks of at most 34 characters at y=1660 (they ran off-frame at y=1750); the
+Ken Burns zoom is 3% instead of 8% (it cropped the logo); the nav leaves room
+for the 1/N badge and the footer source line is ellipsized. Rollback: revert
+the PR; no records or published posts change.
+
 ## Recovery: discarding a `publish_unknown` (owner only, added 2026-10-08)
 
 A `publish_unknown` record blocks the whole lane until it is resolved. The

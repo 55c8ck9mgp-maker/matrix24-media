@@ -6,6 +6,16 @@
 import { execFileSync } from 'node:child_process';
 
 export const FONT_PATH = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';
+
+// Ken Burns zoom amount over a segment (fraction). Kept small so the header
+// logo and the 1/N badge area are not cropped by the zoom.
+export const KEN_BURNS_ZOOM = 0.03;
+
+// Burned-in subtitle band. drawtext does not wrap, so a phrase longer than
+// SUBTITLE_MAX_CHARS ran off both edges of the 1080 px frame. y sits below the
+// card's text block (ends at 1620) and above the footer (source line ≈1840).
+export const SUBTITLE_Y = 1660;
+export const SUBTITLE_MAX_CHARS = 34;
 export const DAILY_MAX_SECONDS = 90;
 export const STORY_DURATION_SEC = 20; // per-story segment, before TTS measurement
 
@@ -74,20 +84,21 @@ export function buildSegmentArgs({
     textFilters.push(...subtitleFilters);
   } else if (title) {
     // Static fallback: single drawtext covering the whole segment.
-    // V2.0: y=1750 (bottom of native 1920 card), fontsize=44 for readability.
+    // y=SUBTITLE_Y (below the card text block, above the footer), fontsize=44.
     const escaped = escapeDratext(title);
     textFilters.push(
       `drawtext=fontfile=${FONT_PATH}:text='${escaped}':` +
-      `x=(w-tw)/2:y=1750:fontsize=44:fontcolor=white:` +
+      `x=(w-tw)/2:y=${SUBTITLE_Y}:fontsize=44:fontcolor=white:` +
       `box=1:boxcolor=black@0.65:boxborderw=16:line_spacing=6`,
     );
   }
 
   // V2.0: input is a native 1080×1920 card — no scale/pad step needed.
   // Pad colour matches card background (#070b16) for seamless edges if card is
-  // ever slightly short due to rounding. KenBurns 8% zoom over segment duration.
+  // ever slightly short due to rounding. KenBurns 3% zoom over segment duration
+  // (8% cropped ~77 px off the top and cut the MATRIX 24 logo; 3% crops ~29 px).
   const kenBurns = durationSec >= 3
-    ? `zoompan=z='1+0.08*on/(30*${durationSec}+1)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${durationSec * 30}:s=1080x1920:fps=30`
+    ? `zoompan=z='1+${KEN_BURNS_ZOOM}*on/(30*${durationSec}+1)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${durationSec * 30}:s=1080x1920:fps=30`
     : null;
 
   const vfParts = [
@@ -347,6 +358,26 @@ function splitSubtitlePhrases(text) {
 }
 
 /**
+ * Break a phrase into chunks of at most maxChars, on word boundaries, so each
+ * drawtext line fits the frame. A single word longer than maxChars stays whole.
+ * @param {string} phrase
+ * @param {number} [maxChars]
+ * @returns {string[]}
+ */
+export function chunkSubtitlePhrase(phrase, maxChars = SUBTITLE_MAX_CHARS) {
+  const words = String(phrase || '').trim().split(/\s+/).filter(Boolean);
+  const out = [];
+  let cur = '';
+  for (const w of words) {
+    if (!cur) cur = w;
+    else if (cur.length + 1 + w.length <= maxChars) cur += ` ${w}`;
+    else { out.push(cur); cur = w; }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+/**
  * Build timed FFmpeg drawtext filters for Spanish subtitles synced to English TTS timing.
  *
  * When wordTimings is provided (from edge-tts WordBoundary events):
@@ -370,12 +401,12 @@ export function buildSubtitleFilters({ esText, wordTimings, fontPath, totalSec }
 
   const fp = fontPath || FONT_PATH;
   const text = esText.trim();
-  const phrases = splitSubtitlePhrases(text);
+  const phrases = splitSubtitlePhrases(text).flatMap(p => chunkSubtitlePhrase(p));
 
-  // V2.0: y=1750 — subtitles sit near the bottom of the native 1920 card,
+  // y=SUBTITLE_Y — subtitles sit between the card text block and the footer,
   // above the footer bar; fontsize=44 for sharper legibility on mobile.
   const baseStyle =
-    `x=(w-tw)/2:y=1750:fontsize=44:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=16:line_spacing=6`;
+    `x=(w-tw)/2:y=${SUBTITLE_Y}:fontsize=44:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=16:line_spacing=6`;
 
   // No timing data: distribute all phrases evenly across the segment duration.
   if (!wordTimings || wordTimings.length === 0) {
@@ -395,7 +426,7 @@ export function buildSubtitleFilters({ esText, wordTimings, fontPath, totalSec }
   const perPhrase = Math.max(1, wordTimings.length / phrases.length);
 
   return phrases.map((phrase, i) => {
-    const wStart = Math.floor(i * perPhrase);
+    const wStart = Math.min(Math.floor(i * perPhrase), wordTimings.length - 1);
     const wEnd   = Math.min(Math.floor((i + 1) * perPhrase) - 1, wordTimings.length - 1);
     const rawStart = wordTimings[wStart].offset / 10_000_000;
     const wtEnd    = wordTimings[wEnd];
