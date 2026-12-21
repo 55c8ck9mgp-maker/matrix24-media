@@ -19,6 +19,19 @@ export function fmtDateReel(iso) {
   return `${m} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
 }
 
+// Fixed research category → label shown on the card. The research task only has
+// one Latin America bucket ("Colombia / Latin America"); showing it verbatim put
+// "COLOMBIA" on stories about Cuba, Mexico, etc. Colombia is named only when the
+// story's map focuses on Colombia.
+export function displayCategory(r) {
+  const cat = String(r?.category || 'World');
+  if (cat.toLowerCase() === 'colombia / latin america') {
+    const focus = Array.isArray(r?.map?.focus) ? r.map.focus.map(x => String(x).toLowerCase()) : [];
+    return focus.includes('colombia') ? 'Colombia / Latin America' : 'Latinoamérica / Latin America';
+  }
+  return cat;
+}
+
 /**
  * Build a 1080×1920 HTML card for Reel rendering.
  * @param {object} r            Lane record.
@@ -35,9 +48,14 @@ export function reelCardHtml(r, { imageDataUrl = null, mapSvg = null } = {}) {
   const hasMap  = Boolean(mapSvg);
   const hasImg  = Boolean(imageDataUrl);
 
-  // Responsive font sizing — Anton uppercase for maximum punch.
-  const esSize = es.length > 90 ? 60 : es.length > 65 ? 70 : 82;
-  const enSize = en.length > 90 ? 36 : en.length > 65 ? 42 : 48;
+  const category = displayCategory(r);
+
+  // Responsive font sizing — Anton uppercase for maximum punch. The headline
+  // block now spans the full width (the map sits in the hero, not beside the
+  // headlines), so sizes are tuned for ~960 px and the text block flows: the
+  // summaries always start below the headlines instead of at a fixed y.
+  const esSize = es.length > 90 ? 58 : es.length > 65 ? 66 : 76;
+  const enSize = en.length > 90 ? 32 : en.length > 65 ? 36 : 40;
 
   // Top hashtags from the record (max 4 shown in card).
   const tags = Array.isArray(r.hashtags) ? r.hashtags.slice(0, 4) : [];
@@ -99,7 +117,7 @@ header{
   border-top:3px solid #e11d2a;
   width:320px;text-align:right;
 }
-nav{font:500 15px Oswald,Arial;letter-spacing:5px;color:#c8d0e0;margin-top:16px}
+nav{font:500 15px Oswald,Arial;letter-spacing:5px;color:#c8d0e0;margin-top:16px;margin-right:80px} /* room for the 1/N badge drawn by ffmpeg at x=w-110 */
 .brk{
   background:#e11d2a;color:#fff;
   font:700 23px Oswald,Arial;letter-spacing:3px;
@@ -124,12 +142,14 @@ nav{font:500 15px Oswald,Arial;letter-spacing:5px;color:#c8d0e0;margin-top:16px}
   box-shadow:0 0 0 2px rgba(225,29,42,.7),0 12px 44px rgba(0,0,0,.7);
 }
 
-/* ── Headline block ── */
-.heads{
-  position:absolute;
-  top:1115px;
-  left:60px;right:${hasMap ? 460 : 60}px;
+/* ── Text block: headlines then summaries, in flow (no overlap) ──
+   Ends at y=1620 so the burned-in subtitle band (≈1644–1720) and the footer
+   stay clear. Anything that does not fit is clipped, never drawn on top. */
+.content{
+  position:absolute;top:1112px;left:60px;right:60px;bottom:300px;
+  display:flex;flex-direction:column;gap:26px;overflow:hidden;
 }
+.heads{flex:0 0 auto}
 .h-es{
   border-left:9px solid #e11d2a;padding-left:24px;
   font:400 ${esSize}px/1.02 Anton,Impact,sans-serif;
@@ -147,13 +167,13 @@ nav{font:500 15px Oswald,Arial;letter-spacing:5px;color:#c8d0e0;margin-top:16px}
 
 /* ── Summary columns ── */
 .cols{
-  position:absolute;top:1480px;left:60px;right:60px;
+  flex:0 1 auto;min-height:0;
   display:flex;gap:40px;
 }
 .col{
   flex:1;border-left:5px solid #e11d2a;padding-left:17px;
   font:400 24px/1.4 Inter,Arial;color:#dde2ee;
-  display:-webkit-box;-webkit-line-clamp:5;
+  display:-webkit-box;-webkit-line-clamp:3;
   -webkit-box-orient:vertical;overflow:hidden;
 }
 .col .hl{font-weight:700}
@@ -180,8 +200,8 @@ footer:before{
   content:"";position:absolute;top:30px;left:60px;right:60px;
   height:2px;background:#e11d2a;opacity:.6;
 }
-.footer-left{display:flex;flex-direction:column;gap:6px}
-.src{font:600 22px Inter,Arial}
+.footer-left{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0;margin-right:30px}
+.src{font:600 22px Inter,Arial;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .src span{color:#8a98b8;font-weight:400}
 .hashtags{font:500 18px Oswald,Arial;color:#8a98b8;letter-spacing:1px}
 .footer-right{text-align:right}
@@ -202,17 +222,18 @@ footer:before{
 
 ${hasMap ? `<div class="map">${mapSvg}</div>` : ''}
 
-<div class="cat">${esc(r.category || 'World')}</div>
+<div class="cat">${esc(category)}</div>
 ${hasImg ? `<div class="aitag">${r.visual_label ? `<b>${esc(r.visual_label)}</b>` : ''}Ilustración IA · AI illustration</div>` : ''}
 
-<div class="heads">
-  <div class="h-es">${highlightReel(es, r.highlight_es)}</div>
-  <div class="h-en">${highlightReel(en, r.highlight_en)}</div>
-</div>
-
-<div class="cols">
-  <div class="col">${highlightReel(sumEs, r.highlight_summary_es)}</div>
-  <div class="col">${highlightReel(sumEn, r.highlight_summary_en)}</div>
+<div class="content">
+  <div class="heads">
+    <div class="h-es">${highlightReel(es, r.highlight_es)}</div>
+    <div class="h-en">${highlightReel(en, r.highlight_en)}</div>
+  </div>
+  <div class="cols">
+    <div class="col">${highlightReel(sumEs, r.highlight_summary_es)}</div>
+    <div class="col">${highlightReel(sumEn, r.highlight_summary_en)}</div>
+  </div>
 </div>
 
 <footer>
@@ -222,7 +243,7 @@ ${hasImg ? `<div class="aitag">${r.visual_label ? `<b>${esc(r.visual_label)}</b>
   </div>
   <div class="footer-right">
     <div class="brand">MATRIX 24 GLOBAL</div>
-    <div class="dateline">${esc(r.category || 'World')}</div>
+    <div class="dateline">${esc(category)}</div>
   </div>
 </footer>
 
