@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: '17 13 * * 1'
   workflow_dispatch:
+    inputs:
+      window_days:
+        description: 'Look-back in days (7-120; default 30)'
+        required: false
+        default: '30'
 
 permissions:
   contents: read
@@ -28,4 +33,5 @@ jobs:
       - name: Growth report
         env:
           IG_CLAUDE_ACCESS_TOKEN: ${{ secrets.IG_CLAUDE_ACCESS_TOKEN }}
+          GROWTH_WINDOW_DAYS: ${{ inputs.window_days }}
         run: node scripts/claude-lane/growth-report.mjs

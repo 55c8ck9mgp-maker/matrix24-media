@@ -17,6 +17,8 @@ import { composeCaption, facebookErrors, FB_STATUSES } from './lane-record.mjs';
 export { facebookErrors, FB_STATUSES };
 
 export const GRAPH = 'https://graph.facebook.com/v23.0';
+// Video uploads go to the video host (documented for /{page}/videos).
+export const GRAPH_VIDEO = 'https://graph-video.facebook.com/v23.0';
 // Only stories published on Instagram within this window are mirrored, so turning
 // the switch on never back-fills the page with old stories.
 export const FB_WINDOW_MS = 60 * 60 * 1000;
@@ -47,7 +49,7 @@ export function instagramPublishedAt(record) {
   return Number.isFinite(t) ? t : null;
 }
 
-// Classify the Graph API answer to POST /{page}/photos. Only a clear rejection is
+// Classify the Graph API answer to POST /{page}/photos or /{page}/videos. Only a clear rejection is
 // `failed`; anything that might have created a post is `publish_unknown`.
 export function classifyPostResult({ status, body, networkError }) {
   if (networkError) return { outcome: 'publish_unknown', reason: 'network_error' };
@@ -117,6 +119,20 @@ export function createFacebookClient({ userToken, pageId, fetchImpl = fetch, onS
       const granular = (d.granular_scopes || []).map(g => ({ scope: g.scope, target_ids: (g.target_ids || []).map(String) }));
       return { ok: true, valid: d.is_valid === true, expires_at: Number(d.expires_at) || 0, scopes: d.scopes || [], granular };
     },
+    // Reel records (the daily summary): one POST /{page}/videos with the hosted
+    // MP4 as file_url. A single call, like postPhoto, so the once-only claim
+    // model is unchanged; the API answers {id} (the video id) on success.
+    async postVideo({ url, caption }) {
+      if (!pageToken) throw new Error('PAGE_ACCESS_NOT_RESOLVED');
+      const form = new URLSearchParams({ file_url: url, description: caption, published: 'true', access_token: pageToken });
+      try {
+        const res = await fetchImpl(`${GRAPH_VIDEO}/${pageId}/videos`, { method: 'POST', body: form });
+        let body = null; try { body = await res.json(); } catch { body = null; }
+        return classifyPostResult({ status: res.status, body });
+      } catch {
+        return classifyPostResult({ networkError: true });
+      }
+    },
     async postPhoto({ url, caption }) {
       if (!pageToken) throw new Error('PAGE_ACCESS_NOT_RESOLVED');
       const form = new URLSearchParams({ url, caption, published: 'true', access_token: pageToken });
@@ -129,6 +145,14 @@ export function createFacebookClient({ userToken, pageId, fetchImpl = fetch, onS
       }
     },
   };
+}
+
+const isHttpsMp4 = u => typeof u === 'string' && /^https:\/\/[^\s]+\.mp4(\?|$)/i.test(u);
+export function mirrorable(record) {
+  const fmt = record?.media_format ?? 'image';
+  if (fmt === 'image') return true;
+  if (fmt === 'reel') return isHttpsMp4(record.video_url);
+  return false;
 }
 
 function withFacebook(record, facebook, event, nowIso) {
@@ -148,9 +172,10 @@ export async function runFacebook({
   const stuck = entries.filter(e => e.record.facebook?.status === 'publishing').map(e => e.record.content_id);
   const lastReserved = Math.max(0, ...entries.map(e => Date.parse(e.record.facebook?.reserved_at || '') || 0));
   const eligible = entries
-    // Reels (the daily summary) are not mirrored: the Page mirror posts a photo,
-    // and a Reel's cover photo is not the same post (watchdog 2026-11-11).
-    .filter(e => e.record.status === 'published' && e.record.facebook == null && (e.record.media_format ?? 'image') !== 'reel')
+    // Reels (the daily summary) are mirrored as a Page video from the same MP4
+    // (Justen, 2026-12-21). Until then they were skipped because the mirror only
+    // posted photos (watchdog 2026-11-11). Carousels are still not mirrored.
+    .filter(e => e.record.status === 'published' && e.record.facebook == null && mirrorable(e.record))
     .map(e => ({ ...e, at: instagramPublishedAt(e.record) }))
     .filter(e => e.at != null && now - e.at <= windowMs && now >= e.at)
     .sort((a, b) => a.at - b.at);
@@ -165,6 +190,7 @@ export async function runFacebook({
   if (!access.ok) return { outcome: 'page_access_error', reason: access.reason, pages_returned: access.pages_returned ?? null, stuck };
 
   const { record: candidate, sha } = eligible[0];
+  const isReel = (candidate.media_format ?? 'image') === 'reel';
   const caption = composeCaption(candidate);
   const attempt = newAttemptId();
   const reserved = withFacebook(candidate, { status: 'publishing', attempt_id: attempt, reserved_at: nowIso },
@@ -176,7 +202,8 @@ export async function runFacebook({
   };
   check(candidate, reserved);
   if (!live) {
-    return { outcome: 'would_post', content_id: candidate.content_id, page: access.page_name, via: access.via ?? null, image_url: candidate.image_url,
+    return { outcome: 'would_post', content_id: candidate.content_id, page: access.page_name, via: access.via ?? null,
+      kind: isReel ? 'video' : 'photo', media_url: isReel ? candidate.video_url : candidate.image_url,
       caption_length: caption.length, waiting: eligible.length, stuck };
   }
 
@@ -185,11 +212,13 @@ export async function runFacebook({
   if (!claim.ok) return { outcome: 'claim_conflict', content_id: candidate.content_id };
 
   // The only public side effect. Exactly once per attempt.
-  const res = await fb.postPhoto({ url: candidate.image_url, caption });
+  const res = isReel
+    ? await fb.postVideo({ url: candidate.video_url, caption })
+    : await fb.postPhoto({ url: candidate.image_url, caption });
   const doneIso = new Date(clock()).toISOString();
   const base = { status: res.outcome, attempt_id: attempt, reserved_at: nowIso };
   const facebook = res.outcome === 'published'
-    ? { ...base, post_id: res.post_id, photo_id: res.photo_id, published_at: doneIso }
+    ? { ...base, post_id: res.post_id, ...(isReel ? { video_id: res.photo_id } : { photo_id: res.photo_id }), published_at: doneIso }
     : { ...base, reason: res.reason };
   const done = withFacebook(reserved, facebook,
     { event: `facebook_${res.outcome}`, facebook_attempt_id: attempt, ...(res.post_id ? { facebook_post_id: res.post_id } : { reason: res.reason }) }, doneIso);
