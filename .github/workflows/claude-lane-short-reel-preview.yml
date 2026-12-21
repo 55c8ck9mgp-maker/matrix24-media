@@ -17,6 +17,7 @@ on:
       - 'scripts/claude-lane/short-reel.mjs'
       - 'scripts/claude-lane/run-daily-reel-short.mjs'
       - '.github/workflows/claude-lane-short-reel-preview.yml'
+      - 'claude-lane/render/reel-card-html.mjs'
   workflow_dispatch:
 
 permissions:

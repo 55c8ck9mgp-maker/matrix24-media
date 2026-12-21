@@ -124,12 +124,15 @@ nav{font:500 15px Oswald,Arial;letter-spacing:5px;color:#c8d0e0;margin-top:16px}
   box-shadow:0 0 0 2px rgba(225,29,42,.7),0 12px 44px rgba(0,0,0,.7);
 }
 
-/* ── Headline block ── */
-.heads{
-  position:absolute;
-  top:1115px;
-  left:60px;right:${hasMap ? 460 : 60}px;
+/* ── Text block: headlines, then summaries, in one column ──
+   The map sits in the hero (top 140–560 px), so the text uses the full width.
+   Summaries flow after the headlines, so a long headline can never cover them;
+   fitText() below shrinks the type if the block would pass the footer. */
+.body{
+  position:absolute;top:1115px;left:60px;right:60px;bottom:160px;
+  display:flex;flex-direction:column;gap:34px;overflow:hidden;
 }
+.heads{}
 .h-es{
   border-left:9px solid #e11d2a;padding-left:24px;
   font:400 ${esSize}px/1.02 Anton,Impact,sans-serif;
@@ -147,7 +150,6 @@ nav{font:500 15px Oswald,Arial;letter-spacing:5px;color:#c8d0e0;margin-top:16px}
 
 /* ── Summary columns ── */
 .cols{
-  position:absolute;top:1480px;left:60px;right:60px;
   display:flex;gap:40px;
 }
 .col{
@@ -205,6 +207,7 @@ ${hasMap ? `<div class="map">${mapSvg}</div>` : ''}
 <div class="cat">${esc(r.category || 'World')}</div>
 ${hasImg ? `<div class="aitag">${r.visual_label ? `<b>${esc(r.visual_label)}</b>` : ''}Ilustración IA · AI illustration</div>` : ''}
 
+<div class="body">
 <div class="heads">
   <div class="h-es">${highlightReel(es, r.highlight_es)}</div>
   <div class="h-en">${highlightReel(en, r.highlight_en)}</div>
@@ -214,6 +217,25 @@ ${hasImg ? `<div class="aitag">${r.visual_label ? `<b>${esc(r.visual_label)}</b>
   <div class="col">${highlightReel(sumEs, r.highlight_summary_es)}</div>
   <div class="col">${highlightReel(sumEn, r.highlight_summary_en)}</div>
 </div>
+</div>
+<script>
+// fitText: shrink headline and summary type until the text block fits above the footer.
+function fitText(){
+  const body = document.querySelector('.body');
+  const es = document.querySelector('.h-es'), en = document.querySelector('.h-en');
+  const cols = [...document.querySelectorAll('.col')];
+  [es, en, ...cols].forEach(el => { el.style.fontSize = ''; });
+  const px = el => parseFloat(getComputedStyle(el).fontSize);
+  for (let i = 0; i < 30 && body.scrollHeight > body.clientHeight + 1; i++) {
+    if (px(es) > 48) es.style.fontSize = (px(es) - 4) + 'px';
+    if (px(en) > 30) en.style.fontSize = (px(en) - 2) + 'px';
+    if (px(es) <= 48 && px(en) <= 30) cols.forEach(c => c.style.fontSize = Math.max(18, px(c) - 1) + 'px');
+  }
+}
+fitText();
+// Run again once the web fonts have loaded (the renderer waits for them too).
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitText);
+</script>
 
 <footer>
   <div class="footer-left">

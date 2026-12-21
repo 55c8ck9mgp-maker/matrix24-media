@@ -127,3 +127,21 @@ test('buildShortSubtitleFilters times lines in order, inside the segment', () =>
   assert.ok(even.length >= 2 && even.every(x => x.includes('fontsize=44')));
   assert.deepEqual(buildShortSubtitleFilters({ text: '', totalSec: 5 }), []);
 });
+
+// Reel card: a long headline next to a map must never cover the summaries.
+import { reelCardHtml } from '../claude-lane/render/reel-card-html.mjs';
+
+test('reel card: headlines use the full width even with a map', () => {
+  const html = reelCardHtml({ headline: 'A', headline_es: 'B', created_at: '2026-12-19T00:00:00Z' }, { mapSvg: '<svg></svg>' });
+  assert.ok(!/right:460px/.test(html), 'headline column is not squeezed beside the map');
+  assert.match(html, /\.body\{[^}]*left:60px;right:60px/);
+});
+
+test('reel card: summaries flow after the headlines in one block, with a fit step', () => {
+  const html = reelCardHtml({ headline: 'A', headline_es: 'B', summary_es: 'x', summary_en: 'y', created_at: '2026-12-19T00:00:00Z' });
+  const body = html.indexOf('<div class="body">');
+  assert.ok(body > 0 && body < html.indexOf('<div class="heads">') && html.indexOf('<div class="heads">') < html.indexOf('<div class="cols">'));
+  assert.ok(!/\.cols\{[^}]*position:absolute/.test(html), 'summaries are not pinned to a fixed spot');
+  assert.match(html, /function fitText\(\)/);
+  assert.match(html, /document\.fonts\.ready\.then\(fitText\)/);
+});
