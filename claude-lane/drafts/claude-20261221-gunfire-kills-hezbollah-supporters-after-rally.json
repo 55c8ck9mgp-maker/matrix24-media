@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-21T01:54:59Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261221-gunfire-kills-hezbollah-supporters-after-rally",
+  "category": "Security / Geopolitics",
+  "headline": "Gunfire on Hezbollah supporters leaving a mass Beirut rally leaves at least one dead",
+  "headline_es": "Disparos contra simpatizantes de Hezbolá tras una gran marcha en Beirut dejan al menos un muerto",
+  "caption_en": "Gunmen opened fire on Hezbollah supporters returning from Sunday's mass rally in central Beirut, killing at least one person and wounding several others in the Cola area, according to security sources. The Lebanese army said it arrested a suspected gunman. Prime Minister Nawaf Salam called for the harshest punishment for those responsible.",
+  "caption_es": "Hombres armados abrieron fuego contra simpatizantes de Hezbolá que volvían de la gran concentración del domingo en el centro de Beirut, con al menos un muerto y varios heridos en la zona de Cola, según fuentes de seguridad. El Ejército libanés informó de la detención de un presunto tirador. El primer ministro, Nawaf Salam, pidió el castigo más severo para los responsables.",
+  "summary_es": "Un tiroteo tras la marcha de Hezbolá en Beirut deja al menos un muerto; el Ejército detiene a un sospechoso.",
+  "summary_en": "A shooting after Hezbollah's Beirut rally leaves at least one dead; the army arrests a suspected gunman.",
+  "highlight_es": "al menos un muerto",
+  "highlight_en": "at least one dead",
+  "visual_label": "Beirut",
+  "image_prompt": "Empty city street in a Mediterranean capital at dusk, military patrol vehicle parked beside a closed intersection, scattered plastic water bottles on the asphalt, apartment blocks with balconies, tense quiet mood, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Lebanon"
+    ],
+    "marker": {
+      "lat": 33.8735,
+      "lon": 35.4935,
+      "label": "Beirut"
+    },
+    "labels": {
+      "Lebanon": "Líbano"
+    }
+  },
+  "source_urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+    "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+  ],
+  "source_names": [
+    "The National",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Lebanon",
+    "#Líbano",
+    "#Beirut",
+    "#Hezbollah"
+  ]
+}

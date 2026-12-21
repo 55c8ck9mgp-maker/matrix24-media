@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-21T01:54:59Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261221-malaysia-barisan-quits-anwar-unity-government",
+  "category": "World",
+  "headline": "Malaysia's Barisan Nasional withdraws support for Anwar's unity government",
+  "headline_es": "Barisan Nasional retira su apoyo al Gobierno de unidad de Anwar en Malasia",
+  "caption_en": "Barisan Nasional chairman and Umno president Ahmad Zahid Hamidi said on Monday that the coalition has withdrawn its support for Malaysia's unity government and lost confidence in Prime Minister Anwar Ibrahim. He said all Barisan ministers and deputy ministers agreed to resign from their posts. The decision follows a mandate from Umno's supreme council and the backing of the coalition's component parties.",
+  "caption_es": "El presidente de Barisan Nasional y del UMNO, Ahmad Zahid Hamidi, anunció el lunes que la coalición retira su apoyo al Gobierno de unidad de Malasia y ha perdido la confianza en el primer ministro, Anwar Ibrahim. Afirmó que todos los ministros y viceministros de Barisan acordaron dimitir de sus cargos. La decisión sigue un mandato del consejo supremo del UMNO y cuenta con el respaldo de los partidos que integran la coalición.",
+  "summary_es": "Barisan Nasional rompe con el Gobierno de unidad de Anwar Ibrahim y sus ministros y viceministros dimiten.",
+  "summary_en": "Barisan Nasional breaks with Anwar Ibrahim's unity government, and its ministers and deputy ministers resign.",
+  "highlight_es": "retira su apoyo",
+  "highlight_en": "withdraws support",
+  "visual_label": "Kuala Lumpur",
+  "image_prompt": "Domed parliament-style government building in a tropical capital at dusk, empty ministerial chairs around a long polished cabinet table in the foreground, warm interior light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Malaysia"
+    ],
+    "marker": {
+      "lat": 3.139,
+      "lon": 101.6869,
+      "label": "Kuala Lumpur"
+    },
+    "labels": {
+      "Malaysia": "Malasia"
+    }
+  },
+  "source_urls": [
+    "https://www.thestar.com.my/news/nation/2026/12/21/barisan-withdraws-support-for-unity-govt-cabinet-reps-quit",
+    "https://www.freemalaysiatoday.com/category/nation/2026/12/21/bn-pulls-out-of-unity-government"
+  ],
+  "source_names": [
+    "The Star",
+    "Free Malaysia Today"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Malaysia",
+    "#Malasia",
+    "#Anwar",
+    "#Politics"
+  ]
+}

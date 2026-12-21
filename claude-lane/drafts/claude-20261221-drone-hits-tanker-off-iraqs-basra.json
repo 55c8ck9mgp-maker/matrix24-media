@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-21T01:54:59Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261221-drone-hits-tanker-off-iraqs-basra",
+  "category": "Economy",
+  "headline": "Drone hits tanker in Iraqi waters off Basra, debris falls on a second ship",
+  "headline_es": "Un dron impacta un petrolero en aguas iraquíes frente a Basora y alcanza a otro buque",
+  "caption_en": "An unidentified drone struck the funnel of the tanker SHT2 on Sunday in the ship-to-ship loading area off Iraq's Basra, Iraqi military officials said, and debris fell on the nearby tanker Ophelia 1. No casualties were reported and no group claimed the attack. It is the latest of several drone attacks on tankers near Iraq's southern oil terminals this week.",
+  "caption_es": "Un dron no identificado impactó el domingo la chimenea del petrolero SHT2 en la zona de transbordo de carga frente a Basora, en Irak, según autoridades militares iraquíes, y los restos cayeron sobre el petrolero cercano Ophelia 1. No se reportaron víctimas y ningún grupo reivindicó el ataque. Es el más reciente de varios ataques con drones contra petroleros cerca de las terminales petroleras del sur de Irak esta semana.",
+  "summary_es": "Nuevo ataque con dron contra petroleros frente a Basora, sin víctimas ni autoría reivindicada.",
+  "summary_en": "Another drone attack hits tankers off Basra, with no casualties and no claim of responsibility.",
+  "highlight_es": "dron",
+  "highlight_en": "Drone",
+  "visual_label": "Basora",
+  "image_prompt": "Two large oil tankers moored side by side at sea for ship-to-ship transfer, thin smoke rising from one funnel, flat calm Gulf waters under hazy sky, offshore oil terminal on the horizon, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Iraq"
+    ],
+    "marker": {
+      "lat": 29.7,
+      "lon": 48.8,
+      "label": "Basora"
+    },
+    "labels": {
+      "Iraq": "Irak"
+    }
+  },
+  "source_urls": [
+    "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+    "https://en.964media.com/57536/"
+  ],
+  "source_names": [
+    "Reuters via gCaptain",
+    "964media"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Iraq",
+    "#Irak",
+    "#Oil",
+    "#Basra"
+  ]
+}
