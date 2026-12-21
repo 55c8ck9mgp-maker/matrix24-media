@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261221-poland-arrests-four-over-russia-sabotage",
+  "status": "draft",
+  "created_at": "2026-12-21T13:55:07Z",
+  "category": "Security / Geopolitics",
+  "headline": "Poland arrests four nationals accused of arson plots for Russian military intelligence",
+  "headline_es": "Polonia detiene a cuatro ciudadanos acusados de planear incendios para la inteligencia rusa",
+  "caption_en": "Poland's ABW security agency said four Polish nationals aged 30 to 42 were detained on November 19 over sabotage allegedly ordered by Russia's GRU through an Italian intermediary. Two are accused of a July arson attack on a facility helping Ukrainian refugees in Riga, Latvia; the other two allegedly planned to burn a Gdansk warehouse of tyres for Ukraine's military. All four face espionage charges and three months of pretrial detention.",
+  "caption_es": "La agencia de seguridad polaca ABW informó que cuatro ciudadanos polacos de entre 30 y 42 años fueron detenidos el 19 de noviembre por sabotajes presuntamente ordenados por el GRU ruso a través de un intermediario italiano. Dos están acusados de un incendio provocado en julio contra un centro de ayuda a refugiados ucranianos en Riga, Letonia; los otros dos habrían planeado quemar un almacén en Gdansk con neumáticos para el ejército ucraniano. Los cuatro enfrentan cargos de espionaje y tres meses de prisión preventiva.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
+    "https://insiderpaper.com/four-poles-detained-for-alleged-sabotage-on-behalf-of-russia/",
+    "https://tvpworld.com/97149836/4-arrested-as-poland-foils-russia-backed-sabotage-plot-targeting-ukraine-aid-warehouse"
+  ],
+  "source_names": ["Euronews", "Insider Paper (AFP)", "TVP World"],
+  "hashtags": ["#MATRIX24", "#Polonia", "#Poland", "#Sabotaje"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según la ABW, el grupo recibía órdenes del GRU ruso vía un intermediario italiano y pagos, o promesas de pago, en criptomonedas; uno de los objetivos era un almacén en Gdansk.",
+  "summary_en": "ABW says the group took orders from Russia's GRU via an Italian intermediary and was paid or promised crypto; one target was a Gdansk warehouse.",
+  "highlight_es": "inteligencia rusa",
+  "highlight_en": "Russian military intelligence",
+  "visual_label": "Gdansk",
+  "image_prompt": "Large industrial warehouse at a Baltic seaport at dusk, stacks of truck tyres behind a fence, security floodlights, cranes in the distance, wide cinematic view, cold blue tones",
+  "map": {
+    "focus": ["Poland", "Latvia"],
+    "marker": {"lat": 54.352, "lon": 18.6466, "label": "Gdansk"},
+    "labels": {"Poland": "Polonia", "Latvia": "Letonia"}
+  }
+}

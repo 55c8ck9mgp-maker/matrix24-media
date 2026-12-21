@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261221-serbia-arrests-former-pm-vucevic",
+  "status": "draft",
+  "created_at": "2026-12-21T13:55:07Z",
+  "category": "World",
+  "headline": "Serbia arrests former prime minister Milos Vucevic in a corruption investigation",
+  "headline_es": "Serbia detiene al ex primer ministro Milos Vucevic en una investigación por corrupción",
+  "caption_en": "Serbian authorities arrested former prime minister Milos Vucevic and eight other people on Monday in a corruption probe in Novi Sad. Prosecutors said the nine are suspected of abuse of office, money laundering and tax evasion linked to the city's budget, and can be held for 48 hours for questioning. Vucevic was mayor of Novi Sad from 2012 to 2022; his Progressive Party lost power in the October 25 snap election.",
+  "caption_es": "Las autoridades serbias detuvieron el lunes al ex primer ministro Milos Vucevic y a otras ocho personas en una investigación por corrupción en Novi Sad. La Fiscalía dijo que los nueve son sospechosos de abuso de poder, lavado de dinero y evasión fiscal relacionados con el presupuesto de la ciudad, y pueden permanecer detenidos 48 horas para ser interrogados. Vucevic fue alcalde de Novi Sad entre 2012 y 2022; su Partido Progresista perdió el poder en las elecciones anticipadas del 25 de octubre.",
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
+    "https://www.trtworld.com/article/59dcdc1576ee"
+  ],
+  "source_names": ["ABC News (AP)", "TRT World"],
+  "hashtags": ["#MATRIX24", "#Serbia", "#NoviSad", "#Corrupcion"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La Fiscalía de Novi Sad detuvo a Vucevic y a otras ocho personas por presunto abuso de poder, lavado de dinero y evasión fiscal con fondos de la ciudad.",
+  "summary_en": "Novi Sad prosecutors detained Vucevic and eight others over suspected abuse of office, money laundering and tax evasion involving city funds.",
+  "highlight_es": "Milos Vucevic",
+  "highlight_en": "Milos Vucevic",
+  "visual_label": "Novi Sad",
+  "image_prompt": "Stately courthouse building on a grey winter morning in a Central European city, stone steps, wide river and bridge in the background, cinematic wide view, muted cold tones",
+  "map": {
+    "focus": ["Serbia"],
+    "marker": {"lat": 45.2671, "lon": 19.8335, "label": "Novi Sad"},
+    "labels": {"Serbia": "Serbia"}
+  }
+}
