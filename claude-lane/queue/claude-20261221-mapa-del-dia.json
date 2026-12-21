@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261221-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-21T22:40:50.165Z",
   "category": "World",
   "headline": "Map of the day: France's Barrot briefly enters Gaza with an aid convoy, a first for a foreign minister since the war",
@@ -54,7 +54,7 @@
     "story_id": "claude-20261221-french-minister-barrot-enters-gaza"
   },
   "publish_attempt_id": "e0f348ba-db0a-4c33-9310-987bb3be722f",
-  "ig_media_id": null,
+  "ig_media_id": "18104225567535102",
   "history": [
     {
       "at": "2026-12-21T22:40:50.165Z",
@@ -64,7 +64,14 @@
       "at": "2026-12-21T22:40:50.165Z",
       "event": "reserved",
       "publish_attempt_id": "e0f348ba-db0a-4c33-9310-987bb3be722f"
+    },
+    {
+      "at": "2026-12-21T22:42:52.224Z",
+      "event": "published",
+      "publish_attempt_id": "e0f348ba-db0a-4c33-9310-987bb3be722f",
+      "ig_media_id": "18104225567535102"
     }
   ],
-  "reserved_at": "2026-12-21T22:40:50.165Z"
+  "reserved_at": "2026-12-21T22:40:50.165Z",
+  "permalink": "https://www.instagram.com/p/DhOk4Q0n96p/"
 }
