@@ -26,6 +26,10 @@ const allowedWriters = new Set([
   // 2026-10-06): writes only claude-lane/media/reels/*.mp4 and
   // claude-lane/queue/*.json, only when vars.CLAUDE_LANE_ENABLED == 'true'.
   'claude-lane-daily-reel.yml',
+  // "El mapa del día" carousel (approved by Justen 2026-12-21): writes only
+  // claude-lane/media/mapa/** and claude-lane/queue/*.json, only when
+  // vars.CLAUDE_LANE_ENABLED == 'true' and CLAUDE_LANE_MAPA_ENABLED != 'false'.
+  'claude-lane-mapa-del-dia.yml',
 ]);
 const forbiddenPublicationSecrets = /secrets\.(?:IG_PUBLISH_TOKEN|METRICOOL_API_KEY|METRICOOL_ACCOUNT_ID)/;
 
@@ -110,4 +114,15 @@ test('jobs that call a reusable workflow use only keys GitHub allows', () => {
       assert.deepEqual(bad, [], `${file}: reusable-workflow job has unsupported keys ${bad.join(', ')}`);
     }
   }
+});
+
+test('El mapa del día is gated by the lane switch and its own off switch, and never touches queue/', () => {
+  const wf = fs.readFileSync(path.join(dir, 'claude-lane-mapa-del-dia.yml'), 'utf8');
+  assert.match(wf, /vars\.CLAUDE_LANE_ENABLED \}\}" != "true" \] \|\| \[ "\$\{\{ vars\.CLAUDE_LANE_MAPA_ENABLED \}\}" = "false" \]/);
+  assert.match(wf, /group: claude-lane\s*\n\s+cancel-in-progress: false/);
+  assert.match(wf, /node scripts\/claude-lane\/run-mapa-del-dia\.mjs --check/);
+  assert.doesNotMatch(wf, /git push|git add|gh pr|(?<!claude-lane\/)queue\//);
+  const src = fs.readFileSync('scripts/claude-lane/run-mapa-del-dia.mjs', 'utf8');
+  assert.match(src, /runDailyReelPublish/);
+  assert.doesNotMatch(src, /publishContainer|media_publish/);
 });

@@ -311,6 +311,35 @@ the PR; no records or published posts change.
 - **Growth report**: manual runs take `window_days` (7-120) and the report
   adds a per-month table.
 
+## Phase 8 — "El mapa del día" (approved by Justen 2026-12-21)
+
+The second daily format, from the 2026-12-21 growth study (sends, saves and
+originality drive reach; maps are an original, automatable format). One story
+of the last 24 h, explained in a 6-slide carousel (1080x1350):
+1 cover (hook + big locator map), 2 qué pasó, 3 el contexto (+ inset map),
+4 por qué importa, 5 qué viene ahora, 6 share CTA + follow + sources.
+No AI illustration: maps (Natural Earth) and type only.
+
+- Content: the drafts task adds an optional `explainer` object to drafts that
+  have a map: `hook_es` (<= 90), `context_es` (<= 300), `why_es` (<= 300),
+  `next_es` (<= 240), `share_es` (<= 90). Facts only from the draft's sources;
+  `explainerErrors` in `lane-record.mjs` validates it.
+- Selection (`mapa-del-dia.mjs`): the best-scoring draft of the last 24 h with
+  a valid explainer, a map and >= 2 sources, never one already explained
+  (`record.mapa.story_id`). No eligible draft = no carousel that day.
+- Publishing: `run-mapa-del-dia.mjs` renders the slides
+  (`claude-lane/render/mapa-html.mjs`, `render-mapa.mjs`) and publishes the
+  record `claude-<yyyymmdd>-mapa-del-dia` (media_format `carousel`) through
+  the daily-Reel engine: same preflight (13:00 UTC window, one per day in any
+  status, nothing while a record is unresolved, 15-min spacing), durable claim
+  committed with the slides under `claude-lane/media/mapa/<id>/`, one
+  media_publish, `publish_unknown` never retried. The Facebook mirror posts
+  the cover as a photo, as for other carousels.
+- Workflow `claude-lane-mapa-del-dia.yml`: slots 15:22, 17:52, 20:22, 22:52
+  UTC; the first that runs publishes. Switches: `CLAUDE_LANE_ENABLED` must be
+  `true`; setting `CLAUDE_LANE_MAPA_ENABLED` to `false` stops this format only.
+- Rollback: set `CLAUDE_LANE_MAPA_ENABLED=false`, or revert the PR.
+
 ## Recovery: discarding a `publish_unknown` (owner only, added 2026-10-08)
 
 A `publish_unknown` record blocks the whole lane until it is resolved. The
