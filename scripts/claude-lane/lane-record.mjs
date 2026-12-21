@@ -29,6 +29,21 @@ export function composeCaption(record) {
     record.ai_illustration ? AI_NOTE : '', tags].filter(nonEmpty).join('\n\n');
 }
 
+// Optional "El mapa del día" explainer written by the drafts task (Justen,
+// 2026-12-21): the text of carousel slides 1 and 3-6. Spanish only; facts must
+// come from the draft's sources. Limits keep each slide readable.
+export const EXPLAINER_LIMITS = Object.freeze({ hook_es: 90, context_es: 300, why_es: 300, next_es: 240, share_es: 90 });
+export function explainerErrors(x) {
+  if (x == null) return [];
+  if (typeof x !== 'object' || Array.isArray(x)) return ['BAD_EXPLAINER'];
+  const e = [];
+  for (const [k, max] of Object.entries(EXPLAINER_LIMITS)) {
+    if (typeof x[k] !== 'string' || !x[k].trim() || x[k].length > max) e.push(`BAD_EXPLAINER_${k.toUpperCase()}`);
+  }
+  for (const k of Object.keys(x)) if (!(k in EXPLAINER_LIMITS)) e.push(`UNKNOWN_EXPLAINER_KEY_${k}`);
+  return e;
+}
+
 // Optional visual fields written by the drafts task (card v2). All are optional;
 // invalid values are rejected so a bad draft never reaches the renderer.
 function visualErrors(r) {
@@ -37,6 +52,7 @@ function visualErrors(r) {
   str('summary_es', 300); str('summary_en', 280); str('highlight_es', 60); str('highlight_en', 60);
   str('image_prompt', 700); str('visual_label', 30);
   if (r.ai_illustration != null && typeof r.ai_illustration !== 'boolean') e.push('BAD_AI_ILLUSTRATION');
+  e.push(...explainerErrors(r.explainer));
   if (r.map != null) {
     const m = r.map;
     const okFocus = Array.isArray(m.focus) && m.focus.length <= 4 && m.focus.every(x => typeof x === 'string' && x.length <= 40);
