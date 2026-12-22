@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-iran-says-it-struck-patriot-site-in-kuwait",
+  "status": "draft",
+  "created_at": "2026-12-22T07:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran's Guards say they fired missiles at a US Patriot site at a Kuwaiti air base",
+  "headline_es": "La Guardia Revolucionaria de Irán dice que atacó un sistema Patriot de EE.UU. en Kuwait",
+  "caption_en": "Iran's Revolutionary Guards said they fired surface-to-surface missiles at a US Patriot air defence site at Kuwait's Ali Al Salem air base, calling it retaliation for a failed US incursion near Jask in southern Iran. Kuwait's army said its air defences were responding to hostile missile and drone threats as sirens sounded across the country. Kuwait did not name the source or report damage or casualties.",
+  "caption_es": "La Guardia Revolucionaria de Irán afirmó que lanzó misiles tierra-tierra contra un sistema de defensa antiaérea Patriot de EE.UU. en la base aérea kuwaití de Ali Al Salem, en represalia por lo que llamó una incursión estadounidense fallida cerca de Jask, en el sur de Irán. El ejército de Kuwait dijo que sus defensas respondían a amenazas hostiles de misiles y drones mientras sonaban sirenas en todo el país. Kuwait no identificó el origen ni informó de daños o víctimas.",
+  "source_urls": [
+    "https://www.freemalaysiatoday.com/category/world/2026/12/22/kuwait-intercepts-missile-attack-as-iran-s-guards-say-targeted-us-patriot-system",
+    "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
+    "https://www.timesofisrael.com/irans-irgc-says-it-struck-us-patriot-missile-defense-system-at-kuwait-airbase/"
+  ],
+  "source_names": ["Free Malaysia Today (AFP)", "Gulf News", "The Times of Israel"],
+  "hashtags": ["#MATRIX24", "#Kuwait", "#Iran", "#OrienteMedio"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Irán lo presenta como represalia por una incursión de EE.UU. cerca de Jask. Kuwait activó sus defensas antiaéreas, pero no confirmó el impacto ni informó de daños o víctimas.",
+  "summary_en": "Iran called it retaliation for a US incursion near Jask. Kuwait activated its air defences but did not confirm a hit or report damage or casualties.",
+  "highlight_es": "sistema Patriot",
+  "highlight_en": "US Patriot site",
+  "visual_label": "Ali Al Salem",
+  "image_prompt": "Air defence missile launcher units parked on a flat desert air base at dusk, empty runway and hangars in the distance, hazy orange sky, wide cinematic view",
+  "map": {
+    "focus": ["Kuwait", "Iran"],
+    "marker": {"lat": 29.347, "lon": 47.521, "label": "Base Ali Al Salem"},
+    "labels": {"Kuwait": "Kuwait", "Iran": "Irán"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Irán apunta contra una base en Kuwait y no contra Estados Unidos directamente?",
+    "context_es": "La guerra empezó a finales de febrero con ataques de EE.UU. e Israel contra Irán. Desde entonces, Teherán ha atacado a países del Golfo que albergan bases estadounidenses. A finales de noviembre, un ataque con drones en Kuwait mató a dos italianos; Kuwait culpó a Irán, que lo negó.",
+    "why_es": "Kuwait alberga tropas de EE.UU. y cada ataque acerca la guerra a sus ciudades: esta vez sonaron sirenas en todo el país. Según AFP, Kuwait ya había calificado de \"peligrosa escalada\" los ataques iraníes de noviembre.",
+    "next_es": "Kuwait no ha informado de daños ni víctimas, y según Gulf News el impacto contra el sistema Patriot no ha sido confirmado de forma independiente.",
+    "share_es": "Envíaselo a alguien que siga la guerra con Irán y el Golfo"
+  }
+}

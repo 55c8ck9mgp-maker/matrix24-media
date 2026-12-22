@@ -1,0 +1,28 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-un-council-picks-pollard-as-caretaker-chief",
+  "status": "draft",
+  "created_at": "2026-12-22T07:55:00Z",
+  "category": "World",
+  "headline": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
+  "headline_es": "El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU",
+  "caption_en": "The UN Security Council unanimously recommended Catherine Pollard of Guyana, a UN official since 1989, as caretaker secretary-general from January 1 to February 28 after failing to choose a successor to António Guterres. If the 193-member General Assembly approves, she would be the first woman to lead the UN. The resolution says she cannot be considered for the permanent post.",
+  "caption_es": "El Consejo de Seguridad de la ONU recomendó por unanimidad a la guyanesa Catherine Pollard, funcionaria de la organización desde 1989, como secretaria general interina del 1 de enero al 28 de febrero, tras no lograr elegir un sucesor de António Guterres. Si la Asamblea General, de 193 miembros, lo aprueba, será la primera mujer al frente de la ONU. La resolución establece que no podrá ser candidata al puesto permanente.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688",
+    "https://news.un.org/en/story/2026/12/1169042"
+  ],
+  "source_names": ["Al Jazeera", "ABC News (Australia)", "UN News"],
+  "hashtags": ["#MATRIX24", "#ONU", "#UN", "#CatherinePollard"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Guterres deja el cargo el 31 de diciembre. Pollard, de 66 años, dirigiría la ONU dos meses mientras sigue la búsqueda de un secretario general permanente.",
+  "summary_en": "Guterres steps down on December 31. Pollard, 66, would lead the UN for two months while the search for a permanent secretary-general continues.",
+  "highlight_es": "secretaria general interina",
+  "highlight_en": "caretaker secretary-general",
+  "visual_label": "ONU",
+  "image_prompt": "Empty large circular council chamber with a horseshoe-shaped table, rows of chairs and microphones, soft daylight from tall windows, calm institutional atmosphere, wide cinematic view"
+}
