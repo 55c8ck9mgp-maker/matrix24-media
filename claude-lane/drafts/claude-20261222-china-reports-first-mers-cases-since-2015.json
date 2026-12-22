@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-china-reports-first-mers-cases-since-2015",
+  "status": "draft",
+  "created_at": "2026-12-22T01:55:07Z",
+  "category": "Science",
+  "headline": "China reports three MERS cases, one fatal, its first since 2015; source still unknown",
+  "headline_es": "China notifica tres casos de MERS, uno mortal, los primeros desde 2015; se desconoce el origen",
+  "caption_en": "The World Health Organization says China has confirmed three cases of MERS, a coronavirus, in the northwestern city of Urumqi, including one death. None of the patients had travelled or reported contact with camels, the virus's usual source, and investigators have not yet found how they were infected. It is China's first MERS report since a single imported case in 2015.",
+  "caption_es": "La Organización Mundial de la Salud informa de que China confirmó tres casos de MERS, un coronavirus, en la ciudad de Urumqi, en el noroeste del país, uno de ellos mortal. Ningún paciente había viajado ni declaró contacto con camellos, la fuente habitual del virus, y los investigadores aún no saben cómo se infectaron. Es el primer reporte de MERS en China desde un único caso importado en 2015.",
+  "source_urls": [
+    "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934",
+    "https://www.axios.com/2026/12/21/china-mers-virus-cases-who",
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+  ],
+  "source_names": ["ABC News", "Axios", "World Health Organization"],
+  "hashtags": ["#MATRIX24", "#MERS", "#China", "#Salud"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Tres casos confirmados en Urumqi, uno mortal. Los pacientes no viajaron ni tuvieron contacto con camellos, y no se han detectado contagios secundarios.",
+  "summary_en": "Three confirmed cases in Urumqi, one fatal. The patients had not travelled or touched camels, and no secondary infections have been found.",
+  "highlight_es": "tres casos de MERS",
+  "highlight_en": "three MERS cases",
+  "visual_label": "MERS",
+  "image_prompt": "Hospital laboratory with test tubes and a microscope under cool blue light, a desert landscape with Bactrian camels visible through a window, clean scientific atmosphere, wide view",
+  "map": {
+    "focus": ["China"],
+    "marker": {"lat": 43.825, "lon": 87.617, "label": "Urumqi"},
+    "labels": {"China": "China"}
+  },
+  "explainer": {
+    "hook_es": "¿Qué es el MERS y por qué preocupan estos tres casos en China?",
+    "context_es": "El MERS es un coronavirus identificado en 2012 que suele pasar de camellos a humanos. Según la OMS, ha causado 2.649 casos y 967 muertes en el mundo. China solo había tenido un caso, importado de Corea del Sur en 2015.",
+    "why_es": "Según la OMS, ningún paciente viajó ni tuvo contacto con camellos, y el origen de la infección sigue sin determinarse. El virus es grave: la OMS calcula que mata a cerca de un tercio de los casos confirmados.",
+    "next_es": "Las autoridades siguen a 367 contactos y no han hallado casos secundarios. La OMS investiga el origen y actualizará su evaluación del riesgo, que en enero era moderado.",
+    "share_es": "Envíaselo a alguien a quien le interese la salud global"
+  }
+}

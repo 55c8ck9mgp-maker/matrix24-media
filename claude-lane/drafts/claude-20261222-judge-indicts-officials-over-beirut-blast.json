@@ -1,0 +1,55 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-judge-indicts-officials-over-beirut-blast",
+  "status": "draft",
+  "created_at": "2026-12-22T01:55:07Z",
+  "category": "World",
+  "headline": "Lebanese judge issues long-awaited indictment over the 2020 Beirut port blast",
+  "headline_es": "Un juez libanés emite la esperada acusación por la explosión del puerto de Beirut en 2020",
+  "caption_en": "Lebanese judge Tarek Bitar issued his long-delayed indictment on Monday over the August 2020 Beirut port explosion, which killed more than 220 people. Arrest warrants were issued for former officials including ex-army chief Jean Kahwaji, ex-General Security head Abbas Ibrahim and former prime minister Hassan Diab. Bitar also referred former president Michel Aoun's case to parliament.",
+  "caption_es": "El juez libanés Tarek Bitar emitió el lunes su acusación, largamente retrasada, por la explosión del puerto de Beirut de agosto de 2020, que mató a más de 220 personas. Se dictaron órdenes de arresto contra exfuncionarios como el excomandante del Ejército Jean Kahwaji, el exjefe de Seguridad General Abbas Ibrahim y el ex primer ministro Hassan Diab. Bitar también remitió al Parlamento el caso del expresidente Michel Aoun.",
+  "source_urls": [
+    "https://www.spokesman.com/stories/2026/dec/21/lebanese-judge-indicts-former-officials-over-deadl/",
+    "https://www.arabnews.com/middle-east/beirut-port-blast-judge-issues-indictment-orders-arrest-of-former-military-political-leaders-3017251"
+  ],
+  "source_names": [
+    "The Spokesman-Review (Reuters)",
+    "Arab News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Líbano",
+    "#Beirut",
+    "#Justicia"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El juez Tarek Bitar dictó órdenes de arresto contra exjefes militares y políticos, seis años después de la explosión que mató a más de 220 personas.",
+  "summary_en": "Judge Tarek Bitar issued arrest warrants for former military and political leaders, six years after the blast that killed more than 220 people.",
+  "highlight_es": "esperada acusación",
+  "highlight_en": "long-awaited indictment",
+  "visual_label": "Puerto de Beirut",
+  "image_prompt": "Damaged grain silos at a Mediterranean port at dusk, cranes and shipping containers in the foreground, calm sea, quiet somber atmosphere, wide cinematic view",
+  "map": {
+    "focus": [
+      "Lebanon"
+    ],
+    "marker": {
+      "lat": 33.901,
+      "lon": 35.519,
+      "label": "Beirut"
+    },
+    "labels": {
+      "Lebanon": "Líbano"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué la acusación por la explosión de Beirut tardó más de seis años?",
+    "context_es": "El 4 de agosto de 2020 estalló nitrato de amonio almacenado durante años en el puerto de Beirut. La investigación del juez Bitar estuvo congelada cerca de dos años por presiones políticas y demandas en su contra, y se reactivó en 2025.",
+    "why_es": "Entre los señalados hay exjefes del Ejército, de la seguridad y del Gobierno. Las familias de las víctimas llevan años pidiendo justicia; su abogado calificó la jornada de histórica, según Arab News.",
+    "next_es": "Los exfuncionarios acusados niegan su responsabilidad. El caso del expresidente Michel Aoun pasa al Parlamento, porque un presidente solo puede ser juzgado mediante un procedimiento especial.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}
