@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-22T20:05:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261222-macron-proposes-new-lebanon-force",
+  "category": "Security / Geopolitics",
+  "headline": "Macron proposes a new multinational mission for Lebanon as UN peacekeepers prepare to leave",
+  "headline_es": "Macron propone una nueva misión multinacional en Líbano ante la salida de la ONU",
+  "caption_en": "French President Emmanuel Macron met Lebanese President Joseph Aoun in Beirut on Tuesday after visiting French UN peacekeepers in the south. He said France is discussing a possible new multinational mission to support the Lebanese army as UNIFIL winds down. He again urged a gradual Israeli withdrawal from southern Lebanon and called on Hezbollah to hand its weapons to the state.",
+  "caption_es": "El presidente francés, Emmanuel Macron, se reunió este martes en Beirut con el presidente libanés, Joseph Aoun, tras visitar a cascos azules franceses en el sur. Dijo que Francia estudia con otros países una posible nueva misión multinacional para apoyar al ejército libanés mientras se retira la FINUL. Volvió a pedir una retirada gradual de Israel del sur del Líbano y que Hezbolá entregue sus armas al Estado.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
+    "https://thenationalnews.com/news/mena/2026/12/22/macron-calls-for-israeli-withdrawal-from-lebanon-and-urges-international-support-for-army"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "The National"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Líbano",
+    "#Lebanon",
+    "#Francia",
+    "#ONU"
+  ],
+  "summary_es": "Francia estudia con otros países una misión para apoyar al ejército libanés y evitar un vacío de seguridad en el sur.",
+  "summary_en": "France is discussing with other nations a mission to back Lebanon's army and avoid a security vacuum in the south.",
+  "highlight_es": "nueva misión multinacional",
+  "highlight_en": "new multinational mission",
+  "visual_label": "Líbano",
+  "image_prompt": "White armored vehicles parked at a hilltop base overlooking green hills and villages in southern Lebanon at dusk, Mediterranean light, wide cinematic view, no flags or insignia",
+  "map": {
+    "focus": [
+      "Lebanon"
+    ],
+    "marker": {
+      "lat": 33.89,
+      "lon": 35.5,
+      "label": "Beirut"
+    },
+    "labels": {
+      "Lebanon": "Líbano"
+    }
+  },
+  "explainer": {
+    "hook_es": "Los cascos azules de la ONU dejarán el sur del Líbano. ¿Quién ocupará su lugar?",
+    "context_es": "La FINUL, desplegada desde 1978, tiene unos 7.500 soldados. El Consejo de Seguridad ordenó su retirada gradual en 2027; Líbano y Francia pidieron prorrogarla, pero EE. UU. e Israel se opusieron, según Al Jazeera. Israel invadió el sur este año.",
+    "why_es": "Macron dijo que la nueva misión busca evitar un vacío de seguridad en el sur. Hezbolá rechaza fuerzas multinacionales y dice que las trataría como ocupantes, mientras Israel tiene reservas sobre tropas francesas.",
+    "next_es": "El Consejo de Seguridad debe decidir antes del 31 de marzo de 2027 qué apoyo recibirá el sur tras la FINUL. Macron dijo que abordará la retirada israelí con el primer ministro Gadi Eisenkot.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}

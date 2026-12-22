@@ -1,0 +1,58 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-22T20:05:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261222-six-convicted-over-maradona-death",
+  "category": "Sports",
+  "headline": "Argentine court convicts six health workers over Diego Maradona's death",
+  "headline_es": "Tribunal argentino condena a seis sanitarios por la muerte de Diego Maradona",
+  "caption_en": "A court in San Isidro, near Buenos Aires, convicted six members of Diego Maradona's medical team on Tuesday over his 2020 death. His personal doctor, neurosurgeon Leopoldo Luque, got 10 years; psychiatrist Agustina Cosachov nine and care coordinator Nancy Forlini eight. A psychologist and two nurses received lesser sentences. None was taken into custody, and the rulings can be appealed.",
+  "caption_es": "Un tribunal de San Isidro, cerca de Buenos Aires, condenó este martes a seis integrantes del equipo médico de Diego Maradona por su muerte en 2020. Su médico personal, el neurocirujano Leopoldo Luque, recibió 10 años; la psiquiatra Agustina Cosachov, nueve, y la coordinadora Nancy Forlini, ocho. Un psicólogo y dos enfermeros recibieron penas menores. Ninguno quedó detenido y las sentencias pueden apelarse.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison",
+    "https://www.yahoo.com/news/world/articles/six-medical-professionals-convicted-maradonas-183333245.html",
+    "https://www.courthousenews.com/six-health-professionals-sentenced-for-negligence-in-death-of-soccer-star-diego-maradona/"
+  ],
+  "source_names": [
+    "Euronews",
+    "UPI",
+    "Courthouse News Service (AP)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Maradona",
+    "#Argentina",
+    "#Fútbol",
+    "#Justicia"
+  ],
+  "summary_es": "El neurocirujano Leopoldo Luque recibió 10 años de prisión. Ninguno de los condenados quedó detenido y pueden apelar.",
+  "summary_en": "Neurosurgeon Leopoldo Luque was sentenced to 10 years. None of the six was taken into custody, and they can appeal.",
+  "highlight_es": "condena a seis",
+  "highlight_en": "convicts six",
+  "visual_label": "San Isidro",
+  "image_prompt": "Empty wooden courtroom bench and judge's desk with a gavel, a football resting on a chair in soft window light, quiet solemn atmosphere, wide cinematic view",
+  "map": {
+    "focus": [
+      "Argentina"
+    ],
+    "marker": {
+      "lat": -34.47,
+      "lon": -58.51,
+      "label": "San Isidro"
+    },
+    "labels": {
+      "Argentina": "Argentina"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Pudo evitarse la muerte de Maradona? Un tribunal argentino acaba de responder.",
+    "context_es": "Maradona murió el 25 de noviembre de 2020, a los 60 años, mientras se recuperaba en una casa alquilada tras una cirugía cerebral. Un primer juicio se anuló en 2025 porque una jueza participó en un documental sobre el caso; el nuevo comenzó en abril.",
+    "why_es": "Tres condenados lo fueron por homicidio con dolo eventual: según la fiscalía, sabían que su atención podía causar la muerte y no actuaron. La familia denunció que la casa no tenía equipo médico básico, como un desfibrilador.",
+    "next_es": "Las condenas no son firmes: los acusados no quedaron detenidos y pueden apelar ante un tribunal superior. Sus defensas ya anunciaron que impugnarán el fallo.",
+    "share_es": "Envíaselo a alguien que nunca olvidó al Diez"
+  }
+}
