@@ -73,13 +73,22 @@
       "at": "2026-12-22T21:41:29.114Z",
       "event": "facebook_reserved",
       "facebook_attempt_id": "60d03030-c7d2-4e37-96c2-3b1926660456"
+    },
+    {
+      "at": "2026-12-22T21:41:36.813Z",
+      "event": "facebook_published",
+      "facebook_attempt_id": "60d03030-c7d2-4e37-96c2-3b1926660456",
+      "facebook_post_id": "1300936266441859_122143463829477315"
     }
   ],
   "reserved_at": "2026-12-22T20:56:30.776Z",
   "permalink": "https://www.instagram.com/p/DhQ-I9mnKOA/",
   "facebook": {
-    "status": "publishing",
+    "status": "published",
     "attempt_id": "60d03030-c7d2-4e37-96c2-3b1926660456",
-    "reserved_at": "2026-12-22T21:41:29.114Z"
+    "reserved_at": "2026-12-22T21:41:29.114Z",
+    "post_id": "1300936266441859_122143463829477315",
+    "photo_id": "122143463805477315",
+    "published_at": "2026-12-22T21:41:36.813Z"
   }
 }
