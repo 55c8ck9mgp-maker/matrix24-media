@@ -122,7 +122,7 @@ export function validateLaneRecord(record) {
   need(['image', 'carousel', 'reel'].includes(fmt), 'BAD_MEDIA_FORMAT');
   if (fmt === 'carousel' && afterReady) {
     need(Array.isArray(record.carousel_urls) && record.carousel_urls.length >= 2 && record.carousel_urls.length <= 10
-      && record.carousel_urls.every(u => isHttps(u) && /\.jpe?g(\?|$)/i.test(u)), 'BAD_CAROUSEL_URLS');
+      && record.carousel_urls.every(u => isHttps(u) && /\.(jpe?g|mp4)(\?|$)/i.test(u)), 'BAD_CAROUSEL_URLS');
   }
   if (fmt === 'reel' && afterReady) {
     need(isHttps(record.video_url) && /\.mp4(\?|$)/i.test(record.video_url), 'NEED_HTTPS_MP4');

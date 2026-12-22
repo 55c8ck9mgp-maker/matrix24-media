@@ -42,9 +42,12 @@ export async function createMedia(ig, candidate, caption) {
   if (fmt === 'carousel') {
     const ids = [];
     for (const [i, url] of (candidate.carousel_urls ?? []).entries()) {
-      const c = await ig.createChildContainer({ imageUrl: url });
+      // .mp4 children are narrated video slides (El mapa del día, 2026-12-22);
+      // video processing is slower, so they get the Reel wait.
+      const isVideo = /\.mp4(\?|$)/i.test(url);
+      const c = await ig.createChildContainer(isVideo ? { videoUrl: url } : { imageUrl: url });
       if (!c.ok) return { ok: false, reason: `carousel_child_${i}_${c.reason}` };
-      const w = await ig.waitContainer(c.containerId);
+      const w = await ig.waitContainer(c.containerId, isVideo ? { attempts: 60, intervalMs: 5000 } : undefined);
       if (!w.ok) return { ok: false, reason: `carousel_child_${i}_${w.reason}` };
       ids.push(c.containerId);
     }

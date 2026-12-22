@@ -126,3 +126,94 @@ test('publish: claim committed with the 6 slides, children before parent, one pu
     record, files, now: NOW + 3 * 3600e3, clock: () => NOW });
   assert.equal(again.outcome, 'already_exists');
 });
+
+// ── Narrated slides (Justen, 2026-12-22) ─────────────────────────────────────
+import { mapaNarrations, slideSeconds, slideVideoArgs, buildNarratedSlides, MIN_SLIDE_SEC, MAX_SLIDE_SEC } from '../scripts/claude-lane/mapa-audio.mjs';
+import { slideAssets } from '../scripts/claude-lane/mapa-del-dia.mjs';
+import { createMedia } from '../scripts/claude-lane/publisher.mjs';
+import { mkdtempSync, writeFileSync as wf } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+test('mapaNarrations: one Spanish text per slide, in slide order', () => {
+  const t = mapaNarrations(draft());
+  assert.equal(t.length, SLIDE_COUNT);
+  assert.equal(t[0], explainer.hook_es);
+  assert.ok(t[1].startsWith('Qué pasó.') && t[1].includes('Díaz-Canel'));
+  assert.ok(t[2].startsWith('El contexto.') && t[3].startsWith('Por qué importa.') && t[4].startsWith('Qué viene ahora.'));
+  assert.match(t[5], /Sigue a MATRIX 24/);
+});
+
+test('slideSeconds: voice + tail, clamped to the carousel video limits', () => {
+  assert.equal(slideSeconds(2), MIN_SLIDE_SEC);
+  assert.equal(slideSeconds(10.3), 12);
+  assert.equal(slideSeconds(200), MAX_SLIDE_SEC);
+  assert.equal(slideSeconds(0), null);
+  assert.equal(slideSeconds('x'), null);
+});
+
+test('slideVideoArgs: H.264/AAC 1080x1350, zoom only when asked, input checks', () => {
+  const ok = slideVideoArgs({ imagePath: 'a.jpg', audioPath: 'v.mp3', durationSec: 10, outPath: 'o.mp4' });
+  assert.equal(ok.ok, true);
+  const s = ok.args.join(' ');
+  assert.match(s, /libx264/); assert.match(s, /-c:a aac/); assert.match(s, /scale=1080:1350/); assert.match(s, /-t 10/);
+  assert.doesNotMatch(s, /zoompan/);
+  assert.match(slideVideoArgs({ imagePath: 'a.jpg', audioPath: 'v.mp3', durationSec: 10, outPath: 'o.mp4', zoom: true }).args.join(' '), /zoompan/);
+  assert.equal(slideVideoArgs({ imagePath: 'a.png', audioPath: 'v.mp3', durationSec: 10, outPath: 'o.mp4' }).ok, false);
+  assert.equal(slideVideoArgs({ imagePath: 'a.jpg', audioPath: 'v.mp3', durationSec: 2, outPath: 'o.mp4' }).ok, false);
+});
+
+test('buildNarratedSlides: video where voice works, JPEG fallback where it fails', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'mapa-narr-'));
+  const jpegs = [Buffer.from('a'), Buffer.from('b'), Buffer.from('c')];
+  const tts = async ({ text, outPath }) => { if (text === 'falla') return null; wf(outPath, 'mp3'); return { file: outPath }; };
+  const exec = (cmd, args) => { wf(args.at(-1), 'mp4data'); };
+  const out = await buildNarratedSlides(jpegs, ['uno', 'falla', ''], { tts, measure: () => 6, exec, tmpDir: dir });
+  assert.deepEqual(out.map(o => o.kind), ['video', 'image', 'image']);
+  assert.equal(out[0].seconds, 7);
+});
+
+test('slideAssets: mp4 for narrated slides, jpg otherwise, cover jpg always committed', () => {
+  const id = 'claude-20261221-mapa-del-dia';
+  const a = slideAssets(id, [Buffer.from('1'), Buffer.from('2')], [{ kind: 'video', buffer: Buffer.from('v') }, { kind: 'image' }], p => `https://x/${p}`);
+  assert.deepEqual(a.slideUrls, [`https://x/claude-lane/media/mapa/${id}/slide-1.mp4`, `https://x/claude-lane/media/mapa/${id}/slide-2.jpg`]);
+  assert.equal(a.coverUrl, `https://x/claude-lane/media/mapa/${id}/slide-1.jpg`);
+  assert.deepEqual(a.files.map(f => f.path.split('/').at(-1)), ['slide-1.mp4', 'slide-1.jpg', 'slide-2.jpg']);
+  assert.equal(a.narratedCount, 1);
+});
+
+test('narrated record: schema-valid with mp4 children, jpeg cover, volume line in caption', () => {
+  const urls = slideUrls.map((u, i) => (i < 5 ? u.replace(/\.jpg$/, '.mp4') : u));
+  const r = buildMapaRecord({ contentId: 'claude-20261221-mapa-del-dia', createdAt: new Date(NOW).toISOString(), story: draft(),
+    slideUrls: urls, coverUrl: slideUrls[0], narrated: true });
+  assert.deepEqual(validateLaneRecord(r), []);
+  assert.match(r.image_url, /slide-1\.jpg$/);
+  assert.match(r.caption_es, /🔊 Sube el volumen/);
+});
+
+test('createMedia: video children use media_type VIDEO and the long wait; images unchanged', async () => {
+  const calls = [];
+  const ig = {
+    async createChildContainer(a) { calls.push(['child', a.videoUrl ? 'video' : 'image']); return { ok: true, containerId: String(calls.length) }; },
+    async waitContainer(id, opts) { calls.push(['wait', opts?.attempts ?? 'default']); return { ok: true }; },
+    async createCarouselContainer({ childIds }) { calls.push(['parent', childIds.length]); return { ok: true, containerId: 'p' }; },
+  };
+  const r = await createMedia(ig, { media_format: 'carousel', carousel_urls: ['https://a/1.mp4', 'https://a/2.jpg'] }, 'cap');
+  assert.equal(r.ok, true);
+  assert.deepEqual(calls, [['child', 'video'], ['wait', 60], ['child', 'image'], ['wait', 'default'], ['parent', 2]]);
+});
+
+test('Instagram client: video child sends media_type VIDEO + video_url, image child unchanged', async () => {
+  const { createInstagramClient } = await import('../scripts/instagram-graph.mjs');
+  const sent = [];
+  const fetchImpl = async (url, init) => {
+    sent.push(Object.fromEntries(new URLSearchParams(String(init?.body ?? ''))));
+    return { ok: true, status: 200, json: async () => ({ id: '17900000000000001' }) };
+  };
+  const ig = createInstagramClient({ accessToken: 'x'.repeat(30), igUserId: '17841423605720355', fetchImpl, sleep: async () => {} });
+  assert.equal((await ig.createChildContainer({ videoUrl: 'https://a/1.mp4' })).ok, true);
+  assert.equal((await ig.createChildContainer({ imageUrl: 'https://a/2.jpg' })).ok, true);
+  assert.equal(sent[0].media_type, 'VIDEO'); assert.equal(sent[0].video_url, 'https://a/1.mp4'); assert.equal(sent[0].is_carousel_item, 'true');
+  assert.equal(sent[0].image_url, undefined);
+  assert.equal(sent[1].image_url, 'https://a/2.jpg'); assert.equal(sent[1].media_type, undefined);
+});
