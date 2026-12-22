@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-police-search-flavio-bolsonaro-offices",
+  "status": "draft",
+  "created_at": "2026-12-22T13:54:50Z",
+  "category": "Colombia / Latin America",
+  "headline": "Brazil police carry out searches in a money-laundering probe involving Flávio Bolsonaro",
+  "headline_es": "La policía de Brasil hace registros en una investigación por lavado que involucra a Flávio Bolsonaro",
+  "caption_en": "Brazil's federal police carried out search and seizure warrants on Tuesday in a probe into suspected money laundering involving Senator Flávio Bolsonaro, son of former president Jair Bolsonaro. Investigators are looking at large transactions between companies, accounts and sports betting platforms, and possible irregularities in licensing Rio de Janeiro state lottery operators. Flávio Bolsonaro, who lost October's presidential election, has been abroad since the vote.",
+  "caption_es": "La Policía Federal de Brasil ejecutó el martes órdenes de registro e incautación en una investigación por presunto lavado de dinero que involucra al senador Flávio Bolsonaro, hijo del expresidente Jair Bolsonaro. Los investigadores examinan grandes transacciones entre empresas, cuentas y plataformas de apuestas deportivas, y posibles irregularidades en las licencias de la lotería del estado de Río de Janeiro. Flávio Bolsonaro, que perdió las elecciones presidenciales de octubre, está fuera del país desde entonces.",
+  "source_urls": [
+    "https://www.yahoo.com/news/world/articles/brazil-police-conduct-raids-probe-105056977.html",
+    "https://www.democrata.es/en/international/the-federal-police-records-the-dispatches-of-flavio-bolsonaro-and-his-lawyer-for-money-laundering/"
+  ],
+  "source_names": ["Reuters (via Yahoo News)", "Demócrata"],
+  "hashtags": ["#MATRIX24", "#Brasil", "#Bolsonaro", "#AméricaLatina"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La operación apunta a un presunto esquema de lavado con empresas, cuentas de terceros y casas de apuestas. Flávio Bolsonaro ha negado irregularidades.",
+  "summary_en": "The operation targets a suspected laundering scheme using companies, third-party accounts and betting platforms. Flávio Bolsonaro has denied wrongdoing.",
+  "highlight_es": "lavado",
+  "highlight_en": "money-laundering probe",
+  "visual_label": "Brasília",
+  "image_prompt": "Modernist government buildings in Brasília under a bright blue sky, a row of closed filing boxes on a desk in the foreground, wide cinematic view",
+  "map": {
+    "focus": ["Brazil"],
+    "marker": {"lat": -15.79, "lon": -47.88, "label": "Brasilia"},
+    "labels": {"Brazil": "Brasil"}
+  }
+}

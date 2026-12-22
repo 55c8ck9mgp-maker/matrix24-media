@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-hasina-says-she-will-return-to-bangladesh",
+  "status": "draft",
+  "created_at": "2026-12-22T13:54:50Z",
+  "category": "World",
+  "headline": "Bangladesh's ousted leader Sheikh Hasina says she will return home between Dec 25 and 27",
+  "headline_es": "La exlíder de Bangladés Sheikh Hasina dice que volverá a su país entre el 25 y el 27 de diciembre",
+  "caption_en": "Former Bangladesh prime minister Sheikh Hasina, who left the country in August 2024 after a student-led uprising, said she will return any day from December 25 to 27. Her Awami League, which remains banned in Bangladesh, posted the video message on Tuesday. A special court in Dhaka sentenced her to death in absentia, and her announcement comes amid deadly clashes between party supporters and security forces.",
+  "caption_es": "La ex primera ministra de Bangladés Sheikh Hasina, que salió del país en agosto de 2024 tras una revuelta liderada por estudiantes, dijo que regresará cualquier día entre el 25 y el 27 de diciembre. Su partido, la Liga Awami, que sigue prohibido en Bangladés, publicó el mensaje en video el martes. Un tribunal especial de Daca la condenó a muerte en ausencia, y el anuncio llega en medio de choques mortales entre simpatizantes del partido y fuerzas de seguridad.",
+  "source_urls": [
+    "https://www.uniindia.com/national/hasina-to-return-to-bangladesh-between-dec-25-27/285362",
+    "https://www.theweek.in/news/india/2026/12/22/sheikh-hasina-return-to-bangladesh-new-announcement.html",
+    "https://www.indiatvnews.com/news/world/sheikh-hasina-announces-possible-date-of-her-return-to-bangladesh-2026-12-22-1062502"
+  ],
+  "source_names": ["United News of India", "The Week", "India TV"],
+  "hashtags": ["#MATRIX24", "#Bangladés", "#Bangladesh", "#SheikhHasina", "#Asia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Hasina, en el exilio en India desde 2024 y condenada a muerte en ausencia, anunció su regreso mientras su partido prohibido protagoniza choques con la policía.",
+  "summary_en": "Hasina, in exile in India since 2024 and sentenced to death in absentia, announced her return as her banned party clashes with security forces.",
+  "highlight_es": "volverá a su país",
+  "highlight_en": "will return home",
+  "visual_label": "Daca",
+  "image_prompt": "Empty airport runway at dawn in a humid tropical city, a parked passenger jet and a control tower under heavy monsoon clouds, wide cinematic view",
+  "map": {
+    "focus": ["Bangladesh", "India"],
+    "marker": {"lat": 23.81, "lon": 90.41, "label": "Daca"},
+    "labels": {"Bangladesh": "Bangladés", "India": "India"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué el regreso anunciado de Sheikh Hasina tensa a Bangladés?",
+    "context_es": "Hasina gobernó Bangladés hasta agosto de 2024, cuando una revuelta estudiantil la obligó a salir hacia India. Un tribunal especial de Daca la condenó a muerte en ausencia por la represión de 2024, y su partido, la Liga Awami, está prohibido.",
+    "why_es": "Su partido convocó un cierre hasta Nochebuena y hubo choques con muertos y heridos; según UNI, el Gobierno de Tarique Rahman ordenó a la policía actuar con dureza. Daca pide a India su extradición, según The Week.",
+    "next_es": "Hasina fijó su regreso entre el 25 y el 27 de diciembre, sin día concreto. Según India TV, las autoridades sostienen que necesitaría un indulto presidencial para volver.",
+    "share_es": "Envíaselo a alguien que siga la política del sur de Asia"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261222-strike-in-iraq-kills-three-iranians",
+  "status": "draft",
+  "created_at": "2026-12-22T13:54:50Z",
+  "category": "Security / Geopolitics",
+  "headline": "Strike on a vehicle in southern Iraq kills three Iranians; a US official says the US carried it out",
+  "headline_es": "Un ataque en el sur de Irak mata a tres iraníes; un funcionario de EE. UU. lo atribuye a su país",
+  "caption_en": "A strike on a vehicle in southern Iraq on Monday killed four people, three of them Iranian nationals, according to reports. Media cited a US official as saying American forces carried it out. Iraq's prime minister called the attack a flagrant violation of international law and ordered an investigation, while Iran said it would use all its capabilities to defend its nationals.",
+  "caption_es": "Un ataque contra un vehículo en el sur de Irak mató el lunes a cuatro personas, tres de ellas de nacionalidad iraní, según los reportes. Medios citaron a un funcionario estadounidense que dijo que lo llevaron a cabo fuerzas de EE. UU. El primer ministro iraquí calificó el ataque de violación flagrante del derecho internacional y ordenó una investigación, mientras Irán dijo que usará todas sus capacidades para defender a sus ciudadanos.",
+  "source_urls": [
+    "https://www.al-monitor.com/originals/2026/12/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional-officials",
+    "https://www.iranintl.com/en/202612211687"
+  ],
+  "source_names": ["Al-Monitor (Reuters)", "Iran International"],
+  "hashtags": ["#MATRIX24", "#Irak", "#Irán", "#OrienteMedio"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según funcionarios regionales citados por Reuters, los tres iraníes eran mandos de la Fuerza Quds que ayudaban a la milicia Kataib Hezbolá.",
+  "summary_en": "Regional officials cited by Reuters said the three Iranians were Quds Force commanders helping the Kataib Hezbollah militia.",
+  "highlight_es": "mata a tres iraníes",
+  "highlight_en": "kills three Iranians",
+  "visual_label": "Dhi Qar",
+  "image_prompt": "Empty desert highway in southern Iraq at dusk, palm trees and reed marshes in the distance, a single surveillance drone silhouette high in a hazy orange sky, wide cinematic view",
+  "map": {
+    "focus": ["Iraq", "Iran"],
+    "marker": {"lat": 31.05, "lon": 46.26, "label": "Dhi Qar"},
+    "labels": {"Iraq": "Irak", "Iran": "Irán"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué un ataque en el sur de Irak preocupa a Bagdad y a Teherán?",
+    "context_es": "El primer ministro iraquí, Ali al Zaidi, presiona a la milicia proiraní Kataib Hezbolá por una presunta red de contrabando de petróleo. Según Reuters, Irán envió mandos para ayudar a esa milicia a resistir a Bagdad.",
+    "why_es": "Irak teme convertirse en escenario de ajustes de cuentas entre potencias, según su servicio de seguridad. Irán prometió defender a sus ciudadanos con todas sus capacidades, en plena guerra con EE. UU.",
+    "next_es": "Bagdad ordenó investigar quién fue el responsable. Las autoridades de Irán e Irak trabajan para verificar la identidad de los fallecidos. El Comando Central de EE. UU. no comentó de inmediato.",
+    "share_es": "Envíaselo a alguien que siga el conflicto entre EE. UU. e Irán"
+  }
+}
