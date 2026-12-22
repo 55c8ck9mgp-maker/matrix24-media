@@ -141,9 +141,14 @@ export function createInstagramClient({ accessToken, igUserId = 'me', fetchImpl 
 
   // Carousel children and parent, and Reel containers. All are PRIVATE steps:
   // none makes anything public. Only publishContainer does that.
-  async function createChildContainer({ imageUrl }) {
+  // Image child (image_url) or video child (videoUrl: media_type VIDEO), the
+  // documented way to mix narrated video slides into a carousel (2026-12-22).
+  async function createChildContainer({ imageUrl, videoUrl }) {
     let r;
-    try { r = await postForm(`${igUserId}/media`, { image_url: imageUrl, is_carousel_item: 'true' }); }
+    const form = videoUrl
+      ? { media_type: 'VIDEO', video_url: videoUrl, is_carousel_item: 'true' }
+      : { image_url: imageUrl, is_carousel_item: 'true' };
+    try { r = await postForm(`${igUserId}/media`, form); }
     catch { return { ok: false, reason: 'child_network' }; }
     if (!r.ok || typeof r.body?.id !== 'string' || !NUMERIC_ID.test(r.body.id)) return { ok: false, reason: `child_http_${r.status}` };
     return { ok: true, containerId: r.body.id };

@@ -339,6 +339,17 @@ No AI illustration: maps (Natural Earth) and type only.
   UTC; the first that runs publishes. Switches: `CLAUDE_LANE_ENABLED` must be
   `true`; setting `CLAUDE_LANE_MAPA_ENABLED` to `false` stops this format only.
 - Rollback: set `CLAUDE_LANE_MAPA_ENABLED=false`, or revert the PR.
+- **Narrated slides (Justen, 2026-12-22).** Each slide is published as a
+  short MP4 (the slide image + its own Spanish narration, `es-MX-DaliaNeural`),
+  so its audio plays when the viewer swipes to it. Instagram carousels may mix
+  image and video children (`media_type=VIDEO`, `is_carousel_item=true`);
+  library music is Reels-only in the API, so there is none. Texts:
+  `mapaNarrations` (`scripts/claude-lane/mapa-audio.mjs`); each video lasts the
+  voice + 0.8 s (4-59 s); the cover gets a 3% zoom. A slide whose voice or
+  encode fails stays a JPEG. Files: `slide-N.mp4` (narrated) or `slide-N.jpg`,
+  and always `slide-1.jpg` (record `image_url`, the Facebook photo). Video
+  children get the Reel wait (60 x 5 s) before the parent. Rollback: revert
+  this change; carousels go back to images only.
 
 ## Recovery: discarding a `publish_unknown` (owner only, added 2026-10-08)
 

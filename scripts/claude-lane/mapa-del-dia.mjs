@@ -36,13 +36,35 @@ export function selectMapaStory(drafts, { now = Date.now(), used = new Set(), wi
   return ok[0] || null;
 }
 
-export function slidePath(contentId, i) {
+export function slidePath(contentId, i, ext = 'jpg') {
   if (!MAPA_ID_RE.test(contentId)) throw new Error('BAD_MAPA_ID');
-  return `${MAPA_DIR}/${contentId}/slide-${i + 1}.jpg`;
+  if (!['jpg', 'mp4'].includes(ext)) throw new Error('BAD_SLIDE_EXT');
+  return `${MAPA_DIR}/${contentId}/slide-${i + 1}.${ext}`;
+}
+
+/**
+ * Files to commit and carousel URLs for the slides: a narrated MP4 where one
+ * was built, the JPEG otherwise; the cover JPEG is always committed (image_url,
+ * Facebook photo). `narrated[i]` = { kind: 'video', buffer } | { kind: 'image' }.
+ */
+export function slideAssets(contentId, jpegs, narrated = [], urlOf = p => p) {
+  const files = []; const urls = [];
+  jpegs.forEach((jpg, i) => {
+    const v = narrated[i];
+    if (v?.kind === 'video' && v.buffer?.length) {
+      const p = slidePath(contentId, i, 'mp4');
+      files.push({ path: p, buffer: v.buffer }); urls.push(urlOf(p));
+      if (i === 0) files.push({ path: slidePath(contentId, 0), buffer: jpg });
+    } else {
+      const p = slidePath(contentId, i);
+      files.push({ path: p, buffer: jpg }); urls.push(urlOf(p));
+    }
+  });
+  return { files, slideUrls: urls, coverUrl: urlOf(slidePath(contentId, 0)), narratedCount: narrated.filter(v => v?.kind === 'video').length };
 }
 
 /** Schema-valid lane record (status draft), media_format carousel. */
-export function buildMapaRecord({ contentId, createdAt, story, slideUrls }) {
+export function buildMapaRecord({ contentId, createdAt, story, slideUrls, coverUrl = slideUrls[0], narrated = false }) {
   const x = story.explainer;
   const tags = [...BASE_TAGS];
   for (const t of story.hashtags || []) if (TAG_RE.test(t) && !tags.some(y => y.toLowerCase() === t.toLowerCase())) tags.push(t);
@@ -57,7 +79,7 @@ export function buildMapaRecord({ contentId, createdAt, story, slideUrls }) {
     caption_es: [
       `🗺️ ${x.hook_es}`,
       `${story.headline_es}. ${story.summary_es}`.replace(/\.\./g, '.'),
-      '👉 Desliza: el contexto, por qué importa y qué viene ahora.',
+      narrated ? '🔊 Sube el volumen y desliza: el contexto, por qué importa y qué viene ahora.' : '👉 Desliza: el contexto, por qué importa y qué viene ahora.',
       `📤 ${x.share_es}`,
       'Sigue a @matrix24global: el mundo explicado, cada día.',
     ].join('\n\n'),
@@ -66,7 +88,7 @@ export function buildMapaRecord({ contentId, createdAt, story, slideUrls }) {
     source_names: story.source_names,
     hashtags: tags.slice(0, 10),
     media_format: 'carousel',
-    image_url: slideUrls[0],
+    image_url: coverUrl,
     carousel_urls: slideUrls,
     map: story.map,
     mapa: { story_id: story.content_id },

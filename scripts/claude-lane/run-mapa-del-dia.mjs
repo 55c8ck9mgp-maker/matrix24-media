@@ -15,7 +15,11 @@ import { REPO } from './media-url.mjs';
 import { PUBLISH_SETTLE_MS } from './publisher.mjs';
 import { preflight, runDailyReelPublish } from './daily-reel-publish.mjs';
 import { readBranchDrafts } from './run-lane.mjs';
-import { buildMapaRecord, mapaId, selectMapaStory, slidePath, usedStoryIds } from './mapa-del-dia.mjs';
+import os from 'node:os';
+import { buildMapaRecord, mapaId, selectMapaStory, slideAssets, usedStoryIds } from './mapa-del-dia.mjs';
+import { buildNarratedSlides, mapaNarrations } from './mapa-audio.mjs';
+import { generateEsTTSWithTiming } from './reel-tts.mjs';
+import { measureAudioDuration } from './daily-reel-video.mjs';
 
 const LIVE = process.env.CLAUDE_LANE_ENABLED === 'true';
 const OUT = process.env.LANE_OUT || null;
@@ -51,10 +55,17 @@ async function main() {
   const { renderMapaSlides } = await import('../../claude-lane/render/render-mapa.mjs');
   const createdAt = new Date(now).toISOString();
   const slides = await renderMapaSlides(story, createdAt);
-  const files = slides.map((buffer, i) => ({ path: slidePath(contentId, i), buffer }));
-  if (OUT) { fs.mkdirSync(OUT, { recursive: true }); files.forEach((f, i) => fs.writeFileSync(path.join(OUT, `slide-${i + 1}.jpg`), f.buffer)); }
-  const slideUrls = files.map(f => `https://raw.githubusercontent.com/${REPO}/main/${f.path}`);
-  const record = buildMapaRecord({ contentId, createdAt, story, slideUrls });
+  // Narrated slides (2026-12-22): one MP4 per slide with its own Spanish voice;
+  // any slide whose voice or encode fails stays a JPEG.
+  const narrated = await buildNarratedSlides(slides, mapaNarrations(story), {
+    tts: generateEsTTSWithTiming, measure: f => measureAudioDuration(f),
+    tmpDir: fs.mkdtempSync(path.join(os.tmpdir(), 'mapa-audio-')), log,
+  });
+  const { files, slideUrls, coverUrl, narratedCount } = slideAssets(contentId, slides, narrated,
+    p => `https://raw.githubusercontent.com/${REPO}/main/${p}`);
+  log('slides', { narrated: narratedCount, images: slides.length - narratedCount });
+  if (OUT) { fs.mkdirSync(OUT, { recursive: true }); files.forEach(f => fs.writeFileSync(path.join(OUT, path.basename(f.path)), f.buffer)); }
+  const record = buildMapaRecord({ contentId, createdAt, story, slideUrls, coverUrl, narrated: narratedCount > 0 });
   if (OUT) fs.writeFileSync(path.join(OUT, `${contentId}.json`), JSON.stringify(record, null, 2));
 
   if (LIVE && !ig) throw new Error('MISSING_ACCESS_TOKEN');
