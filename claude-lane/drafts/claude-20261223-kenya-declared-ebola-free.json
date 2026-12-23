@@ -1,0 +1,44 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-23T14:01:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261223-kenya-declared-ebola-free",
+  "category": "Science",
+  "headline": "Kenya declared Ebola-free after 42 days with no new infections",
+  "headline_es": "Kenia se declara libre de ébola tras 42 días sin nuevos contagios",
+  "caption_en": "Kenya declared itself free of Ebola on Wednesday after 42 days without new infections, Health Minister Aden Duale said. The outbreak of the rare Bundibugyo virus began with a case confirmed on Oct. 6 in a Kenyan who travelled home from Congo through Uganda; nine people were infected, two died and seven recovered.",
+  "caption_es": "Kenia se declaró libre de ébola el miércoles tras 42 días sin nuevos contagios, anunció el ministro de Salud, Aden Duale. El brote del raro virus Bundibugyo empezó con un caso confirmado el 6 de octubre en un keniano que volvió a casa desde Congo a través de Uganda; nueve personas se infectaron, dos murieron y siete se recuperaron.",
+  "source_urls": [
+    "https://abcnews.com/Health/wireStory/kenya-declared-ebola-free-after-42-days-new-139142150",
+    "https://www.the-star.co.ke/news/2026-12-23-kenya-officially-declared-ebola-free-after-42-days-of-surveillance"
+  ],
+  "source_names": [
+    "AP (via ABC News)",
+    "The Star (Kenya)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Kenia",
+    "#Kenya",
+    "#Ébola",
+    "#Ebola"
+  ],
+  "summary_es": "Kenia cerró su brote de ébola Bundibugyo: nueve casos, dos muertes y siete personas recuperadas.",
+  "summary_en": "Kenya ended its Bundibugyo Ebola outbreak: nine cases, two deaths and seven recoveries.",
+  "highlight_es": "libre de ébola",
+  "highlight_en": "Ebola-free",
+  "visual_label": "Ébola",
+  "image_prompt": "Modern hospital isolation ward with empty beds, protective equipment hanging on a rack and morning sunlight through the window, East African landscape visible outside, calm and hopeful mood, no people, no text, no logos",
+  "map": {
+    "focus": [
+      "Kenya"
+    ],
+    "labels": {
+      "Kenya": "Kenia"
+    }
+  }
+}

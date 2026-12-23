@@ -1,0 +1,46 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-23T14:01:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261223-china-fines-japanese-firms-over-gallium",
+  "category": "Economy",
+  "headline": "China fines two Japanese-linked firms over unlicensed gallium exports",
+  "headline_es": "China multa a dos empresas vinculadas a Japón por exportar galio sin permiso",
+  "caption_en": "China's Commerce Ministry said on Wednesday it fined two companies linked to Japanese groups for exporting gallium, a metal used in chips and military technology, without the required licences. A Shin-Etsu unit was fined about 445 million yuan and Ganzhou Santoku Rare Earth Industries about 73.6 million yuan. The move comes amid tense China-Japan relations.",
+  "caption_es": "El Ministerio de Comercio de China informó el miércoles que multó a dos empresas vinculadas a grupos japoneses por exportar galio, un metal usado en chips y en tecnología militar, sin las licencias exigidas. Una filial de Shin-Etsu recibió una multa de unos 445 millones de yuanes y Ganzhou Santoku Rare Earth Industries, de unos 73,6 millones. La medida llega en plena tensión entre China y Japón.",
+  "source_urls": [
+    "https://abcnews.com/Business/wireStory/china-fines-japanese-companies-exports-critical-mineral-military-139141709",
+    "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports"
+  ],
+  "source_names": [
+    "AP (via ABC News)",
+    "South China Morning Post"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#China",
+    "#Japón",
+    "#Japan",
+    "#Galio"
+  ],
+  "summary_es": "Pekín sancionó a dos firmas por eludir sus controles a la exportación de galio, un metal clave para semiconductores.",
+  "summary_en": "Beijing penalised two firms for evading its export controls on gallium, a metal key to semiconductors.",
+  "highlight_es": "galio sin permiso",
+  "highlight_en": "gallium exports",
+  "visual_label": "Galio",
+  "image_prompt": "Close-up of shiny silvery metal ingots stacked beside semiconductor wafers on a factory table, cool industrial lighting, shipping containers blurred in the background, no people, no text, no logos",
+  "map": {
+    "focus": [
+      "China",
+      "Japan"
+    ],
+    "labels": {
+      "China": "China",
+      "Japan": "Japón"
+    }
+  }
+}

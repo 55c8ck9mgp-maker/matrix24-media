@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-23T14:01:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261223-finnish-jets-shoot-down-suspected-drone",
+  "category": "Security / Geopolitics",
+  "headline": "Finnish fighter jets shoot down a suspected drone over central Finland",
+  "headline_es": "Cazas finlandeses derriban un presunto dron sobre el centro de Finlandia",
+  "caption_en": "Finnish fighter jets shot down what was believed to be an unmanned aircraft over central Finland shortly before noon on Wednesday, the Finnish Air Force said. Its origin was not known, and the public was asked to stay away from the area. Finland, which shares a 1,340-km border with Russia, joined NATO in 2023.",
+  "caption_es": "Cazas finlandeses derribaron lo que se cree que era una aeronave no tripulada sobre el centro de Finlandia poco antes del mediodía del miércoles, informó la Fuerza Aérea finlandesa. Su origen no se conocía y se pidió a la población que se mantuviera lejos de la zona. Finlandia, que comparte 1.340 km de frontera con Rusia, entró en la OTAN en 2023.",
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+    "https://www.koreatimes.co.kr/world/20261223/finlands-air-force-says-it-shot-down-suspected-drone"
+  ],
+  "source_names": [
+    "AP (via ABC News)",
+    "AFP (via The Korea Times)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Finlandia",
+    "#Finland",
+    "#OTAN",
+    "#NATO"
+  ],
+  "summary_es": "La Fuerza Aérea de Finlandia derribó el miércoles un presunto dron que había entrado en su espacio aéreo. Aún no se sabe de dónde venía.",
+  "summary_en": "Finland's air force shot down a suspected drone that had entered its airspace on Wednesday. Where it came from is not yet known.",
+  "highlight_es": "derriban un presunto dron",
+  "highlight_en": "shoot down a suspected drone",
+  "visual_label": "Finlandia",
+  "image_prompt": "Two grey military fighter jets flying low over a snowy Nordic pine forest and frozen lakes under a pale winter sky, wide cinematic view, no markings, no text, no people",
+  "map": {
+    "focus": [
+      "Finland"
+    ],
+    "marker": {
+      "lat": 63.4,
+      "lon": 25.6,
+      "label": "Centro de Finlandia"
+    },
+    "labels": {
+      "Finland": "Finlandia"
+    }
+  },
+  "explainer": {
+    "hook_es": "Un país de la OTAN derriba un dron en su cielo. ¿Qué pasó en Finlandia?",
+    "context_es": "El miércoles, cerca del mediodía, cazas de la Fuerza Aérea finlandesa abatieron un probable aparato no tripulado que había entrado en su espacio aéreo, sobre el centro del país. La zona fue acordonada y se pidió a la gente mantenerse alejada.",
+    "why_es": "Finlandia comparte 1.340 km de frontera con Rusia y entró en la OTAN en 2023. Según AP, vigila desde 2022 posibles ataques híbridos o convencionales. Para AFP, este año ya hubo varios incidentes con drones en su territorio o cerca.",
+    "next_es": "Las autoridades no han dicho de dónde venía el dron; un portavoz de Defensa dijo a AFP que por ahora no podía decir nada. AP informa que se buscan los restos del aparato.",
+    "share_es": "Envíaselo a alguien que siga la seguridad en Europa"
+  }
+}

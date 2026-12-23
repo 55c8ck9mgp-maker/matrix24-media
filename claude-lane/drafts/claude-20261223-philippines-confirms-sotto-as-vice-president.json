@@ -1,0 +1,55 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-23T14:01:02Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261223-philippines-confirms-sotto-as-vice-president",
+  "category": "World",
+  "headline": "Philippine Congress confirms Tito Sotto as vice president after Sara Duterte's removal",
+  "headline_es": "El Congreso filipino confirma a Tito Sotto como vicepresidente tras la destitución de Duterte",
+  "caption_en": "The Philippine Senate and House of Representatives on Wednesday confirmed veteran senator Vicente 'Tito' Sotto as vice president, after President Ferdinand Marcos Jr. nominated him. He replaces Sara Duterte, removed on Dec. 17 after the Senate, sitting as an impeachment court, convicted her over unexplained wealth. Sotto is set to take the oath on Thursday.",
+  "caption_es": "El Senado y la Cámara de Representantes de Filipinas confirmaron el miércoles al veterano senador Vicente 'Tito' Sotto como vicepresidente, tras ser nominado por el presidente Ferdinand Marcos Jr. Reemplaza a Sara Duterte, destituida el 17 de diciembre después de que el Senado, constituido en tribunal de juicio político, la condenara por riqueza no justificada. Sotto debe jurar el cargo el jueves.",
+  "source_urls": [
+    "https://www.clickondetroit.com/news/world/2026/12/23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/",
+    "https://www.philstar.com/headlines/2026/12/23/2578705/congress-confirms-tito-sotto-philippines-16th-vice-president"
+  ],
+  "source_names": [
+    "AP (via WDIV ClickOnDetroit)",
+    "Philstar"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Filipinas",
+    "#Philippines",
+    "#Sotto"
+  ],
+  "summary_es": "Marcos nominó a Sotto y ambas cámaras lo aprobaron el miércoles. Ocupará el puesto que dejó Sara Duterte, destituida el 17 de diciembre.",
+  "summary_en": "Marcos nominated Sotto and both chambers approved him on Wednesday. He takes the post left by Sara Duterte, removed on Dec. 17.",
+  "highlight_es": "Tito Sotto",
+  "highlight_en": "Tito Sotto",
+  "visual_label": "Manila",
+  "image_prompt": "Grand neoclassical legislative building with columns at dusk in a tropical capital city, palm trees and warm evening light, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Philippines"
+    ],
+    "marker": {
+      "lat": 14.6,
+      "lon": 121.0,
+      "label": "Manila"
+    },
+    "labels": {
+      "Philippines": "Filipinas"
+    }
+  },
+  "explainer": {
+    "hook_es": "Filipinas tiene nuevo vicepresidente en menos de una semana. ¿Cómo llegó hasta aquí?",
+    "context_es": "El 17 de diciembre, el Senado, actuando como tribunal de juicio político, condenó a la vicepresidenta Sara Duterte por riqueza no justificada en su declaración de bienes y la destituyó. El presidente Marcos nominó entonces al senador Tito Sotto.",
+    "why_es": "Según AP, el veredicto fue un duro golpe a los planes de Duterte, que era favorita para las presidenciales de 2028. Sotto ocupará el cargo hasta el 30 de junio de 2028, según Philstar.",
+    "next_es": "Sotto debe jurar el jueves 24 de diciembre. Según Philstar, los senadores Robin Padilla y Bong Go pidieron a la Corte Suprema frenar la confirmación; no hay fallo aún.",
+    "share_es": "Envíaselo a alguien que siga la política en Asia"
+  }
+}
