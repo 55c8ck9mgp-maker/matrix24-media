@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261223-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-23T20:46:39.413Z",
   "category": "Security / Geopolitics",
   "headline": "Map of the day: UN says a Pakistani air strike in Afghanistan's Paktika killed at least 8 civilians",
@@ -57,7 +57,7 @@
     "story_id": "claude-20261223-pakistani-strike-kills-civilians-in-paktika"
   },
   "publish_attempt_id": "7f386a85-365e-46d9-9a9a-b10479cd6951",
-  "ig_media_id": null,
+  "ig_media_id": "18140571700584469",
   "history": [
     {
       "at": "2026-12-23T20:46:39.413Z",
@@ -67,7 +67,14 @@
       "at": "2026-12-23T20:46:39.413Z",
       "event": "reserved",
       "publish_attempt_id": "7f386a85-365e-46d9-9a9a-b10479cd6951"
+    },
+    {
+      "at": "2026-12-23T20:53:40.113Z",
+      "event": "published",
+      "publish_attempt_id": "7f386a85-365e-46d9-9a9a-b10479cd6951",
+      "ig_media_id": "18140571700584469"
     }
   ],
-  "reserved_at": "2026-12-23T20:46:39.413Z"
+  "reserved_at": "2026-12-23T20:46:39.413Z",
+  "permalink": "https://www.instagram.com/p/DhTh-V7jeYO/"
 }
