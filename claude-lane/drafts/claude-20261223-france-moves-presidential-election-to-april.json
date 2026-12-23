@@ -1,0 +1,47 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-23T19:54:26Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261223-france-moves-presidential-election-to-april",
+  "category": "World",
+  "headline": "France brings its 2027 presidential election forward to April 11 and 25",
+  "headline_es": "Francia adelanta su elección presidencial de 2027 al 11 y 25 de abril",
+  "caption_en": "France's presidency said on Wednesday that the 2027 presidential election will be held on April 11 and April 25, one week earlier than the planned April 18 and May 2. The change, made after consultations with political parties, avoids a runoff right after the May 1 Labor Day marches, since campaigning is banned the day before a vote. Emmanuel Macron cannot seek a third consecutive term.",
+  "caption_es": "La presidencia de Francia anunció el miércoles que la elección presidencial de 2027 se celebrará el 11 y el 25 de abril, una semana antes de lo previsto (18 de abril y 2 de mayo). El cambio, tomado tras consultas con los partidos, evita una segunda vuelta justo después de las marchas del 1 de mayo, ya que la campaña está prohibida la víspera de una votación. Emmanuel Macron no puede aspirar a un tercer mandato consecutivo.",
+  "source_urls": [
+    "https://www.courthousenews.com/france-presidential-election-brought-forward-to-april-11-and-25",
+    "https://www.investing.com/news/world-news/france-moves-2027-presidential-election-forward-to-april-11-and-25-5102640"
+  ],
+  "source_names": [
+    "AFP (via Courthouse News)",
+    "Investing.com"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Francia",
+    "#France",
+    "#Elecciones2027"
+  ],
+  "summary_es": "Los franceses votarán para elegir al sucesor de Macron el 11 de abril y, en segunda vuelta, el 25 de abril de 2027, una semana antes de lo previsto.",
+  "summary_en": "French voters will choose Macron's successor on April 11, with a runoff on April 25, 2027, one week earlier than planned.",
+  "highlight_es": "adelanta su elección presidencial",
+  "highlight_en": "presidential election forward",
+  "visual_label": "Francia 2027",
+  "image_prompt": "Empty polling station in a French town hall with wooden voting booths with curtains and a transparent ballot box on a table, soft morning light through tall windows, no people, no text, no flags, no logos",
+  "map": {
+    "focus": ["France"],
+    "marker": {"lat": 48.86, "lon": 2.35, "label": "París"},
+    "labels": {"France": "Francia"}
+  },
+  "explainer": {
+    "hook_es": "Francia cambia la fecha de su elección presidencial. ¿Por qué una semana importa tanto?",
+    "context_es": "La primera vuelta estaba fijada para el 18 de abril y la segunda para el 2 de mayo de 2027. Tras semanas de polémica y consultas con los partidos, el Elíseo eligió el 11 y el 25 de abril. Según AFP, la mayoría de los partidos había rechazado las fechas originales.",
+    "why_es": "En Francia la campaña se prohíbe la víspera de votar: con segunda vuelta el 2 de mayo, ese cierre caía en el 1 de mayo, día de marchas sindicales. Según AFP, los disturbios en protestas de octubre avivaron el temor a desórdenes ese día. Macron no puede optar a un tercer mandato.",
+    "next_es": "Según AFP, el plazo de inscripción de votantes vence el 5 de marzo. Macron deja el cargo el 13 de mayo. Investing.com indica que las encuestas de primera vuelta las lidera Marine Le Pen.",
+    "share_es": "Envíaselo a alguien que siga la política en Europa"
+  }
+}

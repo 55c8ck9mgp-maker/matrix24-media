@@ -1,0 +1,60 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-23T19:54:26Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261223-pakistani-strike-kills-civilians-in-paktika",
+  "category": "Security / Geopolitics",
+  "headline": "UN says a Pakistani air strike in Afghanistan's Paktika killed at least 8 civilians",
+  "headline_es": "La ONU dice que un ataque de Pakistán en Paktika, Afganistán, mató al menos a 8 civiles",
+  "caption_en": "A Pakistani air strike early Wednesday in Barmal district of Afghanistan's Paktika province killed at least eight civilians, including children, and injured 19, the UN mission in Afghanistan (UNAMA) said. Taliban authorities put the toll at 12 civilians. Pakistan's information minister said the strikes hit militant hideouts and that Pakistan would continue them.",
+  "caption_es": "Un ataque aéreo de Pakistán en la madrugada del miércoles en el distrito de Barmal, en la provincia afgana de Paktika, mató al menos a ocho civiles, entre ellos niños, e hirió a 19, según la misión de la ONU en Afganistán (UNAMA). Las autoridades talibanes elevaron la cifra a 12 civiles. El ministro de Información de Pakistán dijo que los ataques alcanzaron escondites de militantes y que continuarán.",
+  "source_urls": [
+    "https://www.voanews.com/a/un-says-at-least-8-civilians-killed-in-pakistani-strike-in-eastern-afghanistan/8239279.html",
+    "https://www.arabnews.pk/world/multiple-deaths-after-pakistan-strikes-two-afghan-sites-3010854",
+    "https://kabulnow.com/2026/12/unama-confirms-eight-civilian-deaths-in-paktika-airstrike-as-international-and-former-afghan-officials-condemn-attack/"
+  ],
+  "source_names": [
+    "VOA",
+    "AFP (via Arab News)",
+    "KabulNow"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Afganistán",
+    "#Afghanistan",
+    "#Pakistán",
+    "#Pakistan"
+  ],
+  "summary_es": "La ONU confirmó que el ataque pakistaní del miércoles en el este de Afganistán mató al menos a 8 civiles, incluidos niños. Pakistán dice que apuntó a militantes.",
+  "summary_en": "The UN confirmed Wednesday's Pakistani strike in eastern Afghanistan killed at least 8 civilians, including children. Pakistan says it targeted militants.",
+  "highlight_es": "mató al menos a 8 civiles",
+  "highlight_en": "killed at least 8 civilians",
+  "visual_label": "Paktika",
+  "image_prompt": "Rugged arid mountains and a remote mud-brick village in a dry valley at dusk, dust in the air, wide cinematic view, no people, no aircraft, no text, no flags",
+  "map": {
+    "focus": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "marker": {
+      "lat": 32.8,
+      "lon": 69.3,
+      "label": "Barmal, Paktika"
+    },
+    "labels": {
+      "Afghanistan": "Afganistán",
+      "Pakistan": "Pakistán"
+    }
+  },
+  "explainer": {
+    "hook_es": "Pakistán bombardea de nuevo Afganistán. ¿Por qué chocan dos vecinos?",
+    "context_es": "Pakistán acusa a los talibanes de dar refugio al grupo armado TTP, algo que ellos niegan. Según AFP, el conflicto se volvió una guerra abierta en febrero de 2026; en marzo se pactó un alto el fuego, pero los ataques siguieron. La frontera lleva más de un año casi cerrada.",
+    "why_es": "Según AFP, la ONU ha documentado más de 500 civiles muertos en este conflicto desde octubre de 2025. El relator de la ONU Richard Bennett pidió una investigación independiente y recordó que los civiles no son objetivos.",
+    "next_es": "Pakistán anunció que seguirá con los ataques. La UNAMA pidió a ambas partes reducir la tensión, lograr un alto el fuego duradero y dialogar, según KabulNow.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Asia"
+  }
+}
