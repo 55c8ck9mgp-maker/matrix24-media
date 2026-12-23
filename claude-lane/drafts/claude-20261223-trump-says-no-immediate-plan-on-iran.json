@@ -1,0 +1,41 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261223-trump-says-no-immediate-plan-on-iran",
+  "status": "draft",
+  "created_at": "2026-12-23T02:00:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Trump says there is 'no immediate plan' for new Iran action after first talks with Eisenkot",
+  "headline_es": "Trump dice que no hay un \"plan inmediato\" contra Irán tras reunirse con Eisenkot",
+  "caption_en": "US President Donald Trump hosted Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago in Florida on Tuesday for their first meeting. Trump said afterwards there was 'no immediate plan' for new military action against Iran, and both leaders stressed their warm relations. Eisenkot, on his first foreign trip since replacing Benjamin Netanyahu, also discussed US military aid to Israel with Trump.",
+  "caption_es": "El presidente de EE. UU., Donald Trump, recibió este martes en Mar-a-Lago, Florida, al nuevo primer ministro israelí, Gadi Eisenkot, en su primera reunión. Tras el encuentro, Trump dijo que no hay un \"plan inmediato\" para una nueva acción militar contra Irán, y ambos destacaron su buena relación. Eisenkot, en su primer viaje al exterior desde que sustituyó a Benjamin Netanyahu, también trató con Trump la ayuda militar de EE. UU. a Israel.",
+  "source_urls": [
+    "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+    "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
+  ],
+  "source_names": [
+    "South China Morning Post (AFP)",
+    "Fox News"
+  ],
+  "hashtags": ["#MATRIX24", "#Israel", "#Irán", "#Iran", "#EEUU"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "En su primer encuentro, Trump y el nuevo primer ministro israelí hablaron de Irán, Gaza y la ayuda militar. Trump rebajó la posibilidad de una nueva ofensiva.",
+  "summary_en": "At their first meeting, Trump and Israel's new prime minister discussed Iran, Gaza and military aid. Trump played down the chance of a new offensive.",
+  "highlight_es": "plan inmediato",
+  "highlight_en": "no immediate plan",
+  "visual_label": "Mar-a-Lago",
+  "image_prompt": "Palm-lined seaside estate in Florida at sunset, empty terrace with two chairs facing the ocean, calm luxurious atmosphere, wide cinematic view, no people, no flags or insignia",
+  "map": {
+    "focus": ["Israel", "Iran"],
+    "labels": {"Israel": "Israel", "Iran": "Irán"}
+  },
+  "explainer": {
+    "hook_es": "Israel tiene nuevo primer ministro. ¿Cambia algo en la guerra con Irán?",
+    "context_es": "Gadi Eisenkot asumió el cargo hace unos 12 días tras desplazar a Benjamin Netanyahu, y este fue su primer viaje al exterior. Israel y EE. UU. siguen en guerra con Irán, mientras continúa el conflicto en Gaza, según AFP.",
+    "why_es": "Según AFP, las palabras de Trump sugieren que, por ahora, descarta los nuevos ataques contra Irán que impulsaba Netanyahu. Eisenkot busca frenar la caída del apoyo de EE. UU. a Israel, según la misma agencia.",
+    "next_es": "Queda abierta la ayuda militar: el acuerdo de 2016 da a Israel 3.800 millones de dólares al año hasta 2028, según Fox News, y Trump dijo que lo hablarán.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}

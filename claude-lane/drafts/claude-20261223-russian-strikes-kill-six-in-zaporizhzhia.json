@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261223-russian-strikes-kill-six-in-zaporizhzhia",
+  "status": "draft",
+  "created_at": "2026-12-23T02:00:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian strikes kill six in Ukraine's Zaporizhzhia as Kyiv comes under ballistic attack",
+  "headline_es": "Ataques rusos matan a seis personas en Zaporiyia y Kiev sufre un ataque balístico",
+  "caption_en": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday evening killed six people and injured nine, including a child, according to Ukraine's State Emergency Service. The attack lasted nearly three hours, setting a five-storey apartment block and cars on fire and damaging homes, a Red Cross building and a shop. Kyiv's mayor said the capital was also under ballistic missile attack.",
+  "caption_es": "Los ataques rusos contra la ciudad ucraniana de Zaporiyia el martes por la noche mataron a seis personas e hirieron a nueve, entre ellas un niño, según el Servicio Estatal de Emergencias de Ucrania. El ataque duró casi tres horas, incendió un edificio de cinco pisos y varios autos, y dañó viviendas, un edificio de la Cruz Roja y una tienda. El alcalde de Kiev dijo que la capital también sufría un ataque con misiles balísticos.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
+    "https://www.ukrinform.net/rubric-ato/4198038-russian-strikes-on-zaporizhzhia-leave-six-dead-nine-injured.html"
+  ],
+  "source_names": ["Euronews", "Ukrinform"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#Zaporiyia"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El ataque contra Zaporiyia duró casi tres horas. Hay seis muertos y nueve heridos, entre ellos un niño, según los servicios de emergencia.",
+  "summary_en": "The attack on Zaporizhzhia lasted nearly three hours. Six people were killed and nine injured, including a child, emergency services said.",
+  "highlight_es": "seis personas",
+  "highlight_en": "kill six",
+  "visual_label": "Zaporiyia",
+  "image_prompt": "Wide river bridge in a Ukrainian industrial city at night under a dark winter sky, distant smoke rising over apartment blocks, cold blue tones, wide cinematic view, no people, no flags or insignia",
+  "map": {
+    "focus": ["Ukraine"],
+    "marker": {"lat": 47.84, "lon": 35.14, "label": "Zaporiyia"},
+    "labels": {"Ukraine": "Ucrania"}
+  }
+}
