@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261223-landslide-kills-23-in-southern-peru",
+  "status": "draft",
+  "created_at": "2026-12-23T07:58:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "Landslide kills at least 23 in southern Peru, cutting the highway to Brazil",
+  "headline_es": "Un deslizamiento deja al menos 23 muertos en el sur de Perú y corta la vía a Brasil",
+  "caption_en": "A landslide triggered by heavy rains hit San Gabán, in Peru's southern Puno region, on Monday night, killing at least 23 people, Agrarian Development Minister Marco Vinelli said, adding that the search was continuing. Mud and rocks swept away about 200 metres of the highway linking Peru and Brazil, trapping vehicles. It is Peru's second deadly landslide in two weeks.",
+  "caption_es": "Un deslizamiento provocado por fuertes lluvias golpeó San Gabán, en la región de Puno, en el sur de Perú, el lunes por la noche, y dejó al menos 23 muertos, según el ministro de Desarrollo Agrario, Marco Vinelli, quien dijo que la búsqueda continúa. El lodo y las rocas arrasaron unos 200 metros de la carretera que une Perú con Brasil y atraparon vehículos. Es el segundo deslizamiento mortal en Perú en dos semanas.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+    "https://www.yahoo.com/news/articles/landslide-southern-peru-kills-least-172651872.html"
+  ],
+  "source_names": ["Al Jazeera", "Reuters (via Yahoo News)"],
+  "hashtags": ["#MATRIX24", "#Perú", "#Peru", "#Puno", "#ElNiño"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Las lluvias de El Niño provocaron en Puno el segundo deslizamiento mortal en dos semanas; la búsqueda de personas sigue.",
+  "summary_en": "El Niño rains caused Peru's second deadly landslide in two weeks, this time in Puno; the search for people continues.",
+  "highlight_es": "al menos 23 muertos",
+  "highlight_en": "kills at least 23",
+  "visual_label": "Puno",
+  "image_prompt": "Muddy mountain highway partly washed away by a landslide in green Andean cloud forest, swollen brown river below, heavy rain and low clouds, wide cinematic view, no people, no text",
+  "map": {
+    "focus": ["Peru"],
+    "marker": {"lat": -13.43, "lon": -70.40, "label": "San Gabán"},
+    "labels": {"Peru": "Perú"}
+  },
+  "explainer": {
+    "hook_es": "Dos deslizamientos mortales en dos semanas en Perú. ¿Qué está pasando en los Andes?",
+    "context_es": "El lunes, el lodo y las rocas cayeron sobre la carretera Interoceánica en San Gabán (Puno). La semana pasada, otro deslizamiento por lluvias mató al menos a 25 personas en Huancavelica. Las autoridades vinculan las lluvias a El Niño.",
+    "why_es": "La vía cortada une Puno con Madre de Dios y conecta Perú con Brasil, según Reuters. El ministro de Economía, Elmer Cuba, advirtió que El Niño podría costar hasta el 1,5% del PIB peruano el próximo año.",
+    "next_es": "La búsqueda de más personas continúa, según el ministro Vinelli. Perú mantiene un estado de emergencia nacional por los efectos de El Niño.",
+    "share_es": "Envíaselo a alguien que viaje por carretera en Perú estas fiestas"
+  }
+}

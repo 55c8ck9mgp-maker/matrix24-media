@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261223-spacex-recovers-full-starship-rocket",
+  "status": "draft",
+  "created_at": "2026-12-23T07:58:00Z",
+  "category": "Science",
+  "headline": "SpaceX catches both Starship stages, the first full recovery of an orbital rocket",
+  "headline_es": "SpaceX atrapa las dos etapas de Starship, primera recuperación total de un cohete orbital",
+  "caption_en": "SpaceX's launch tower arms in Starbase, Texas, caught the Starship upper stage, Ship 43, on Tuesday, a day after catching its Super Heavy booster minutes after liftoff. It is the first time an orbital rocket has been recovered in full. The test flight also deployed 24 Starlink V3 satellites.",
+  "caption_es": "Los brazos de la torre de lanzamiento de SpaceX en Starbase, Texas, atraparon el martes la etapa superior de Starship, la Ship 43, un día después de capturar su propulsor Super Heavy minutos tras el despegue. Es la primera vez que un cohete orbital se recupera por completo. El vuelo de prueba también desplegó 24 satélites Starlink V3.",
+  "source_urls": [
+    "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/",
+    "https://qz.com/spacex-crashed-landed-and-finally-caught-its-rockets-in-these"
+  ],
+  "source_names": ["New Atlas", "Quartz"],
+  "hashtags": ["#MATRIX24", "#SpaceX", "#Starship", "#Espacio"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La torre atrapó primero el propulsor y, un día después, la nave que volvía de órbita: un hito para los cohetes reutilizables.",
+  "summary_en": "The tower caught the booster first and, a day later, the ship returning from orbit: a milestone for reusable rockets.",
+  "highlight_es": "las dos etapas",
+  "highlight_en": "both Starship stages",
+  "visual_label": "Starship",
+  "image_prompt": "Tall steel launch tower with giant mechanical arms holding a stainless steel rocket stage on a coastal launch pad at dusk, Gulf coast flats and clouds, wide cinematic view, no logos, no text"
+}

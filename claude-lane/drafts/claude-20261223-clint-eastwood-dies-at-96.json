@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261223-clint-eastwood-dies-at-96",
+  "status": "draft",
+  "created_at": "2026-12-23T07:58:00Z",
+  "category": "World",
+  "headline": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
+  "headline_es": "Muere a los 96 años Clint Eastwood, actor y director ganador del Óscar",
+  "caption_en": "Clint Eastwood, one of Hollywood's best-known actors and directors, has died at 96. As a director he won the Oscars for best picture and best director twice, for 'Unforgiven' and 'Million Dollar Baby'. As an actor he became famous for westerns and for the 'Dirty Harry' films.",
+  "caption_es": "Clint Eastwood, uno de los actores y directores más conocidos de Hollywood, murió a los 96 años. Como director ganó dos veces los Óscar a mejor película y mejor dirección, por 'Sin perdón' y 'Million Dollar Baby'. Como actor se hizo famoso con sus westerns y con las películas de 'Harry el Sucio'.",
+  "source_urls": [
+    "https://www.nbcnewyork.com/entertainment/entertainment-news/clint-eastwood-actor-director/6587805/",
+    "https://abc7news.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/"
+  ],
+  "source_names": [
+    "NBC New York",
+    "ABC7 San Francisco"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ClintEastwood",
+    "#Hollywood",
+    "#Cine"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Ganó cuatro Óscar con 'Sin perdón' y 'Million Dollar Baby' y fue el rostro de 'Harry el Sucio' y de clásicos del western.",
+  "summary_en": "He won Oscars for 'Unforgiven' and 'Million Dollar Baby' and was the face of 'Dirty Harry' and classic westerns.",
+  "highlight_es": "Clint Eastwood",
+  "highlight_en": "Clint Eastwood",
+  "visual_label": "Hollywood",
+  "image_prompt": "Vintage film camera on a wooden tripod in an empty desert landscape at sunset, dusty western trail and mesas in the distance, warm golden light, wide cinematic view, no people, no text"
+}
