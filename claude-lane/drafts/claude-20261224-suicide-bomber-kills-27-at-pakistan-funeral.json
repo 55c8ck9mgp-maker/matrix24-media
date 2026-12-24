@@ -1,0 +1,57 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-24T19:55:36Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261224-suicide-bomber-kills-27-at-pakistan-funeral",
+  "category": "Security / Geopolitics",
+  "headline": "Suicide bomber kills at least 27 at a funeral in northwestern Pakistan",
+  "headline_es": "Un atacante suicida mata al menos a 27 personas en un funeral en el noroeste de Pakistán",
+  "caption_en": "A suicide bomber struck mourners at funeral prayers on Thursday in the village of Qambar Khel, in Pakistan's Khyber Pakhtunkhwa province, killing at least 27 people and wounding dozens, officials said. No group immediately claimed the attack. Police blamed militants they call \"khawarij\", the government's term for the Pakistani Taliban (TTP), which denied involvement, according to Al Jazeera.",
+  "caption_es": "Un atacante suicida se inmoló el jueves entre los asistentes a un rezo fúnebre en la aldea de Qambar Khel, en la provincia pakistaní de Jaiber Pajtunjuá, y mató al menos a 27 personas e hirió a decenas, según las autoridades. Ningún grupo reivindicó el ataque de inmediato. La policía culpó a los militantes que llama \"jariyíes\", término del Gobierno para los talibanes pakistaníes (TTP), que negaron su participación, según Al Jazeera.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+    "https://www.irishnews.com/news/world/at-least-27-mourners-killed-as-suicide-bomber-detonates-device-at-funeral-XA5RZMAEEVLLZBOPTE5WQFN7BY/"
+  ],
+  "source_names": [
+    "Al Jazeera (with AFP and AP)",
+    "Associated Press (via The Irish News)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Pakistán",
+    "#Pakistan",
+    "#KhyberPakhtunkhwa"
+  ],
+  "summary_es": "Un ataque suicida durante un rezo fúnebre en Qambar Khel, en el noroeste de Pakistán, dejó al menos 27 muertos y decenas de heridos. Nadie lo reivindicó.",
+  "summary_en": "A suicide attack during funeral prayers in Qambar Khel, northwestern Pakistan, killed at least 27 and wounded dozens. No one claimed it.",
+  "highlight_es": "al menos a 27 personas",
+  "highlight_en": "at least 27",
+  "visual_label": "Khyber",
+  "image_prompt": "Quiet mountain valley in northwestern Pakistan at dusk, simple village houses with flat roofs, a small mosque minaret in the distance, soft haze over dry hills, somber muted colours, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Pakistan",
+      "Afghanistan"
+    ],
+    "marker": {
+      "lat": 33.92,
+      "lon": 71.47,
+      "label": "Qambar Khel, Khyber"
+    },
+    "labels": {
+      "Pakistan": "Pakistán",
+      "Afghanistan": "Afganistán"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué la violencia golpea con tanta fuerza el noroeste de Pakistán?",
+    "context_es": "Pakistán vive un aumento de ataques que atribuye sobre todo a los talibanes pakistaníes (TTP), aliados pero distintos de los talibanes afganos. Islamabad acusa a Kabul de darles refugio; Kabul lo niega. Según Al Jazeera, Pakistán bombardeó Afganistán el miércoles.",
+    "why_es": "Según AP, los ataques contra funerales son raros incluso en Pakistán. La violencia tensa aún más la relación con Afganistán: el ministro de Información, Attaullah Tarar, dijo sin dar pruebas que los autores operaban desde ese país.",
+    "next_es": "Los hospitales de Peshawar declararon la emergencia y AP advierte que la cifra de muertos podría subir. Tarar prometió que los responsables rendirán cuentas. Sigue sin haber reivindicación.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Asia"
+  }
+}

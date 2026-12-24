@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-24T19:55:36Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261224-dutch-court-halts-meta-glasses-sales",
+  "category": "Technology",
+  "headline": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
+  "headline_es": "Un tribunal neerlandés ordena a Meta dejar de vender sus gafas con cámara en Países Bajos",
+  "caption_en": "An Amsterdam court on Thursday ordered an immediate halt to sales of Meta's camera-equipped smart glasses in the Netherlands, saying it is plausible they are used to record people unnoticed. It also barred Meta from using recordings of people living there to train AI. Fines of 100,000 euros a day, capped at 10 million, apply from January 18. Meta said it will appeal.",
+  "caption_es": "Un tribunal de Ámsterdam ordenó el jueves suspender de inmediato la venta en Países Bajos de las gafas inteligentes con cámara de Meta, al considerar plausible que se usen para grabar a personas sin que lo noten. También prohibió a Meta usar grabaciones de residentes en el país para entrenar IA. Desde el 18 de enero se aplicarán multas de 100.000 euros diarios, con un máximo de 10 millones. Meta anunció que apelará.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+    "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+  ],
+  "source_names": [
+    "Al Jazeera (with AP and Reuters)",
+    "Associated Press (via ABC News)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Meta",
+    "#Privacidad",
+    "#Privacy",
+    "#PaísesBajos"
+  ],
+  "summary_es": "La justicia neerlandesa frenó la venta de las gafas con cámara de Meta por el riesgo de grabar a otros sin que lo sepan. Meta apelará.",
+  "summary_en": "A Dutch court halted sales of Meta's camera glasses over the risk of filming people unknowingly. Meta will appeal.",
+  "highlight_es": "dejar de vender",
+  "highlight_en": "stop selling",
+  "visual_label": "Gafas Meta",
+  "image_prompt": "Pair of modern smart glasses with a tiny camera lens on the frame, resting on a wooden table beside a judge's gavel, soft window light, shallow depth of field, clean editorial still life, no logos, no text, no people",
+  "map": {
+    "focus": [
+      "Netherlands"
+    ],
+    "marker": {
+      "lat": 52.37,
+      "lon": 4.9,
+      "label": "Ámsterdam"
+    },
+    "labels": {
+      "Netherlands": "Países Bajos"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Pueden unas gafas grabarte sin que te enteres? Un juez neerlandés cree que sí",
+    "context_es": "Meta vende gafas con cámara junto a Ray-Ban desde 2021 y también con Oakley; según AP, vendió más de 7 millones de pares el año pasado. El caso lo presentaron la asociación de consumidores Consumentenbond y los grupos de derechos digitales Offlimits y The Firewall.",
+    "why_es": "El tribunal dijo que las gafas parecen normales y que su luz de aviso es insuficiente, lo que aumenta el riesgo de ser grabado sin saberlo. Según Al Jazeera, el fallo podría llevar a una aplicación más estricta de la privacidad en otros países de Europa.",
+    "next_es": "Meta dijo que apelará. Si no cumple, pagará 100.000 euros diarios desde el 18 de enero. En Noruega, el Gobierno propuso prohibir temporalmente estas gafas en escuelas, centros de salud y vestuarios.",
+    "share_es": "Envíaselo a alguien que use gafas inteligentes o piense comprarlas"
+  }
+}
