@@ -1,0 +1,58 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261224-iran-says-three-tankers-hit-hormuz-mines",
+  "status": "draft",
+  "created_at": "2026-12-24T13:56:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran's Guards say three oil tankers hit naval mines near the Strait of Hormuz",
+  "headline_es": "La Guardia iraní dice que tres petroleros chocaron con minas cerca del estrecho de Ormuz",
+  "caption_en": "Iran's Revolutionary Guards said on Thursday that three oil tankers exploded and caught fire near the Strait of Hormuz after hitting naval mines. The claim has not been independently verified. It comes amid a series of attacks on shipping in and around the Gulf linked to the Iran war.",
+  "caption_es": "La Guardia Revolucionaria de Irán afirmó el jueves que tres petroleros explotaron y se incendiaron cerca del estrecho de Ormuz tras chocar con minas navales. La afirmación no ha sido verificada de forma independiente. Llega en medio de una serie de ataques contra barcos en el Golfo y sus alrededores ligados a la guerra con Irán.",
+  "source_urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+    "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+  ],
+  "source_names": [
+    "The National",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ormuz",
+    "#Hormuz",
+    "#Irán",
+    "#Petróleo"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Irán dice que tres petroleros se incendiaron tras chocar con minas cerca de Ormuz. No hay confirmación independiente.",
+  "summary_en": "Iran says three tankers caught fire after hitting mines near Hormuz. There is no independent confirmation.",
+  "highlight_es": "tres petroleros",
+  "highlight_en": "three oil tankers",
+  "visual_label": "Ormuz",
+  "image_prompt": "Oil tankers sailing through a narrow strait between arid rocky coastlines, hazy grey sky, distant smoke on the horizon, wide cinematic aerial view",
+  "map": {
+    "focus": [
+      "Iran",
+      "Oman"
+    ],
+    "marker": {
+      "lat": 26.56,
+      "lon": 56.25,
+      "label": "Estrecho de Ormuz"
+    },
+    "labels": {
+      "Iran": "Irán",
+      "Oman": "Omán"
+    }
+  },
+  "explainer": {
+    "hook_es": "Irán dice que tres petroleros chocaron con minas en Ormuz. ¿Qué está en juego?",
+    "context_es": "Estados Unidos mantiene un bloqueo naval de los puertos iraníes desde el 14 de julio. Según The National, en los últimos días también se reportaron ataques a buques cerca de Basora, en Irak, y junto a Fujairah, en Emiratos.",
+    "why_es": "Por Ormuz pasa buena parte del petróleo y gas que exporta el Golfo. Según The National, los cruces por el estrecho cayeron un 41,4 % la semana pasada, a 126 frente a 215, según datos de Kpler y MarineTraffic.",
+    "next_es": "La afirmación iraní sigue sin verificar. La Guardia también dijo haber derribado un dron estadounidense; según Al Jazeera, el Mando Central de EE. UU. no había respondido.",
+    "share_es": "Envíaselo a alguien que siga el precio del petróleo"
+  }
+}

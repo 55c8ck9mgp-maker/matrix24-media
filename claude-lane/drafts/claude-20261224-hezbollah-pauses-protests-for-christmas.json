@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261224-hezbollah-pauses-protests-for-christmas",
+  "status": "draft",
+  "created_at": "2026-12-24T13:56:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Hezbollah pauses its Lebanon protests for Christmas, vowing to resume them afterwards",
+  "headline_es": "Hezbolá suspende sus protestas en Líbano por Navidad y promete retomarlas después",
+  "caption_en": "Hezbollah said on Thursday it would suspend its anti-government protests in Lebanon on December 24 and 25 so as not to disrupt Christmas, and that they would resume afterwards. Its supporters have blocked roads for more than three weeks against government moves to curb its military activities. Maronite Patriarch Bechara al-Rai condemned the street protests in his Christmas message.",
+  "caption_es": "Hezbolá anunció el jueves que suspenderá sus protestas contra el gobierno en Líbano el 24 y el 25 de diciembre para no perturbar la Navidad, y que las retomará después. Sus seguidores llevan más de tres semanas bloqueando carreteras contra las medidas del gobierno para frenar sus actividades militares. El patriarca maronita Bechara al Rai condenó las protestas callejeras en su mensaje de Navidad.",
+  "source_urls": [
+    "https://www.jpost.com/middle-east/article-919220",
+    "https://www.thenationalnews.com/news/mena/2026/12/24/hezbollah-suspends-protests-for-christmas-as-fears-of-violence-mount-in-lebanon/"
+  ],
+  "source_names": ["Reuters (via The Jerusalem Post)", "The National"],
+  "hashtags": ["#MATRIX24", "#Líbano", "#Lebanon", "#Hezbolá", "#Navidad"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Hezbolá pausa dos días sus bloqueos de carreteras por Navidad. El patriarca maronita condenó las protestas, que llevan más de tres semanas.",
+  "summary_en": "Hezbollah pauses its road blockades for two days over Christmas. The Maronite patriarch condemned the protests, now in their fourth week.",
+  "highlight_es": "suspende sus protestas",
+  "highlight_en": "pauses its Lebanon protests",
+  "visual_label": "Beirut",
+  "image_prompt": "Empty city avenue in a Mediterranean capital at dusk, festive Christmas lights strung between buildings, a few traffic barriers pushed to the roadside, calm atmosphere, wide cinematic view",
+  "map": {
+    "focus": ["Lebanon"],
+    "marker": {"lat": 33.89, "lon": 35.5, "label": "Beirut"},
+    "labels": {"Lebanon": "Líbano"}
+  },
+  "explainer": {
+    "hook_es": "Hezbolá da una tregua navideña a sus protestas. ¿Por qué bloquea Líbano?",
+    "context_es": "El gobierno del presidente Joseph Aoun y del primer ministro Nawaf Salam prohibió las actividades militares de Hezbolá y procesa el contrabando de armas para el grupo. Desde hace más de tres semanas, sus seguidores bloquean carreteras, incluida la vía al aeropuerto de Beirut.",
+    "why_es": "Según Reuters, crece el temor a choques sectarios que recuerdan la guerra civil de 1975 a 1990. El miércoles hubo los bloqueos más extensos hasta ahora, también en zonas cristianas, y un gran árbol de Navidad ardió en el centro de Beirut; Hezbolá negó estar detrás.",
+    "next_es": "Hezbolá dice que retomará las protestas después del 25 de diciembre, sin fecha concreta. El gobierno mantiene su objetivo de que solo el Estado tenga armas.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}
