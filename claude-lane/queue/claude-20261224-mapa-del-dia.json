@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261224-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-24T20:44:13.462Z",
   "category": "Security / Geopolitics",
   "headline": "Map of the day: Suicide bomber kills at least 27 at a funeral in northwestern Pakistan",
@@ -54,7 +54,7 @@
     "story_id": "claude-20261224-suicide-bomber-kills-27-at-pakistan-funeral"
   },
   "publish_attempt_id": "b290ff14-9088-4fa3-b645-057cdfd7a18b",
-  "ig_media_id": null,
+  "ig_media_id": "18273086359307707",
   "history": [
     {
       "at": "2026-12-24T20:44:13.462Z",
@@ -64,7 +64,14 @@
       "at": "2026-12-24T20:44:13.462Z",
       "event": "reserved",
       "publish_attempt_id": "b290ff14-9088-4fa3-b645-057cdfd7a18b"
+    },
+    {
+      "at": "2026-12-24T20:49:23.400Z",
+      "event": "published",
+      "publish_attempt_id": "b290ff14-9088-4fa3-b645-057cdfd7a18b",
+      "ig_media_id": "18273086359307707"
     }
   ],
-  "reserved_at": "2026-12-24T20:44:13.462Z"
+  "reserved_at": "2026-12-24T20:44:13.462Z",
+  "permalink": "https://www.instagram.com/p/DhWGRkXCDKV/"
 }
