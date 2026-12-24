@@ -1,0 +1,55 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261224-us-china-extend-trade-truce-to-july",
+  "status": "draft",
+  "created_at": "2026-12-24T07:56:20Z",
+  "category": "Economy",
+  "headline": "US and China extend their trade truce by six months, to July 10",
+  "headline_es": "EE. UU. y China extienden seis meses su tregua comercial, hasta el 10 de julio",
+  "caption_en": "The United States and China agreed to extend their trade truce by six months to July 10, 2027; it had been due to expire on January 10. Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced it on Wednesday, and China's Commerce Ministry confirmed it on Thursday. The extension comes despite friction over new US curbs on AI chip exports to China.",
+  "caption_es": "Estados Unidos y China acordaron extender seis meses su tregua comercial, hasta el 10 de julio de 2027; vencía el 10 de enero. El secretario del Tesoro, Scott Bessent, y el representante comercial Jamieson Greer lo anunciaron el miércoles, y el Ministerio de Comercio chino lo confirmó el jueves. La prórroga llega pese a las tensiones por las nuevas restricciones de EE. UU. a la exportación de chips de IA a China.",
+  "source_urls": [
+    "https://www.wisn.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+    "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill",
+    "https://www.marketscreener.com/news/china-confirms-six-month-extension-of-trade-truce-with-us-ce7959dad081fe20"
+  ],
+  "source_names": [
+    "AP (via WISN)",
+    "South China Morning Post",
+    "Reuters (via MarketScreener)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#China",
+    "#EEUU",
+    "#Comercio",
+    "#Trade"
+  ],
+  "summary_es": "Washington y Pekín prorrogan hasta el 10 de julio la tregua que mantiene bajos los aranceles y alivia las restricciones a las tierras raras.",
+  "summary_en": "Washington and Beijing extend to July 10 the truce that keeps tariffs low and eases curbs on rare earth exports.",
+  "highlight_es": "tregua comercial",
+  "highlight_en": "trade truce",
+  "visual_label": "Tregua comercial",
+  "image_prompt": "Large container port at dawn with stacked shipping containers and cranes, a cargo ship departing across calm water, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "United States of America",
+      "China"
+    ],
+    "labels": {
+      "United States of America": "Estados Unidos",
+      "China": "China"
+    }
+  },
+  "explainer": {
+    "hook_es": "Las dos mayores economías del mundo alargan su tregua comercial. ¿Qué cambia?",
+    "context_es": "Según AP, Trump y Xi acordaron una tregua de un año en Busan, Corea del Sur, a finales de 2025, para mantener bajos los aranceles y aliviar restricciones como las de las tierras raras chinas, usadas en autos eléctricos y aviones de combate.",
+    "why_es": "Según AP, Bessent y Greer dijeron que la prórroga evita trastornos innecesarios a la economía. La analista Wendy Cutler (Asia Society) dijo a AP que así las tensiones comerciales no escalarán en 2027.",
+    "next_es": "La tregua vence ahora el 10 de julio de 2027. Según AP, Trump no ha firmado una ley del Congreso que limita más el acceso de China a chips avanzados, y Pekín advirtió de posibles contramedidas.",
+    "share_es": "Envíaselo a alguien que siga la economía mundial"
+  },
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

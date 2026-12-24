@@ -1,0 +1,58 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261224-russia-ukraine-christmas-truce-begins",
+  "status": "draft",
+  "created_at": "2026-12-24T07:56:20Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russia-Ukraine 48-hour Christmas truce begins after strikes kill at least 19",
+  "headline_es": "Comienza la tregua navideña de 48 horas entre Rusia y Ucrania tras ataques con al menos 19 muertos",
+  "caption_en": "A 48-hour Christmas ceasefire between Russia and Ukraine began at about 21:00 GMT on Wednesday, the first of three holiday truces. In the hours before it, Russian missile and drone attacks killed at least 19 people across Ukraine, including in Zaporizhzhia and Kyiv. Both Kyiv and Moscow said they would respond to any violation.",
+  "caption_es": "Una tregua navideña de 48 horas entre Rusia y Ucrania comenzó hacia las 21:00 GMT del miércoles, la primera de tres treguas por las fiestas. En las horas previas, ataques rusos con misiles y drones mataron al menos a 19 personas en Ucrania, entre ellas en Zaporiyia y Kiev. Tanto Kiev como Moscú dijeron que responderán a cualquier violación.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+    "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+  ],
+  "source_names": [
+    "Al Jazeera (AFP)",
+    "ABC News Australia (Reuters)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ucrania",
+    "#Ukraine",
+    "#Rusia",
+    "#Tregua"
+  ],
+  "summary_es": "La primera de tres treguas de 48 horas por las fiestas entró en vigor el miércoles por la noche, horas después de ataques rusos que mataron al menos a 19 personas en Ucrania.",
+  "summary_en": "The first of three 48-hour holiday truces took effect Wednesday night, hours after Russian strikes killed at least 19 people across Ukraine.",
+  "highlight_es": "tregua navideña de 48 horas",
+  "highlight_en": "48-hour Christmas truce",
+  "visual_label": "Tregua",
+  "image_prompt": "Quiet snow-covered Eastern European city at night with warm lit windows, an empty bridge over a wide river, calm winter sky, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Ukraine",
+      "Russia"
+    ],
+    "marker": {
+      "lat": 50.45,
+      "lon": 30.52,
+      "label": "Kiev"
+    },
+    "labels": {
+      "Ukraine": "Ucrania",
+      "Russia": "Rusia"
+    }
+  },
+  "explainer": {
+    "hook_es": "Rusia y Ucrania pausan los ataques por Navidad. ¿Cuánto dura la tregua?",
+    "context_es": "Según AFP, la tregua surgió tras llamadas separadas de Trump con Zelenski y Putin el 11 de diciembre. Es la primera de tres pausas de 48 horas por las fiestas. Justo antes, Rusia lanzó una gran ofensiva con misiles y drones contra varias ciudades ucranianas.",
+    "why_es": "Es una de las pocas pausas pactadas en esta guerra. Según AFP, las negociaciones lideradas por EE. UU. no han logrado avances hacia un fin permanente; la UE dijo que el mundo observará si Rusia la respeta.",
+    "next_es": "La pausa dura hasta el final del viernes 25. Según AFP, la última de las tres treguas está prevista del 5 al 7 de enero, durante la Navidad ortodoxa.",
+    "share_es": "Envíaselo a alguien que siga la guerra en Ucrania"
+  },
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
