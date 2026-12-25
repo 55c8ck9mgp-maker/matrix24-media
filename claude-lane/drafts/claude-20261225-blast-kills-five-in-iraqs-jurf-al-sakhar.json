@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-blast-kills-five-in-iraqs-jurf-al-sakhar",
+  "status": "draft",
+  "created_at": "2026-12-25T01:54:40Z",
+  "category": "Security / Geopolitics",
+  "headline": "Blast hits Kataib Hezbollah vehicles in Iraq's Jurf al-Sakhar, killing at least five",
+  "headline_es": "Una explosión alcanza vehículos de Kataib Hezbolá en Jurf al Sajar, Irak, y mata al menos a cinco",
+  "caption_en": "An explosion hit two vehicles on Thursday evening in Jurf al-Sakhar, in Iraq's northern Babil province, killing at least five people, according to security sources. The vehicles were linked to the Iran-backed Kataib Hezbollah militia. Iraq's military said the cause was unknown, and no one has claimed responsibility.",
+  "caption_es": "Una explosión alcanzó dos vehículos el jueves por la noche en Jurf al Sajar, en el norte de la provincia iraquí de Babilonia, y mató al menos a cinco personas, según fuentes de seguridad. Los vehículos estaban vinculados a la milicia Kataib Hezbolá, respaldada por Irán. El Ejército iraquí dijo que la causa era desconocida y nadie se ha atribuido el ataque.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+    "https://alhurra.com/en/64123",
+    "https://themedialine.org/headlines/6-kataib-hezbollah-members-killed-in-suspected-airstrike-south-of-baghdad/"
+  ],
+  "source_names": ["Al Jazeera", "Alhurra", "The Media Line"],
+  "hashtags": ["#MATRIX24", "#Irak", "#Iraq", "#OrienteMedio", "#MiddleEast"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Dos vehículos ligados a Kataib Hezbolá explotaron en Jurf al Sajar, al sur de Bagdad. Fuentes de seguridad hablan de al menos cinco muertos; Irak dice que la causa es desconocida.",
+  "summary_en": "Two vehicles linked to Kataib Hezbollah exploded in Jurf al-Sakhar, south of Baghdad. Security sources report at least five dead; Iraq says the cause is unknown.",
+  "highlight_es": "Kataib Hezbolá",
+  "highlight_en": "Kataib Hezbollah",
+  "visual_label": "Jurf al Sajar",
+  "image_prompt": "Two pickup trucks parked on a dusty desert road at dusk near palm groves and an oil pipeline, thin smoke rising in the far distance, muted orange sky, wide cinematic view, no people",
+  "map": {
+    "focus": ["Iraq"],
+    "marker": {"lat": 32.87, "lon": 44.17, "label": "Jurf al Sajar"},
+    "labels": {"Iraq": "Irak"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué explotaron vehículos de una milicia proiraní cerca de Bagdad?",
+    "context_es": "Jurf al Sajar, en Babilonia, fue durante años un bastión de Kataib Hezbolá, milicia respaldada por Irán. El primer ministro Ali al Zaidi ordenó este mes disolver tres brigadas vinculadas al grupo, al que acusa de contrabando de petróleo; la milicia lo niega.",
+    "why_es": "Es el segundo ataque mortal en pocos días contra Kataib Hezbolá: el lunes, un ataque en Dhi Qar mató a un comandante del grupo y a tres iraníes. Según The Media Line, Teherán amenazó con represalias, lo que eleva la tensión en Irak.",
+    "next_es": "Nadie se ha atribuido la explosión y el Ejército iraquí dice que su causa es desconocida. Sigue abierta la pregunta de si Kataib Hezbolá acatará la orden del Gobierno de disolver sus brigadas.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Irak y Oriente Medio"
+  }
+}
