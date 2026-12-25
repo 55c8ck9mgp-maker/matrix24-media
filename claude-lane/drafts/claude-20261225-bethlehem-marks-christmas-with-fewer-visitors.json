@@ -1,0 +1,57 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-25T07:55:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261225-bethlehem-marks-christmas-with-fewer-visitors",
+  "category": "World",
+  "headline": "Bethlehem marks Christmas Eve with hundreds in Manger Square and far fewer foreign visitors",
+  "headline_es": "Belén celebra la Nochebuena con cientos de personas en la plaza del Pesebre y muchos menos turistas",
+  "caption_en": "Hundreds of people, mostly local Palestinians, gathered in Bethlehem's Manger Square on Christmas Eve, with far fewer international visitors than in past years. Latin Patriarch Cardinal Pierbattista Pizzaballa was set to lead Midnight Mass at the Church of the Nativity. Residents described tight checkpoints and a tourism economy hit hard by years of war.",
+  "caption_es": "Cientos de personas, en su mayoría palestinos de la zona, se reunieron en la plaza del Pesebre de Belén en Nochebuena, con muchos menos visitantes extranjeros que en años anteriores. El patriarca latino, el cardenal Pierbattista Pizzaballa, iba a presidir la Misa del Gallo en la iglesia de la Natividad. Los vecinos describieron controles estrictos y un turismo muy golpeado por años de guerra.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
+    "https://www.timesofisrael.com/bethlehem-celebrates-christmas-hoping-peace-will-prevail-after-years-of-war/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "AFP (via The Times of Israel)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Belén",
+    "#Bethlehem",
+    "#Navidad"
+  ],
+  "summary_es": "Cientos de personas llenaron la plaza del Pesebre en Nochebuena, con pocos turistas extranjeros. Pizzaballa iba a presidir la Misa del Gallo tras visitar Gaza.",
+  "summary_en": "Hundreds filled Manger Square on Christmas Eve, with few foreign tourists. Cardinal Pizzaballa was set to lead Midnight Mass after visiting Gaza.",
+  "highlight_es": "Belén",
+  "highlight_en": "Bethlehem",
+  "visual_label": "Belén",
+  "image_prompt": "Ancient stone church facade on a quiet town square at night, warm Christmas lights strung between old limestone buildings, a tall decorated Christmas tree, starry sky over distant hills, peaceful mood, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Palestine",
+      "Israel"
+    ],
+    "marker": {
+      "lat": 31.7,
+      "lon": 35.2,
+      "label": "Belén"
+    },
+    "labels": {
+      "Palestine": "Palestina",
+      "Israel": "Israel"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué la ciudad donde nació Jesús recibe tan pocos visitantes en Navidad?",
+    "context_es": "Belén, en Cisjordania ocupada, vive en gran parte del turismo. Según el municipio, citado por Al Jazeera, los huéspedes de hotel cayeron de 221.000 en el primer semestre de 2023 a unos 12.000 en el de 2026, y cerca de la mitad de sus hoteles están cerrados.",
+    "why_es": "Según Al Jazeera, la ciudad pierde casi 1,5 millones de dólares al día. Los controles israelíes alargan los viajes: un pastor luterano dijo que ir de Ramala a Belén lleva horas. AFP recuerda un año de violencia de colonos y la guerra con Irán.",
+    "next_es": "Pizzaballa, que visitó Gaza días antes, pidió que Belén sea la voz de los cristianos de allí. El alcalde, Hanna Hanania, dijo a AFP que no espera grandes cambios para la ciudad.",
+    "share_es": "Envíaselo a alguien que quiera saber cómo es hoy la Navidad en Belén"
+  }
+}

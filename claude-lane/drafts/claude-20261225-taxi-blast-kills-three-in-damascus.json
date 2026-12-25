@@ -1,0 +1,55 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-25T07:55:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261225-taxi-blast-kills-three-in-damascus",
+  "category": "Security / Geopolitics",
+  "headline": "Taxi explosion kills three and injures seven in Damascus's Mezzeh district",
+  "headline_es": "Una explosión en un taxi mata a tres personas y hiere a siete en el barrio de Mezzeh, en Damasco",
+  "caption_en": "An explosion in a taxi near a security checkpoint in the Mezzeh district of Damascus killed three people and injured seven on Thursday, Syria's health ministry told the state news agency SANA. Mezzeh, in the southwest of the capital, is home to diplomatic missions. Security forces cordoned off the area and opened an investigation; no group claimed responsibility.",
+  "caption_es": "Una explosión en un taxi cerca de un puesto de control de seguridad en el barrio de Mezzeh, en Damasco, mató a tres personas e hirió a siete el jueves, según informó el Ministerio de Salud sirio a la agencia estatal SANA. Mezzeh, en el suroeste de la capital, alberga misiones diplomáticas. Las fuerzas de seguridad acordonaron la zona y abrieron una investigación; ningún grupo se atribuyó el ataque.",
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/syria-says-three-killed-in-damascus-car-blast-3017669",
+    "https://www.rudaw.net/english/categories/syria/1080761/three-killed-seven-injured-in-taxi-explosion-in-damascus-health-ministry"
+  ],
+  "source_names": [
+    "AFP (via Arab News)",
+    "Rudaw"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Siria",
+    "#Syria",
+    "#Damasco"
+  ],
+  "summary_es": "Una explosión en un taxi junto a un control de seguridad en Mezzeh, zona de embajadas de Damasco, dejó tres muertos y siete heridos. Se investiga la causa.",
+  "summary_en": "A taxi exploded near a security checkpoint in Mezzeh, an embassy district of Damascus, killing three and injuring seven. The cause is under investigation.",
+  "highlight_es": "mata a tres personas",
+  "highlight_en": "kills three",
+  "visual_label": "Damasco",
+  "image_prompt": "Wide view of a city street in an old Middle Eastern capital at dusk, beige apartment blocks, a cordon tape across an empty road, a distant security checkpoint barrier, soft haze, muted colours, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Syria"
+    ],
+    "marker": {
+      "lat": 33.5,
+      "lon": 36.25,
+      "label": "Mezzeh, Damasco"
+    },
+    "labels": {
+      "Syria": "Siria"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué siguen las explosiones en Damasco dos años después de la caída de Asad?",
+    "context_es": "Las nuevas autoridades sirias llegaron al poder tras el derrocamiento de Bashar al Asad en diciembre de 2024. Según AFP, este año hubo otros ataques: un coche bomba en Jaramana mató a dos personas el mes pasado y un atentado en un café dejó 10 muertos en julio.",
+    "why_es": "Mezzeh alberga embajadas, oficinas de la ONU e instalaciones militares. Según AFP, garantizar la seguridad sigue siendo un reto clave para las nuevas autoridades; Rudaw lo vincula a los esfuerzos del presidente Ahmed al Sharaa por estabilizar el país.",
+    "next_es": "Las fuerzas de seguridad abrieron una investigación y aún no han revelado la causa de la explosión. Una fuente de seguridad dijo a AFP que había un explosivo en el maletero del taxi. Uno de los heridos está grave.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}

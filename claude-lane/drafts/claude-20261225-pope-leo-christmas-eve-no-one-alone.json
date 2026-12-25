@@ -1,0 +1,35 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-25T07:55:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261225-pope-leo-christmas-eve-no-one-alone",
+  "category": "World",
+  "headline": "Pope Leo tells Christmas Eve Mass that with Jesus' birth no one is alone",
+  "headline_es": "El papa León dice en la misa de Nochebuena que con el nacimiento de Jesús nadie está solo",
+  "caption_en": "Pope Leo XIV celebrated Christmas Eve Mass in St. Peter's Basilica, his second as pope, telling the faithful that the Lord is a companion on life's journey and that people are no longer alone. He urged charity, humility and service to the wounded and humiliated. He is due to give the Urbi et Orbi blessing at midday on Christmas Day.",
+  "caption_es": "El papa León XIV celebró la misa de Nochebuena en la basílica de San Pedro, la segunda de su pontificado, y dijo a los fieles que el Señor es un compañero en el camino de la vida y que ya no están solos. Pidió caridad, humildad y servicio a los heridos y humillados. Está previsto que imparta la bendición Urbi et Orbi a mediodía del día de Navidad.",
+  "source_urls": [
+    "https://www.americamagazine.org/news/2026/12/24/pope-leo-with-jesus-birth-no-one-is-alone-to-face-lifes-struggles/",
+    "https://www.ncronline.org/christmas-pope-leo-leans-pro-human-message"
+  ],
+  "source_names": [
+    "Catholic News Service (via America Magazine)",
+    "National Catholic Reporter"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#PapaLeón",
+    "#PopeLeo",
+    "#Navidad"
+  ],
+  "summary_es": "En su segunda misa de Nochebuena como papa, León XIV dijo que con Jesús nadie afronta solo las dificultades y pidió caridad y humildad.",
+  "summary_en": "At his second Christmas Eve Mass as pope, Leo XIV said that with Jesus no one faces life's struggles alone, and urged charity and humility.",
+  "highlight_es": "nadie está solo",
+  "highlight_en": "no one is alone",
+  "visual_label": "Vaticano",
+  "image_prompt": "Interior of a vast Renaissance basilica at night, golden candlelight, tall marble columns and a high dome, rows of lit candles near the altar, warm festive atmosphere, wide cinematic view, no identifiable people, no text, no logos"
+}
