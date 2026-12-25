@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261225-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-25T20:39:13.053Z",
   "category": "Security / Geopolitics",
   "headline": "Map of the day: Finland says object its jets shot down was highly likely a Russian cruise missile",
@@ -55,7 +55,7 @@
     "story_id": "claude-20261225-finland-says-downed-object-likely-russian-missile"
   },
   "publish_attempt_id": "2ce8a6c4-7c3b-4a8d-99c7-5089e7e7cff0",
-  "ig_media_id": null,
+  "ig_media_id": "18099424646191761",
   "history": [
     {
       "at": "2026-12-25T20:39:13.053Z",
@@ -65,7 +65,14 @@
       "at": "2026-12-25T20:39:13.053Z",
       "event": "reserved",
       "publish_attempt_id": "2ce8a6c4-7c3b-4a8d-99c7-5089e7e7cff0"
+    },
+    {
+      "at": "2026-12-25T20:43:57.894Z",
+      "event": "published",
+      "publish_attempt_id": "2ce8a6c4-7c3b-4a8d-99c7-5089e7e7cff0",
+      "ig_media_id": "18099424646191761"
     }
   ],
-  "reserved_at": "2026-12-25T20:39:13.053Z"
+  "reserved_at": "2026-12-25T20:39:13.053Z",
+  "permalink": "https://www.instagram.com/p/DhYqdLBAcYQ/"
 }
