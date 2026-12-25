@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-north-cyprus-opposition-agrees-coalition-government",
+  "status": "draft",
+  "created_at": "2026-12-25T19:56:00Z",
+  "category": "World",
+  "headline": "Pro-reunification parties agree to form a coalition government in northern Cyprus",
+  "headline_es": "Partidos a favor de la reunificación acuerdan formar gobierno en el norte de Chipre",
+  "caption_en": "The Republican Turkish Party (CTP), which won 25 of 50 seats in the December 6 election in the Turkish Cypriot north, agreed on Friday to govern with the Communal Democracy Party (TDP) and its three lawmakers. Led by Sila Usar Incirli, the coalition replaces the nationalist UBP-led government. Both the new government and President Tufan Erhurman support reunifying Cyprus.",
+  "caption_es": "El Partido Republicano Turco (CTP), que ganó 25 de los 50 escaños en las elecciones del 6 de diciembre en el norte turcochipriota, acordó el viernes gobernar con el Partido de la Democracia Comunal (TDP) y sus tres diputados. Encabezada por Sila Usar Incirli, la coalición sustituye al gobierno nacionalista liderado por el UBP. Tanto el nuevo gobierno como el presidente Tufan Erhurman apoyan la reunificación de Chipre.",
+  "source_urls": [
+    "https://www.arabnews.com/world/pro-unification-opposition-agrees-to-form-northern-cyprus-government-3017787",
+    "https://www.turkiyetoday.com/nation/opposition-parties-agree-to-form-coalition-government-in-turkish-cyprus-3235254"
+  ],
+  "source_names": ["AFP (Arab News)", "Türkiye Today"],
+  "hashtags": ["#Chipre", "#Cyprus", "#MATRIX24"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El CTP y el TDP sumarán 28 de los 50 escaños del Parlamento turcochipriota y reemplazarán al gobierno nacionalista del UBP.",
+  "summary_en": "The CTP and TDP will hold 28 of the 50 seats in the Turkish Cypriot parliament, replacing the nationalist UBP-led government.",
+  "highlight_es": "formar gobierno",
+  "highlight_en": "coalition government",
+  "visual_label": "Nicosia",
+  "image_prompt": "Old stone parliament building with arched windows in a Mediterranean city at golden hour, palm trees and empty plaza, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["N. Cyprus", "Cyprus"],
+    "marker": {"lat": 35.19, "lon": 33.36, "label": "Nicosia"},
+    "labels": {"N. Cyprus": "Norte de Chipre", "Cyprus": "Chipre"}
+  },
+  "explainer": {
+    "hook_es": "¿Puede este nuevo gobierno acercar la reunificación de Chipre?",
+    "context_es": "Chipre está dividida desde 1974, cuando Turquía invadió el tercio norte. La autoproclamada república turcochipriota, de 1983, solo la reconoce Turquía; el sur está en la UE. El CTP ganó 25 de 50 escaños el 6 de diciembre.",
+    "why_es": "Por primera vez desde 2019, el gobierno y la presidencia del norte apoyan una solución federal. El presidente Erhurman dirige las conversaciones auspiciadas por la ONU. El gobierno saliente del UBP defendía dos Estados.",
+    "next_es": "Incirli debe presentar la lista de su gobierno al presidente Erhurman en los próximos días. Queda abierto cómo influirá el cambio en las conversaciones de la ONU.",
+    "share_es": "Envíaselo a alguien que siga la política del Mediterráneo"
+  }
+}

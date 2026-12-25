@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-air-strike-hits-fuel-ship-at-yemen-port",
+  "status": "draft",
+  "created_at": "2026-12-25T19:56:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Air strike hits fuel ship at Yemen's Ras Isa port; Houthi TV says two killed",
+  "headline_es": "Un ataque aéreo alcanza un buque de combustible en el puerto yemení de Ras Isa",
+  "caption_en": "An air strike on Friday hit a vessel trying to unload fuel at Ras Isa, a Red Sea port in Houthi-held Yemen, two Yemeni military sources told Reuters. Houthi-run Al Masirah TV said two people were killed and 10 wounded and blamed Saudi Arabia, which did not immediately comment. Fighting between the Houthis and the Saudi-led coalition resumed in July after a UN-mediated truce from 2022.",
+  "caption_es": "Un ataque aéreo alcanzó el viernes un buque que intentaba descargar combustible en Ras Isa, un puerto del mar Rojo en la zona de Yemen controlada por los hutíes, según dos fuentes militares yemeníes citadas por Reuters. La televisión hutí Al Masirah informó de dos muertos y 10 heridos y culpó a Arabia Saudí, que no comentó de inmediato. Los combates entre los hutíes y la coalición liderada por Riad se reanudaron en julio tras una tregua de la ONU de 2022.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+    "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
+  ],
+  "source_names": ["Al Jazeera", "The New Arab"],
+  "hashtags": ["#Yemen", "#MarRojo", "#RedSea", "#MATRIX24"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Ras Isa es una entrada clave de combustible para las zonas hutíes. La extensión de los daños no está clara.",
+  "summary_en": "Ras Isa is a key fuel entry point for Houthi-held areas. The extent of the damage is unclear.",
+  "highlight_es": "buque de combustible",
+  "highlight_en": "fuel ship",
+  "visual_label": "Ras Isa",
+  "image_prompt": "Fuel tanker moored at an oil terminal jetty on a hazy Red Sea coastline, storage tanks and pipelines on the shore, distant smoke on the horizon, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["Yemen"],
+    "marker": {"lat": 15.12, "lon": 42.6, "label": "Ras Isa"},
+    "labels": {"Yemen": "Yemen"}
+  }
+}
