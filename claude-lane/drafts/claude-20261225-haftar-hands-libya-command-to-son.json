@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-haftar-hands-libya-command-to-son",
+  "status": "draft",
+  "created_at": "2026-12-25T13:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Libya's Khalifa Haftar hands command of eastern forces to his son Saddam",
+  "headline_es": "Jalifa Haftar entrega a su hijo Saddam el mando de las fuerzas del este de Libia",
+  "caption_en": "Eastern Libya's commander Khalifa Haftar said on December 24, in an address marking 75 years of Libyan independence, that he is handing command of the armed forces to his son Saddam. The eastern-based parliament named Saddam commander-in-chief earlier this week; the Tripoli-based parliament rejected the move, while the United States called it an opportunity to unify Libya's institutions.",
+  "caption_es": "El comandante del este de Libia, Jalifa Haftar, anunció el 24 de diciembre, en un discurso por los 75 años de la independencia libia, que entrega el mando de las fuerzas armadas a su hijo Saddam. El Parlamento con sede en el este nombró a Saddam comandante en jefe a principios de esta semana; el Parlamento con sede en Trípoli rechazó la decisión, mientras que Estados Unidos la calificó de oportunidad para unificar las instituciones libias.",
+  "source_urls": [
+    "https://www.thestar.com.my/news/world/2026/12/25/libya039s-khalifa-haftar-hands-command-over-divided-country039s-east-to-his-son",
+    "https://en.yenisafak.com/world/haftar-hands-eastern-libya-army-command-to-son-saddam-3727141"
+  ],
+  "source_names": ["Reuters (The Star)", "Anadolu (Yeni Safak)"],
+  "hashtags": ["#Libia", "#Libya", "#Haftar", "#MATRIX24"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Jalifa Haftar cede el mando de las fuerzas que controlan el este, gran parte del sur y la mayoría de los campos petroleros de Libia.",
+  "summary_en": "Khalifa Haftar passes command of the forces that control Libya's east, much of the south and most of its oilfields.",
+  "highlight_es": "su hijo Saddam",
+  "highlight_en": "his son Saddam",
+  "visual_label": "Bengasi",
+  "image_prompt": "Empty military parade ground at dusk on the Mediterranean coast, desert sand drifting across the asphalt, distant oil field flare on the horizon, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["Libya"],
+    "marker": {"lat": 32.12, "lon": 20.07, "label": "Bengasi"},
+    "labels": {"Libya": "Libia"}
+  },
+  "explainer": {
+    "hook_es": "¿Quién manda ahora en el este de Libia y en la mayoría de sus campos petroleros?",
+    "context_es": "Libia está dividida desde 2011, cuando una revuelta apoyada por la OTAN derrocó a Gadafi. Hay un gobierno reconocido internacionalmente en Trípoli y una administración rival en el este respaldada por Jalifa Haftar, que en 2025 nombró a Saddam su número dos.",
+    "why_es": "Las fuerzas de Haftar controlan el este, gran parte del sur y la mayoría de los campos petroleros. Según Reuters, algunos analistas advierten que el relevo puede complicar la unificación militar; Estados Unidos lo ve como una oportunidad para avanzar en ella.",
+    "next_es": "Los esfuerzos internacionales se centran en unificar las instituciones rivales y celebrar elecciones nacionales. Queda abierto si el relevo acercará o alejará ese objetivo, tras el rechazo del Parlamento de Trípoli.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en el norte de África"
+  }
+}

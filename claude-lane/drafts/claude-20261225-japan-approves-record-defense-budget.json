@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-japan-approves-record-defense-budget",
+  "status": "draft",
+  "created_at": "2026-12-25T13:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Japan's cabinet approves record budget with 13.4 trillion yen for defense",
+  "headline_es": "El Gobierno de Japón aprueba un presupuesto récord con 13,4 billones de yenes para defensa",
+  "caption_en": "Prime Minister Sanae Takaichi's cabinet approved a record 151.7 trillion yen budget proposal for the coming fiscal year on December 25, including a record 13.4 trillion yen for defense, up from a 9 trillion yen request last year. The money funds more counterstrike capabilities and artificial intelligence, amid frostier ties with Beijing and rising regional tensions.",
+  "caption_es": "El gabinete de la primera ministra Sanae Takaichi aprobó el 25 de diciembre una propuesta de presupuesto récord de 151,7 billones de yenes para el próximo año fiscal, con un récord de 13,4 billones para defensa, frente a los 9 billones solicitados el año pasado. El dinero financia más capacidad de contraataque e inteligencia artificial, en medio de relaciones más frías con Pekín y crecientes tensiones regionales.",
+  "source_urls": [
+    "https://www.malaymail.com/news/world/2026/12/25/japans-cabinet-approves-record-budget-for-2027-as-takaichi-boosts-defence-amid-regional-frictions/248441",
+    "https://www.hurriyetdailynews.com/japan-govt-approves-record-budget-request-for-fiscal-2027-230989"
+  ],
+  "source_names": ["AFP (Malay Mail)", "Hurriyet Daily News"],
+  "hashtags": ["#Japón", "#Japan", "#Defensa", "#MATRIX24"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Japón se ha comprometido a gastar 66,3 billones de yenes en defensa en los próximos cinco años, tras revisar la semana pasada su estrategia de seguridad nacional.",
+  "summary_en": "Japan has pledged 66.3 trillion yen for defense over the next five years, after overhauling its national security strategy last week.",
+  "highlight_es": "presupuesto récord",
+  "highlight_en": "record budget",
+  "visual_label": "Tokio",
+  "image_prompt": "Grey naval destroyer sailing on a calm Pacific sea at dawn, coastal radar station on a rocky island in the foreground, wide cinematic view, no people, no text, no flags or insignia",
+  "map": {
+    "focus": ["Japan"],
+    "marker": {"lat": 35.68, "lon": 139.69, "label": "Tokio"},
+    "labels": {"Japan": "Japón"}
+  }
+}

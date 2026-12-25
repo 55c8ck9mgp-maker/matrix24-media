@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-pope-leo-urbi-et-orbi-children-at-war",
+  "status": "draft",
+  "created_at": "2026-12-25T13:55:00Z",
+  "category": "World",
+  "headline": "Pope Leo's Christmas blessing laments children's suffering in Ukraine, Gaza and Sudan",
+  "headline_es": "El papa León lamenta en su bendición de Navidad el sufrimiento de niños en Ucrania, Gaza y Sudán",
+  "caption_en": "In his Christmas Day Urbi et Orbi message from the balcony of St. Peter's Basilica, Pope Leo XIV called for an awakening of the world's conscience before some 25,000 people. He named the suffering of children in Ukraine, Gaza and Sudan, and condemned grave violations of international humanitarian law and profit-driven societies.",
+  "caption_es": "En su mensaje Urbi et Orbi del día de Navidad, desde el balcón de la basílica de San Pedro, el papa León XIV pidió un despertar de la conciencia del mundo ante unas 25.000 personas. Mencionó el sufrimiento de los niños en Ucrania, Gaza y Sudán, y condenó las graves violaciones del derecho internacional humanitario y las sociedades movidas por el lucro.",
+  "source_urls": [
+    "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html",
+    "https://www.wusf.org/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message"
+  ],
+  "source_names": ["Vatican News", "AP (NPR/WUSF)"],
+  "hashtags": ["#PapaLeón", "#Navidad", "#UrbiEtOrbi", "#MATRIX24"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según el papa, en Ucrania los niños sufren frío y oscuridad, en Gaza falta ayuda humanitaria y en Sudán millones carecen de comida y medicinas.",
+  "summary_en": "The pope said children in Ukraine endure cold and darkness, Gaza lacks enough aid, and millions in Sudan lack food and medicine.",
+  "highlight_es": "sufrimiento de niños",
+  "highlight_en": "children's suffering",
+  "visual_label": "Urbi et Orbi",
+  "image_prompt": "Baroque basilica facade with a draped central balcony on a clear winter day, wide stone square below, soft golden light, wide cinematic view, no identifiable people, no text, no flags"
+}
