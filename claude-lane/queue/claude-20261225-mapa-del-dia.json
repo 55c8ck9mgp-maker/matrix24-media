@@ -1,0 +1,71 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261225-mapa-del-dia",
+  "status": "publishing",
+  "created_at": "2026-12-25T20:39:13.053Z",
+  "category": "Security / Geopolitics",
+  "headline": "Map of the day: Finland says object its jets shot down was highly likely a Russian cruise missile",
+  "headline_es": "El mapa del día: Finlandia dice que el objeto derribado era muy probablemente un misil de crucero ruso",
+  "caption_es": "🗺️ ¿Qué hacía un misil ruso con explosivos en el cielo de un país de la OTAN?\n\nFinlandia dice que el objeto derribado era muy probablemente un misil de crucero ruso. Según el presidente Stubb, el objeto derribado el miércoles sobre el centro de Finlandia era muy probablemente un misil ruso Kh-101 con explosivos.\n\n🔊 Sube el volumen y desliza: el contexto, por qué importa y qué viene ahora.\n\n📤 Envíaselo a alguien que siga la seguridad en Europa\n\nSigue a @matrix24global: el mundo explicado, cada día.",
+  "caption_en": "🗺️ Map of the day: Finland says object its jets shot down was highly likely a Russian cruise missile\nPresident Stubb says the object downed over central Finland on Wednesday was highly likely a Russian Kh-101 missile carrying explosives.",
+  "source_urls": [
+    "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+    "https://www.kyivpost.com/post/93947"
+  ],
+  "source_names": [
+    "AP (CBS News)",
+    "AFP (Kyiv Post)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ElMapaDelDia",
+    "#geopolitica",
+    "#noticias",
+    "#Finlandia",
+    "#Finland",
+    "#OTAN",
+    "#NATO"
+  ],
+  "media_format": "carousel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-1.jpg",
+  "carousel_urls": [
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-1.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-2.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-3.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-4.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-5.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261225-mapa-del-dia/slide-6.mp4"
+  ],
+  "map": {
+    "focus": [
+      "Finland",
+      "Russia"
+    ],
+    "marker": {
+      "lat": 63.37,
+      "lon": 25.57,
+      "label": "Pihtipudas"
+    },
+    "labels": {
+      "Finland": "Finlandia",
+      "Russia": "Rusia"
+    }
+  },
+  "mapa": {
+    "story_id": "claude-20261225-finland-says-downed-object-likely-russian-missile"
+  },
+  "publish_attempt_id": "2ce8a6c4-7c3b-4a8d-99c7-5089e7e7cff0",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-25T20:39:13.053Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-25T20:39:13.053Z",
+      "event": "reserved",
+      "publish_attempt_id": "2ce8a6c4-7c3b-4a8d-99c7-5089e7e7cff0"
+    }
+  ],
+  "reserved_at": "2026-12-25T20:39:13.053Z"
+}
