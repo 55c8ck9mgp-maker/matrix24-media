@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-fire-kills-13-at-brazil-retirement-home",
+  "status": "draft",
+  "created_at": "2026-12-26T03:05:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "Christmas night fire kills at least 13 at a retirement home in southern Brazil",
+  "headline_es": "Un incendio en Navidad mata al menos a 13 personas en un hogar de ancianos en el sur de Brasil",
+  "caption_en": "A fire at a retirement home in Porto Belo, on the coast of Brazil's Santa Catarina state, killed at least 13 people on Christmas night, according to the state fire department. Eight people were taken for medical treatment. Firefighters were called around 7:30 p.m. local time, and local authorities said parts of the building remained unsafe.",
+  "caption_es": "Un incendio en un hogar de ancianos en Porto Belo, en la costa del estado brasileño de Santa Catarina, mató al menos a 13 personas en la noche de Navidad, según el cuerpo de bomberos estatal. Ocho personas recibieron atención médica. Los bomberos fueron alertados hacia las 19:30 hora local, y las autoridades locales dijeron que partes del edificio seguían siendo inseguras.",
+  "source_urls": [
+    "https://english.news.cn/20261226/8aaa52a17d3a461f9c6026638108c21e/c.html",
+    "https://www.arabnews.com/world/retirement-home-fire-kills-14-injures-8-in-brazil-3017811"
+  ],
+  "source_names": ["Xinhua", "Arab News (AFP)"],
+  "hashtags": ["#MATRIX24", "#Brasil", "#Brazil", "#SantaCatarina", "#Incendio"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Al menos 13 personas murieron en el incendio de un hogar de ancianos en Porto Belo, Santa Catarina, en la noche de Navidad. Ocho fueron atendidas.",
+  "summary_en": "At least 13 people died in a Christmas night fire at a retirement home in Porto Belo, Santa Catarina. Eight were taken for treatment.",
+  "highlight_es": "hogar de ancianos",
+  "highlight_en": "retirement home",
+  "visual_label": "Porto Belo",
+  "image_prompt": "Fire engine with flashing lights parked outside a quiet two-storey residential building at night, light smoke drifting into a dark sky, coastal town with palm trees, wide cinematic view, no people",
+  "map": {
+    "focus": ["Brazil"],
+    "marker": {"lat": -27.16, "lon": -48.55, "label": "Porto Belo"},
+    "labels": {"Brazil": "Brasil"}
+  }
+}
