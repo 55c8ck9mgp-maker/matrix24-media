@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261226-mapa-del-dia",
-  "status": "publishing",
+  "status": "ready_to_publish",
   "created_at": "2026-12-26T19:28:54.041Z",
   "category": "Climate",
   "headline": "Map of the day: Paraguay declares a climate catastrophe as El Niño rains push its river past a 1983 record",
@@ -53,7 +53,7 @@
   "mapa": {
     "story_id": "claude-20261226-paraguay-declares-climate-catastrophe-over-floods"
   },
-  "publish_attempt_id": "cc97ee90-0a1b-46b0-98a3-7dfe7decaf61",
+  "publish_attempt_id": null,
   "ig_media_id": null,
   "history": [
     {
@@ -64,7 +64,13 @@
       "at": "2026-12-26T19:28:54.041Z",
       "event": "reserved",
       "publish_attempt_id": "cc97ee90-0a1b-46b0-98a3-7dfe7decaf61"
+    },
+    {
+      "at": "2026-12-26T19:34:31.445Z",
+      "event": "not_invoked",
+      "publish_attempt_id": "cc97ee90-0a1b-46b0-98a3-7dfe7decaf61",
+      "reason": "container_not_ready"
     }
   ],
-  "reserved_at": "2026-12-26T19:28:54.041Z"
+  "reserved_at": null
 }
