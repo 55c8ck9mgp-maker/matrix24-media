@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-paraguay-declares-climate-catastrophe-over-floods",
+  "status": "draft",
+  "created_at": "2026-12-26T14:05:00Z",
+  "category": "Climate",
+  "headline": "Paraguay declares a climate catastrophe as El Niño rains push its river past a 1983 record",
+  "headline_es": "Paraguay declara catástrofe climática y su río supera el récord de 1983 por El Niño",
+  "caption_en": "Paraguay's President Pedro Alliana has declared a 120-day climate catastrophe across the country and deployed the armed forces as El Niño rains cause deadly flooding. At least 26 people have died since early December and more than 40,000 families are affected. The Paraguay River at Asunción has risen above its 1983 record level.",
+  "caption_es": "El presidente de Paraguay, Pedro Alliana, declaró una catástrofe climática de 120 días en todo el país y desplegó a las Fuerzas Armadas ante las inundaciones mortales causadas por las lluvias de El Niño. Al menos 26 personas han muerto desde principios de diciembre y más de 40.000 familias están afectadas. El río Paraguay en Asunción superó su nivel récord de 1983.",
+  "summary_es": "Al menos 26 muertos y más de 40.000 familias afectadas. El río Paraguay superó en Asunción su récord de 1983 y las Fuerzas Armadas ayudan en las evacuaciones.",
+  "summary_en": "At least 26 dead and more than 40,000 families affected. The Paraguay River passed its 1983 record at Asunción, and troops are helping with evacuations.",
+  "highlight_es": "catástrofe climática",
+  "highlight_en": "climate catastrophe",
+  "visual_label": "Río Paraguay",
+  "image_prompt": "Wide river overflowing its banks into a low-lying riverside neighborhood under heavy grey rain clouds, flooded streets and rooftops, small rescue boats on brown water, wide cinematic view",
+  "map": {
+    "focus": ["Paraguay"],
+    "marker": {"lat": -25.2637, "lon": -57.5759, "label": "Asunción"},
+    "labels": {"Paraguay": "Paraguay"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué el río Paraguay está más alto que en la gran inundación de 1983?",
+    "context_es": "El 8 de diciembre una tormenta con vientos de más de 100 km/h golpeó Asunción y el centro del país. Desde entonces, las lluvias ligadas a El Niño, un calentamiento natural de las aguas del Pacífico tropical, han hecho crecer los ríos.",
+    "why_es": "Según la autoridad de puertos (ANNP), el río superó en Asunción la marca de mayo de 1983. Hay más de 230 albergues abiertos y, según AFP, preocupa que el principal vertedero de la capital, en parte inundado, se desborde.",
+    "next_es": "La declaratoria rige 120 días. El director de meteorología, Eduardo Mingo, prevé más lluvias este fin de semana y el siguiente, y advierte que el río seguirá subiendo.",
+    "share_es": "Envíaselo a alguien que tenga familia o amigos en Paraguay"
+  },
+  "source_urls": [
+    "https://www.yahoo.com/news/weather-news/articles/el-nino-rains-push-paraguay-172926076.html",
+    "https://www.aa.com.tr/en/greenline/climate-change/paraguay-declares-120-day-climate-catastrophe-due-to-el-nino/1832637",
+    "https://www.infobae.com/america/america-latina/2026/12/25/inundaciones-por-el-nino-en-paraguay-aumento-a-28-el-numero-de-muertos-y-hay-mas-de-200000-afectados/"
+  ],
+  "source_names": ["AFP", "Anadolu Agency", "Infobae"],
+  "hashtags": ["#MATRIX24", "#Paraguay", "#ElNiño", "#Clima"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
