@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-pakistan-closes-al-jazeera-islamabad-bureau",
+  "status": "draft",
+  "created_at": "2026-12-26T01:55:39Z",
+  "category": "World",
+  "headline": "Pakistan closes Al Jazeera's Islamabad bureau, citing expired permits",
+  "headline_es": "Pakistán cierra la oficina de Al Jazeera en Islamabad alegando permisos vencidos",
+  "caption_en": "Pakistan has closed Al Jazeera's Islamabad office after its Board of Investment said the liaison-office permits issued in 2016 and 2017 were no longer valid. The move follows a dispute over the network's coverage of a December militant attack on the Reko Diq mining project in Balochistan. Al Jazeera condemned the closure and called for it to be reversed.",
+  "caption_es": "Pakistán cerró la oficina de Al Jazeera en Islamabad después de que su Junta de Inversiones declarara que los permisos de la oficina de enlace, emitidos en 2016 y 2017, ya no eran válidos. La medida llega tras una disputa por la cobertura de la cadena de un ataque de militantes en diciembre contra el proyecto minero Reko Diq, en Baluchistán. Al Jazeera condenó el cierre y pidió que se revierta.",
+  "summary_es": "El Gobierno paquistaní cerró la oficina de Al Jazeera en Islamabad por permisos vencidos, tras una disputa sobre su cobertura de un ataque en Baluchistán.",
+  "summary_en": "Pakistan's government closed Al Jazeera's Islamabad office over expired permits, after a dispute over its coverage of an attack in Balochistan.",
+  "highlight_es": "Al Jazeera",
+  "highlight_en": "Al Jazeera",
+  "visual_label": "Islamabad",
+  "image_prompt": "Empty television newsroom at dusk with dark studio cameras, unlit monitors and a closed glass door, quiet modern office building, muted cinematic lighting, no people, no text or logos",
+  "map": {
+    "focus": ["Pakistan"],
+    "marker": {"lat": 33.69, "lon": 73.05, "label": "Islamabad"},
+    "labels": {"Pakistan": "Pakistán"}
+  },
+  "source_urls": [
+    "https://www.clickondetroit.com/news/2026/12/25/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/",
+    "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeeras-office-over-failure-to-obtain-necessary-approval-to-continue-operating-3011050",
+    "https://network.aljazeera.net/en/press-releases/al-jazeera-condemns-closure-its-bureau-pakistan-and-calls-immediate-reversal"
+  ],
+  "source_names": ["Associated Press (via WDIV ClickOnDetroit)", "Arab News", "Al Jazeera Media Network"],
+  "hashtags": ["#MATRIX24", "#Pakistán", "#Pakistan", "#LibertadDePrensa", "#Noticias"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

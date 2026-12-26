@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-missiles-hit-kyiv-as-christmas-truce-ends",
+  "status": "draft",
+  "created_at": "2026-12-26T01:55:39Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian missiles hit Kyiv about an hour after the 48-hour Christmas truce ends",
+  "headline_es": "Misiles rusos golpean Kiev cerca de una hora después del fin de la tregua navideña",
+  "caption_en": "Kyiv Mayor Vitali Klitschko reported explosions in the capital early Saturday and urged residents to stay in shelters, about an hour after a US-brokered 48-hour Christmas truce expired. There was no immediate word on casualties. Ukraine and European leaders had asked for the truce to continue, but Moscow refused; both sides accused each other of violations during the pause.",
+  "caption_es": "El alcalde de Kiev, Vitali Klitschko, informó de explosiones en la capital en la madrugada del sábado y pidió a los vecinos permanecer en los refugios, cerca de una hora después de que expirara una tregua navideña de 48 horas mediada por Estados Unidos. No hubo información inmediata sobre víctimas. Ucrania y líderes europeos habían pedido prolongar la tregua, pero Moscú se negó; ambas partes se acusaron de violaciones durante la pausa.",
+  "summary_es": "Kiev sufrió un ataque con misiles poco después de que terminara la tregua navideña de 48 horas mediada por EE. UU. Rusia había rechazado prolongarla.",
+  "summary_en": "Kyiv came under missile attack shortly after the US-brokered 48-hour Christmas truce ended. Russia had rejected calls to extend it.",
+  "highlight_es": "Kiev",
+  "highlight_en": "Kyiv",
+  "visual_label": "Kiev",
+  "image_prompt": "Night skyline of a large European city with apartment blocks and a river, dim streetlights, an empty concrete air raid shelter entrance in the foreground, cold winter atmosphere, wide cinematic view",
+  "map": {
+    "focus": ["Ukraine"],
+    "marker": {"lat": 50.45, "lon": 30.52, "label": "Kiev"},
+    "labels": {"Ukraine": "Ucrania"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué volvieron los misiles a Kiev justo después de Navidad?",
+    "context_es": "EE. UU. medió una tregua de 48 horas por Navidad entre Rusia y Ucrania, la primera de tres pausas pactadas para las fiestas. Durante esos dos días no hubo grandes ataques, aunque ambos bandos se acusaron de miles de violaciones en el frente.",
+    "why_es": "Ucrania y líderes europeos pidieron mantener la tregua como paso hacia una paz más duradera, pero Moscú se negó. Según CBS News, las conversaciones lideradas por EE. UU. han avanzado poco, y el ataque marca el regreso de los misiles sobre la capital.",
+    "next_es": "Están previstas otras dos treguas: una por Año Nuevo y otra por la Navidad ortodoxa, el 7 de enero. Queda por ver si ambas partes las respetan.",
+    "share_es": "Envíaselo a alguien que siga la guerra en Ucrania"
+  },
+  "source_urls": [
+    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+    "https://www.aol.com/articles/christmas-truce-between-russia-ukraine-211446000.html"
+  ],
+  "source_names": ["CBS News / AFP", "BBC News (via AOL)"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#Kiev", "#Noticias"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
