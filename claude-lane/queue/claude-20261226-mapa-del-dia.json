@@ -1,0 +1,70 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-mapa-del-dia",
+  "status": "publishing",
+  "created_at": "2026-12-26T19:28:54.041Z",
+  "category": "Climate",
+  "headline": "Map of the day: Paraguay declares a climate catastrophe as El Niño rains push its river past a 1983 record",
+  "headline_es": "El mapa del día: Paraguay declara catástrofe climática y su río supera el récord de 1983 por El Niño",
+  "caption_es": "🗺️ ¿Por qué el río Paraguay está más alto que en la gran inundación de 1983?\n\nParaguay declara catástrofe climática y su río supera el récord de 1983 por El Niño. Al menos 26 muertos y más de 40.000 familias afectadas. El río Paraguay superó en Asunción su récord de 1983 y las Fuerzas Armadas ayudan en las evacuaciones.\n\n🔊 Sube el volumen y desliza: el contexto, por qué importa y qué viene ahora.\n\n📤 Envíaselo a alguien que tenga familia o amigos en Paraguay\n\nSigue a @matrix24global: el mundo explicado, cada día.",
+  "caption_en": "🗺️ Map of the day: Paraguay declares a climate catastrophe as El Niño rains push its river past a 1983 record\nAt least 26 dead and more than 40,000 families affected. The Paraguay River passed its 1983 record at Asunción, and troops are helping with evacuations.",
+  "source_urls": [
+    "https://www.yahoo.com/news/weather-news/articles/el-nino-rains-push-paraguay-172926076.html",
+    "https://www.aa.com.tr/en/greenline/climate-change/paraguay-declares-120-day-climate-catastrophe-due-to-el-nino/1832637",
+    "https://www.infobae.com/america/america-latina/2026/12/25/inundaciones-por-el-nino-en-paraguay-aumento-a-28-el-numero-de-muertos-y-hay-mas-de-200000-afectados/"
+  ],
+  "source_names": [
+    "AFP",
+    "Anadolu Agency",
+    "Infobae"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ElMapaDelDia",
+    "#geopolitica",
+    "#noticias",
+    "#Paraguay",
+    "#ElNiño",
+    "#Clima"
+  ],
+  "media_format": "carousel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-1.jpg",
+  "carousel_urls": [
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-1.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-2.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-3.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-4.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-5.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261226-mapa-del-dia/slide-6.mp4"
+  ],
+  "map": {
+    "focus": [
+      "Paraguay"
+    ],
+    "marker": {
+      "lat": -25.2637,
+      "lon": -57.5759,
+      "label": "Asunción"
+    },
+    "labels": {
+      "Paraguay": "Paraguay"
+    }
+  },
+  "mapa": {
+    "story_id": "claude-20261226-paraguay-declares-climate-catastrophe-over-floods"
+  },
+  "publish_attempt_id": "cc97ee90-0a1b-46b0-98a3-7dfe7decaf61",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-26T19:28:54.041Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-26T19:28:54.041Z",
+      "event": "reserved",
+      "publish_attempt_id": "cc97ee90-0a1b-46b0-98a3-7dfe7decaf61"
+    }
+  ],
+  "reserved_at": "2026-12-26T19:28:54.041Z"
+}
