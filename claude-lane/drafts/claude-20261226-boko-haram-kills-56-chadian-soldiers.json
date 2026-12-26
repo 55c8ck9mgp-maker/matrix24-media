@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-boko-haram-kills-56-chadian-soldiers",
+  "status": "draft",
+  "created_at": "2026-12-26T20:25:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Boko Haram attack kills 56 Chadian soldiers in the Lake Chad region, army says",
+  "headline_es": "Un ataque de Boko Haram mata a 56 soldados de Chad en la región del lago Chad",
+  "caption_en": "Chad's army says Boko Haram fighters attacked a military patrol in the Lake Chad region on Thursday, killing 56 soldiers and wounding 145. Army spokesman Gen. Chanane Issakha Acheikh said on national television that more than 200 militants were killed, including four senior commanders. It is one of the deadliest attacks on Chad's military in recent years.",
+  "caption_es": "El ejército de Chad informó que combatientes de Boko Haram atacaron una patrulla militar en la región del lago Chad el jueves, con 56 soldados muertos y 145 heridos. El portavoz militar, el general Chanane Issakha Acheikh, dijo en la televisión nacional que más de 200 insurgentes murieron, entre ellos cuatro altos mandos. Es uno de los ataques más mortíferos contra las fuerzas armadas chadianas en los últimos años.",
+  "summary_es": "Boko Haram atacó una patrulla en la región del lago Chad: 56 soldados muertos y 145 heridos. El ejército dice que mató a más de 200 insurgentes.",
+  "summary_en": "Boko Haram attacked an army patrol in the Lake Chad region: 56 soldiers killed and 145 wounded. The army says more than 200 militants died.",
+  "highlight_es": "56 soldados",
+  "highlight_en": "56 Chadian soldiers",
+  "visual_label": "Lago Chad",
+  "image_prompt": "Vast marshy lake shore in the African Sahel at dusk, reeds and sandy islands, an empty dirt track and a distant military outpost with a watchtower under a hazy orange sky, wide cinematic view",
+  "map": {
+    "focus": ["Chad"],
+    "marker": {"lat": 13.4, "lon": 14.1, "label": "Lago Chad"},
+    "labels": {"Chad": "Chad"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué el lago Chad sigue siendo uno de los lugares más peligrosos de África?",
+    "context_es": "El lago Chad lo comparten Nigeria, Chad, Camerún y Níger. Es un bastión de Boko Haram y de su escisión ISWAP, que cruzan fronteras para atacar. En 2015 esos países crearon una fuerza conjunta, pero Níger anunció en 2025 que la abandonaba.",
+    "why_es": "Es uno de los peores golpes al ejército chadiano. En octubre de 2024 otro ataque en la zona mató al menos a 40 soldados. Según Al Jazeera, en los últimos meses crecieron los ataques de facciones de Boko Haram, sobre todo del lado de Níger.",
+    "next_es": "El ejército no anunció nuevas operaciones. Según Al Jazeera, la Unión Africana condenó el ataque y pidió una respuesta regional más fuerte y coordinada.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en el Sahel y África"
+  },
+  "source_urls": [
+    "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+    "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+  ],
+  "source_names": ["AP", "Al Jazeera"],
+  "hashtags": ["#MATRIX24", "#Chad", "#BokoHaram", "#Sahel", "#África"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

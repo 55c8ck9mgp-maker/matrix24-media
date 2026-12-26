@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-floods-landslides-kill-17-in-ecuador-esmeraldas",
+  "status": "draft",
+  "created_at": "2026-12-26T20:25:00Z",
+  "category": "Colombia / Latin America",
+  "headline": "Floods and landslides kill at least 17 in Ecuador's coastal Esmeraldas province",
+  "headline_es": "Inundaciones y deslaves dejan al menos 17 muertos en Esmeraldas, en la costa de Ecuador",
+  "caption_en": "At least 17 people have died in floods and landslides in Ecuador's northern coastal province of Esmeraldas, Infrastructure Minister Roberto Luque said on Friday. The deaths were in the cantons of Esmeraldas and Atacames after heavy rains that began on Thursday, and several roads remain blocked. Ecuador is under a 90-day state of emergency over El Niño, which the WMO calls the most intense since 1950.",
+  "caption_es": "Al menos 17 personas murieron por inundaciones y deslaves en la provincia costera de Esmeraldas, en el norte de Ecuador, informó el viernes el ministro de Infraestructura, Roberto Luque. Las muertes ocurrieron en los cantones de Esmeraldas y Atacames tras las fuertes lluvias que comenzaron el jueves, y varias carreteras siguen bloqueadas. Ecuador está en estado de excepción por 90 días por El Niño, que la OMM considera el más intenso desde 1950.",
+  "summary_es": "Lluvias que comenzaron el jueves causaron inundaciones y deslaves en Esmeraldas y Atacames. Hay al menos 17 muertos y varias carreteras bloqueadas.",
+  "summary_en": "Rains that began on Thursday caused floods and landslides in Esmeraldas and Atacames. At least 17 people died and several roads are blocked.",
+  "highlight_es": "17 muertos",
+  "highlight_en": "at least 17",
+  "visual_label": "Esmeraldas",
+  "image_prompt": "Muddy hillside on a tropical coast after a landslide, collapsed slope over a rural road, fallen trees and brown floodwater in the foreground, low heavy rain clouds, wide cinematic view",
+  "map": {
+    "focus": ["Ecuador"],
+    "marker": {"lat": 0.9682, "lon": -79.6517, "label": "Esmeraldas"},
+    "labels": {"Ecuador": "Ecuador"}
+  },
+  "explainer": {
+    "hook_es": "¿Qué está haciendo El Niño con la costa de Ecuador?",
+    "context_es": "Ecuador lleva meses de lluvias intensas por El Niño, el calentamiento del Pacífico tropical. Según la OMM, este episodio es el más intenso desde 1950. El presidente Daniel Noboa decretó este mes un estado de excepción de 90 días para liberar recursos.",
+    "why_es": "Según la Secretaría de Gestión de Riesgos, citada por Euronews, el clima extremo dejó más de 100 muertos en Ecuador entre finales de agosto y el 25 de diciembre. Las lluvias también han causado víctimas en Perú y Paraguay.",
+    "next_es": "El ministro Luque anunció que viajaría a Esmeraldas el sábado. Los equipos de emergencia siguen en la zona para dar ayuda, despejar carreteras y reparar infraestructura.",
+    "share_es": "Envíaselo a alguien que tenga familia en la costa de Ecuador"
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+    "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+  ],
+  "source_names": ["Al Jazeera", "Euronews"],
+  "hashtags": ["#MATRIX24", "#Ecuador", "#ElNiño", "#Esmeraldas", "#Clima"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
