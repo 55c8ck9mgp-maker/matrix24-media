@@ -1,0 +1,76 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261226-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-26T18:47:17.643Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-26",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-26",
+  "caption_es": "🔴 Paraguay declara catástrofe climática y su río supera el récord de 1983 por El Niño + 3 noticias más 👇\n\nResumen del día:\n1️⃣ Paraguay declara catástrofe climática y su río supera el récord de 1983 por El Niño\n2️⃣ Misiles rusos golpean Kiev cerca de una hora después del fin de la tregua navideña\n3️⃣ Finlandia dice que el objeto derribado era muy probablemente un misil de crucero ruso\n4️⃣ Un incendio en Navidad mata al menos a 13 personas en un hogar de ancianos en el sur de Brasil\n\n👉 Sigue a @matrix24global: el mundo en 1 minuto, cada día. ¿Qué noticia te preocupa más? Coméntalo 👇",
+  "caption_en": "🔴 Paraguay declares a climate catastrophe as El Niño rains push its river past a 1983 record + 3 more stories 👇\n\nToday's summary:\n1️⃣ Paraguay declares a climate catastrophe as El Niño rains push its river past a 1983 record\n2️⃣ Russian missiles hit Kyiv about an hour after the 48-hour Christmas truce ends\n3️⃣ Finland says object its jets shot down was highly likely a Russian cruise missile\n4️⃣ Christmas night fire kills at least 13 at a retirement home in southern Brazil",
+  "source_urls": [
+    "https://www.yahoo.com/news/weather-news/articles/el-nino-rains-push-paraguay-172926076.html",
+    "https://www.aa.com.tr/en/greenline/climate-change/paraguay-declares-120-day-climate-catastrophe-due-to-el-nino/1832637",
+    "https://www.infobae.com/america/america-latina/2026/12/25/inundaciones-por-el-nino-en-paraguay-aumento-a-28-el-numero-de-muertos-y-hay-mas-de-200000-afectados/",
+    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+    "https://www.aol.com/articles/christmas-truce-between-russia-ukraine-211446000.html",
+    "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+    "https://www.kyivpost.com/post/93947",
+    "https://english.news.cn/20261226/8aaa52a17d3a461f9c6026638108c21e/c.html",
+    "https://www.arabnews.com/world/retirement-home-fire-kills-14-injures-8-in-brazil-3017811"
+  ],
+  "source_names": [
+    "AFP",
+    "Anadolu Agency",
+    "Infobae",
+    "CBS News / AFP",
+    "BBC News (via AOL)",
+    "AP (CBS News)",
+    "AFP (Kyiv Post)",
+    "Xinhua",
+    "Arab News (AFP)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Paraguay",
+    "#ElNiño",
+    "#Clima",
+    "#Ucrania",
+    "#Ukraine",
+    "#Kiev",
+    "#Finlandia",
+    "#Finland",
+    "#OTAN",
+    "#NATO",
+    "#Brasil",
+    "#Brazil"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261226-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261226-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261226-paraguay-declares-climate-catastrophe-over-floods",
+      "claude-20261226-missiles-hit-kyiv-as-christmas-truce-ends",
+      "claude-20261225-finland-says-downed-object-likely-russian-missile",
+      "claude-20261226-fire-kills-13-at-brazil-retirement-home"
+    ],
+    "total_seconds": 75
+  },
+  "publish_attempt_id": "951f4716-df12-4193-a817-650857ec12bd",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-26T18:48:26.208Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-26T18:48:26.208Z",
+      "event": "reserved",
+      "publish_attempt_id": "951f4716-df12-4193-a817-650857ec12bd"
+    }
+  ],
+  "reserved_at": "2026-12-26T18:48:26.208Z"
+}
