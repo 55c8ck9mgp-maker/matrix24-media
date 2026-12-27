@@ -1,0 +1,49 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-stampede-before-tiakola-concert-kills-21",
+  "status": "draft",
+  "created_at": "2026-12-27T19:56:00Z",
+  "category": "World",
+  "headline": "Stampede before French rapper Tiakola's concert in Cameroon's capital kills at least 21",
+  "headline_es": "Una estampida antes del concierto del rapero Tiakola en Yaundé deja al menos 21 muertos",
+  "caption_en": "At least 21 people died in a stampede on Saturday evening as crowds headed to the Ngoa-Ekelle military stadium in Yaoundé, Cameroon, for a concert by French rapper Tiakola, authorities said on Sunday. Cameroon's territorial administration minister, Paul Atanga Nji, said the crush happened at the entrance and that emergency measures were deployed to help victims.",
+  "caption_es": "Al menos 21 personas murieron el sábado por la noche en una estampida cuando el público se dirigía al estadio militar de Ngoa-Ekelle, en Yaundé (Camerún), para un concierto del rapero francés Tiakola, informaron las autoridades el domingo. El ministro de Administración Territorial, Paul Atanga Nji, dijo que la avalancha se produjo en la entrada y que se activaron medidas de emergencia para atender a las víctimas.",
+  "source_urls": [
+    "https://www.wsls.com/news/world/2026/12/27/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon/",
+    "https://fr.euronews.com/2026/12/27/au-cameroun-au-moins-neuf-morts-dans-une-bousculade-devant-un-stade-avant-un-concert"
+  ],
+  "source_names": [
+    "AP (via WSLS)",
+    "Euronews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Camerún",
+    "#Cameroon",
+    "#Yaoundé",
+    "#Africa"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Al menos 21 muertos en una estampida a la entrada de un estadio de Yaundé antes de un concierto del rapero francés Tiakola.",
+  "summary_en": "At least 21 people died in a crush at the entrance of a Yaoundé stadium ahead of a concert by French rapper Tiakola.",
+  "highlight_es": "al menos 21 muertos",
+  "highlight_en": "kills at least 21",
+  "visual_label": "Yaundé",
+  "image_prompt": "Empty stadium entrance gates at dusk with metal barriers and scattered stage lights in the background, warm evening light, wide cinematic view, no people",
+  "map": {
+    "focus": [
+      "Cameroon"
+    ],
+    "marker": {
+      "lat": 3.87,
+      "lon": 11.52,
+      "label": "Yaundé"
+    },
+    "labels": {
+      "Cameroon": "Camerún"
+    }
+  }
+}

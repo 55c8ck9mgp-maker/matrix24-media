@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-violent-netanyahu-rally-in-tel-aviv",
+  "status": "draft",
+  "created_at": "2026-12-27T19:56:00Z",
+  "category": "World",
+  "headline": "Over 100 arrested as Netanyahu rally against Eisenkot's government turns violent in Tel Aviv",
+  "headline_es": "Más de 100 detenidos en Tel Aviv tras una protesta violenta convocada por Netanyahu",
+  "caption_en": "More than 100 people were arrested and dozens of police officers injured after thousands rallied in Tel Aviv on Saturday night at the call of former prime minister Benjamin Netanyahu against Prime Minister Gadi Eisenkot's new government. Police said protesters threw rocks and blocked a main road. Eisenkot convened a special National Security Council meeting on the violence.",
+  "caption_es": "Más de 100 personas fueron detenidas y decenas de policías resultaron heridos después de que miles de personas se manifestaran el sábado por la noche en Tel Aviv, convocadas por el ex primer ministro Benjamin Netanyahu contra el nuevo gobierno del primer ministro Gadi Eisenkot. La policía dijo que los manifestantes lanzaron piedras y bloquearon una vía principal. Eisenkot convocó una reunión especial del Consejo de Seguridad Nacional sobre la violencia.",
+  "source_urls": [
+    "https://www.clickondetroit.com/news/world/2026/12/27/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
+    "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+  ],
+  "source_names": [
+    "AP (via WDIV)",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Israel",
+    "#TelAviv",
+    "#Netanyahu",
+    "#Eisenkot"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Una protesta convocada por Netanyahu contra el gobierno de Eisenkot terminó con disturbios, más de 100 detenidos y decenas de policías heridos.",
+  "summary_en": "A Netanyahu-called rally against Eisenkot's government ended in clashes, more than 100 arrests and dozens of injured officers.",
+  "highlight_es": "Más de 100 detenidos",
+  "highlight_en": "Over 100 arrested",
+  "visual_label": "Tel Aviv",
+  "image_prompt": "Empty city highway at night lit by streetlights and blue police lights reflecting on wet asphalt, a water cannon truck parked in the distance, modern skyline, wide cinematic view, no people",
+  "map": {
+    "focus": [
+      "Israel"
+    ],
+    "marker": {
+      "lat": 32.08,
+      "lon": 34.78,
+      "label": "Tel Aviv"
+    },
+    "labels": {
+      "Israel": "Israel"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Netanyahu, ahora en la oposición, llama a sus seguidores a las calles?",
+    "context_es": "Netanyahu dejó el cargo de primer ministro y ahora lidera la oposición. Pidió a sus seguidores protestar contra el nuevo gobierno de Gadi Eisenkot. Una manifestación anterior, de más de 8.000 personas, ya terminó en disturbios con 43 policías heridos, según Al Jazeera.",
+    "why_es": "Según AP, los manifestantes cortaron durante horas la principal autopista de Tel Aviv. El ministro de Seguridad, Yair Golan, tiene su seguridad al nivel máximo tras amenazas de muerte, y la policía detuvo antes de la marcha a sospechosos de amenazar a cargos electos, según Al Jazeera.",
+    "next_es": "Eisenkot convocó una reunión especial del Consejo de Seguridad Nacional sobre violencia e incitación, y dijo que el gobierno no tolerará la violencia. También anunció que volverá a dar informes de seguridad a Netanyahu como líder opositor.",
+    "share_es": "Envíaselo a alguien que siga la política de Israel"
+  }
+}

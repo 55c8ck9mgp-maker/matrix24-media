@@ -1,0 +1,44 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-tanker-hit-by-projectile-off-saudi-arabia",
+  "status": "draft",
+  "created_at": "2026-12-27T19:56:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Tanker hit by unknown projectile off Saudi Arabia, sparking fire on deck, UKMTO says",
+  "headline_es": "Un petrolero es alcanzado por un proyectil desconocido frente a Arabia Saudí, según UKMTO",
+  "caption_en": "A tanker off the coast of Saudi Arabia was struck by an unknown projectile in its engine room on Sunday, causing a fire on the upper deck, the UK Maritime Trade Operations centre (UKMTO) said. The attack adds to a series of strikes on commercial shipping in the Gulf during the Iran war.",
+  "caption_es": "Un petrolero frente a la costa de Arabia Saudí fue alcanzado el domingo por un proyectil desconocido en la sala de máquinas, lo que provocó un incendio en la cubierta superior, informó el centro británico de Operaciones de Comercio Marítimo (UKMTO). El ataque se suma a una serie de golpes contra barcos comerciales en el Golfo durante la guerra con Irán.",
+  "source_urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/",
+    "https://tass.com/world/2241631"
+  ],
+  "source_names": [
+    "The National",
+    "TASS"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ArabiaSaudí",
+    "#Golfo",
+    "#Shipping",
+    "#Iran"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "UKMTO informa de que un proyectil desconocido alcanzó la sala de máquinas de un petrolero frente a Arabia Saudí y causó un incendio en cubierta.",
+  "summary_en": "UKMTO says an unknown projectile hit a tanker's engine room off Saudi Arabia, starting a fire on the upper deck.",
+  "highlight_es": "proyectil desconocido",
+  "highlight_en": "unknown projectile",
+  "visual_label": "Golfo Pérsico",
+  "image_prompt": "Oil tanker at sea under a hazy sky with a thin plume of smoke rising from its deck, calm grey water, distant coastline, wide cinematic view",
+  "map": {
+    "focus": [
+      "Saudi Arabia"
+    ],
+    "labels": {
+      "Saudi Arabia": "Arabia Saudí"
+    }
+  }
+}
