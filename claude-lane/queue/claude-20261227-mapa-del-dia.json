@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261227-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-27T19:52:57.255Z",
   "category": "World",
   "headline": "Map of the day: Serbia votes for a new president two weeks after deadly blasts at an explosives factory",
@@ -54,7 +54,7 @@
     "story_id": "claude-20261227-serbia-votes-for-new-president"
   },
   "publish_attempt_id": "6c226dff-fa44-4447-8119-9930cf5f8ef8",
-  "ig_media_id": null,
+  "ig_media_id": "18048914063832632",
   "history": [
     {
       "at": "2026-12-27T19:52:57.255Z",
@@ -64,7 +64,14 @@
       "at": "2026-12-27T19:52:57.255Z",
       "event": "reserved",
       "publish_attempt_id": "6c226dff-fa44-4447-8119-9930cf5f8ef8"
+    },
+    {
+      "at": "2026-12-27T19:58:57.562Z",
+      "event": "published",
+      "publish_attempt_id": "6c226dff-fa44-4447-8119-9930cf5f8ef8",
+      "ig_media_id": "18048914063832632"
     }
   ],
-  "reserved_at": "2026-12-27T19:52:57.255Z"
+  "reserved_at": "2026-12-27T19:52:57.255Z",
+  "permalink": "https://www.instagram.com/p/Dhdu4-JEnXP/"
 }
