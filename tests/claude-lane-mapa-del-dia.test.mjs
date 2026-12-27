@@ -203,6 +203,20 @@ test('createMedia: video children use media_type VIDEO and the long wait; images
   assert.deepEqual(calls, [['child', 'video'], ['wait', 60], ['child', 'image'], ['wait', 'default'], ['parent', 2]]);
 });
 
+test('createMedia: carousel parent with video children gets the long wait; image-only parent keeps the default', async () => {
+  const ig = {
+    async createChildContainer() { return { ok: true, containerId: 'c' }; },
+    async waitContainer() { return { ok: true }; },
+    async createCarouselContainer() { return { ok: true, containerId: 'p' }; },
+  };
+  const v = await createMedia(ig, { media_format: 'carousel', carousel_urls: ['https://a/1.mp4', 'https://a/2.jpg'] }, 'cap');
+  assert.deepEqual(v, { ok: true, containerId: 'p', waitOpts: { attempts: 60, intervalMs: 5000 } });
+  const i = await createMedia(ig, { media_format: 'carousel', carousel_urls: ['https://a/1.jpg', 'https://a/2.jpg'] }, 'cap');
+  assert.deepEqual(i, { ok: true, containerId: 'p' });
+  const failing = { ...ig, async createCarouselContainer() { return { ok: false, reason: 'http_400' }; } };
+  assert.deepEqual(await createMedia(failing, { media_format: 'carousel', carousel_urls: ['https://a/1.mp4'] }, 'cap'), { ok: false, reason: 'http_400' });
+});
+
 test('Instagram client: video child sends media_type VIDEO + video_url, image child unchanged', async () => {
   const { createInstagramClient } = await import('../scripts/instagram-graph.mjs');
   const sent = [];
