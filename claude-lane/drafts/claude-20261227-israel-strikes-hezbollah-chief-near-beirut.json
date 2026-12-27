@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-israel-strikes-hezbollah-chief-near-beirut",
+  "status": "draft",
+  "created_at": "2026-12-27T01:54:33Z",
+  "category": "Security / Geopolitics",
+  "headline": "Israel targets Hezbollah's chief of staff in its first strike near Beirut in months",
+  "headline_es": "Israel ataca al jefe de Estado Mayor de Hezbolá en su primer bombardeo cerca de Beirut en meses",
+  "caption_en": "Israel's military said it struck Bilal Abu Issa, described as Hezbollah's chief of staff, in an apartment building in Dawhet el Hoss, south of Beirut, on Saturday. It was not immediately clear whether he was killed, and Hezbollah made no immediate comment. It is the closest strike to the Lebanese capital since a ceasefire took effect in June.",
+  "caption_es": "El ejército de Israel dijo que atacó a Bilal Abu Issa, a quien describe como jefe de Estado Mayor de Hezbolá, en un edificio de apartamentos en Dawhet el Hoss, al sur de Beirut, el sábado. No quedó claro de inmediato si murió, y Hezbolá no hizo comentarios. Es el ataque más cercano a la capital libanesa desde que entró en vigor un alto el fuego en junio.",
+  "summary_es": "Israel bombardeó un edificio al sur de Beirut para atacar a Bilal Abu Issa, jefe de Estado Mayor de Hezbolá. No se sabe aún si murió.",
+  "summary_en": "Israel struck a building south of Beirut targeting Bilal Abu Issa, Hezbollah's chief of staff. Whether he was killed was not yet clear.",
+  "highlight_es": "jefe de Estado Mayor de Hezbolá",
+  "highlight_en": "Hezbollah's chief of staff",
+  "visual_label": "Beirut",
+  "image_prompt": "Hillside residential neighborhood of low-rise apartment buildings overlooking a Mediterranean coastal city at dusk, a thin column of grey smoke rising in the distance, hazy sky, wide cinematic view",
+  "map": {
+    "focus": ["Lebanon"],
+    "marker": {"lat": 33.8, "lon": 35.52, "label": "Dawhet el Hoss"},
+    "labels": {"Lebanon": "Líbano"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué un ataque cerca de Beirut inquieta, seis meses después del alto el fuego?",
+    "context_es": "La última guerra entre Israel y Hezbolá empezó el 2 de marzo. En junio se pactó un alto el fuego que pedía la retirada israelí y el desarme de Hezbolá, pero según AP ninguna de las dos cosas ocurrió. Israel aún ocupa parte del sur del Líbano.",
+    "why_es": "Según Reuters, es el ataque más cercano a la capital desde junio, y Israel ya había matado a los dos predecesores de Abu Issa. El Líbano vive además semanas de protestas de Hezbolá que han bloqueado carreteras, incluidos accesos al aeropuerto.",
+    "next_es": "Un oficial israelí dijo que en las próximas horas se sabría si Abu Issa murió. El primer ministro Gadi Eisenkot prometió desmantelar la capacidad militar de Hezbolá y no apresurar la retirada.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  },
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+    "https://gmanetwork.com/news/topstories/world/1013804/israeli-military-says-it-struck-hezbollah-s-chief-of-staff/story"
+  ],
+  "source_names": ["AP (PBS NewsHour)", "Reuters (GMA News)"],
+  "hashtags": ["#MATRIX24", "#Líbano", "#Israel", "#Hezbolá", "#Beirut"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

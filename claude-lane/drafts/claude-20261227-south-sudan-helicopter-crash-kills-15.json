@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-south-sudan-helicopter-crash-kills-15",
+  "status": "draft",
+  "created_at": "2026-12-27T01:54:33Z",
+  "category": "World",
+  "headline": "South Sudan military helicopter crashes on Christmas Day, killing all 15 on board",
+  "headline_es": "Un helicóptero militar se estrella en Sudán del Sur el día de Navidad y mueren sus 15 ocupantes",
+  "caption_en": "A South Sudanese military helicopter crashed on Christmas Day in Tonj East, Warrap state, killing all 15 people on board, army spokesman Lul Ruai Koang said. It had been evacuating people wounded in communal clashes and had landed at a local airstrip with an engine problem before crashing after taking off again. The army says it will set up a committee to investigate the cause.",
+  "caption_es": "Un helicóptero militar de Sudán del Sur se estrelló el día de Navidad en Tonj Este, estado de Warrap, y murieron las 15 personas a bordo, según el portavoz del ejército Lul Ruai Koang. Evacuaba a heridos de enfrentamientos entre comunidades y había aterrizado en una pista local por un problema en el motor antes de estrellarse al despegar de nuevo. El ejército dice que creará un comité para investigar la causa.",
+  "summary_es": "Un helicóptero del ejército que evacuaba heridos se estrelló en Warrap tras un problema técnico. Murieron sus 15 ocupantes.",
+  "summary_en": "An army helicopter evacuating wounded people crashed in Warrap state after a technical problem. All 15 on board were killed.",
+  "highlight_es": "15 ocupantes",
+  "highlight_en": "all 15 on board",
+  "visual_label": "Warrap",
+  "image_prompt": "Remote dirt airstrip in flat East African savanna under a dusty sky, a military transport helicopter parked on red earth, scattered acacia trees and a distant village of round thatched huts, wide cinematic view",
+  "map": {
+    "focus": ["S. Sudan"],
+    "marker": {"lat": 7.4, "lon": 29.0, "label": "Tonj Este"},
+    "labels": {"S. Sudan": "Sudán del Sur"}
+  },
+  "source_urls": [
+    "https://www.arabnews.com/world/military-helicopter-crash-in-south-sudan-kills-15-3017850",
+    "https://english.news.cn/20261226/f1ba051c25334be7a9d697e4a78f6404/c.html",
+    "https://eyeradio.org/15-killed-in-sspdf-helicopter-crash-in-warrap-maj-gen-lul-ruai/"
+  ],
+  "source_names": ["AFP (Arab News)", "Xinhua", "Eye Radio"],
+  "hashtags": ["#MATRIX24", "#SudánDelSur", "#SouthSudan", "#África"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
