@@ -51,7 +51,12 @@ export async function createMedia(ig, candidate, caption) {
       if (!w.ok) return { ok: false, reason: `carousel_child_${i}_${w.reason}` };
       ids.push(c.containerId);
     }
-    return ig.createCarouselContainer({ childIds: ids, caption });
+    const parent = await ig.createCarouselContainer({ childIds: ids, caption });
+    // A parent over video children can take minutes to reach FINISHED; the
+    // default 30 s wait released the 2026-12-26 mapa as container_not_ready.
+    // Still a private, read-only poll before the single publish call.
+    const hasVideo = (candidate.carousel_urls ?? []).some(u => /\.mp4(\?|$)/i.test(u));
+    return parent.ok && hasVideo ? { ...parent, waitOpts: { attempts: 60, intervalMs: 5000 } } : parent;
   }
   if (fmt === 'reel') {
     const c = await ig.createReelContainer({ videoUrl: candidate.video_url, caption });
