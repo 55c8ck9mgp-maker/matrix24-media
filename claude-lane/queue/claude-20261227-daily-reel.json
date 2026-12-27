@@ -1,0 +1,78 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-27T18:49:02.743Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-27",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-27",
+  "caption_es": "🔴 Serbia elige presidente dos semanas después de las explosiones mortales en una fábrica + 3 noticias más 👇\n\nResumen del día:\n1️⃣ Serbia elige presidente dos semanas después de las explosiones mortales en una fábrica\n2️⃣ Un helicóptero militar se estrella en Sudán del Sur el día de Navidad y mueren sus 15 ocupantes\n3️⃣ Inundaciones y deslaves dejan al menos 17 muertos en Esmeraldas, en la costa de Ecuador\n4️⃣ Un buque de guerra de EE. UU. es filmado frente a Cuba y La Habana eleva su alerta militar\n\n👉 Sigue a @matrix24global: el mundo en 1 minuto, cada día. ¿Qué noticia te preocupa más? Coméntalo 👇",
+  "caption_en": "🔴 Serbia votes for a new president two weeks after deadly blasts at an explosives factory + 3 more stories 👇\n\nToday's summary:\n1️⃣ Serbia votes for a new president two weeks after deadly blasts at an explosives factory\n2️⃣ South Sudan military helicopter crashes on Christmas Day, killing all 15 on board\n3️⃣ Floods and landslides kill at least 17 in Ecuador's coastal Esmeraldas province\n4️⃣ US Navy warship filmed off eastern Cuba as Havana raises its military readiness",
+  "source_urls": [
+    "https://www.news4jax.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/",
+    "https://uk.news.yahoo.com/serbia-votes-president-shadow-deadly-015809473.html",
+    "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+    "https://www.arabnews.com/world/military-helicopter-crash-in-south-sudan-kills-15-3017850",
+    "https://english.news.cn/20261226/f1ba051c25334be7a9d697e4a78f6404/c.html",
+    "https://eyeradio.org/15-killed-in-sspdf-helicopter-crash-in-warrap-maj-gen-lul-ruai/",
+    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+    "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+    "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+    "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+    "https://www.infobae.com/america/agencias/2026/12/27/domingo-27-de-diciembre-de-2026-0200-gmt/"
+  ],
+  "source_names": [
+    "AP (News4JAX)",
+    "AFP (Yahoo News UK)",
+    "Al Jazeera",
+    "AFP (Arab News)",
+    "Xinhua",
+    "Eye Radio",
+    "Euronews",
+    "ABC News",
+    "EFE (Infobae)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Serbia",
+    "#Elecciones",
+    "#Europa",
+    "#SudánDelSur",
+    "#SouthSudan",
+    "#África",
+    "#Ecuador",
+    "#ElNiño",
+    "#Esmeraldas",
+    "#Clima",
+    "#Cuba",
+    "#Caribe"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261227-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261227-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261227-serbia-votes-for-new-president",
+      "claude-20261227-south-sudan-helicopter-crash-kills-15",
+      "claude-20261226-floods-landslides-kill-17-in-ecuador-esmeraldas",
+      "claude-20261227-us-warship-spotted-off-eastern-cuba"
+    ],
+    "total_seconds": 75
+  },
+  "publish_attempt_id": "e126a3d2-253b-44d2-aa56-daef7c9b5167",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-27T18:51:54.944Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-27T18:51:54.944Z",
+      "event": "reserved",
+      "publish_attempt_id": "e126a3d2-253b-44d2-aa56-daef7c9b5167"
+    }
+  ],
+  "reserved_at": "2026-12-27T18:51:54.944Z"
+}
