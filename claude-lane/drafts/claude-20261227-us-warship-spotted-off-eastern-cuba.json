@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-us-warship-spotted-off-eastern-cuba",
+  "status": "draft",
+  "created_at": "2026-12-27T13:56:16Z",
+  "category": "Colombia / Latin America",
+  "headline": "US Navy warship filmed off eastern Cuba as Havana raises its military readiness",
+  "headline_es": "Un buque de guerra de EE. UU. es filmado frente a Cuba y La Habana eleva su alerta militar",
+  "caption_en": "Cruise ship passengers filmed the US Navy's USS Hershel \"Woody\" Williams off eastern Cuba on Thursday, as the Trump administration weighs possible military action against the island. US Southern Command says it is holding maritime and amphibious training in the Caribbean. Cuba's government says it is strengthening its defenses, and its UN ambassador warned against any attack.",
+  "caption_es": "Pasajeros de un crucero filmaron el jueves el buque USS Hershel \"Woody\" Williams de la Armada de EE. UU. frente al oriente de Cuba, mientras el gobierno de Trump evalúa una posible acción militar contra la isla. El Comando Sur dice que realiza entrenamientos marítimos y anfibios en el Caribe. El gobierno cubano afirma que refuerza sus defensas y su embajador ante la ONU advirtió contra cualquier ataque.",
+  "summary_es": "Un buque de la Armada de EE. UU. fue visto frente al oriente de Cuba. El Comando Sur habla de entrenamientos en el Caribe y La Habana dice que refuerza sus defensas.",
+  "summary_en": "A US Navy ship was seen off eastern Cuba. Southern Command cites Caribbean training, while Havana says it is strengthening its defenses.",
+  "highlight_es": "buque de guerra",
+  "highlight_en": "US Navy warship",
+  "visual_label": "Caribe",
+  "image_prompt": "Large grey naval support ship sailing on a calm turquoise Caribbean sea, helicopters parked on its flat deck, green coastline and hills in the distance, wide cinematic view, no flags, no text, no markings",
+  "map": {
+    "focus": ["Cuba"],
+    "marker": {"lat": 21.2, "lon": -76.4, "label": "Oriente de Cuba"},
+    "labels": {"Cuba": "Cuba"}
+  },
+  "explainer": {
+    "hook_es": "¿Qué hace un buque de guerra de EE. UU. frente a la costa de Cuba?",
+    "context_es": "El gobierno de Trump evalúa una posible acción militar contra Cuba. El 19 de diciembre, el presidente Díaz-Canel advirtió que la isla sería un \"infierno\" para cualquier agresor. Ahora su gobierno dice que eleva la preparación militar.",
+    "why_es": "Una acción militar afectaría a todo el Caribe. En EE. UU., legisladores de ambos partidos advierten contra un ataque sin aprobación del Congreso y varios dicen que Cuba no es una amenaza, según Al Jazeera y EFE.",
+    "next_es": "Según Al Jazeera, Trump dijo que decidirá en las próximas semanas si hace falta una operación militar. El Comando Sur, según ABC News, anunció que tropas irán pronto a Guantánamo a entrenar.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en el Caribe"
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+    "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+    "https://www.infobae.com/america/agencias/2026/12/27/domingo-27-de-diciembre-de-2026-0200-gmt/"
+  ],
+  "source_names": ["Al Jazeera", "ABC News", "EFE (Infobae)"],
+  "hashtags": ["#MATRIX24", "#Cuba", "#Caribe", "#EEUU"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-christmas-stampedes-kill-39-in-nigeria",
+  "status": "draft",
+  "created_at": "2026-12-27T13:56:16Z",
+  "category": "World",
+  "headline": "Two Christmas stampedes at gift and food handouts kill at least 39 in Nigeria",
+  "headline_es": "Dos estampidas en repartos navideños dejan al menos 39 muertos en Nigeria",
+  "caption_en": "At least 19 people died on Christmas Day in a crush at a charity food handout in Calabar, in Nigeria's Cross River State. A day later, about 20 people, mostly women, were killed in a stampede at the Bauchi state government house during a Christmas gathering where gifts were handed out. Amnesty International linked the disasters to Nigeria's economic hardship and food insecurity.",
+  "caption_es": "Al menos 19 personas murieron el día de Navidad en una avalancha durante un reparto benéfico de comida en Calabar, en el estado nigeriano de Cross River. Un día después, unas 20 personas, en su mayoría mujeres, murieron en una estampida en la sede del gobierno del estado de Bauchi durante un acto navideño con reparto de regalos. Amnistía Internacional vinculó las tragedias a la crisis económica y la inseguridad alimentaria del país.",
+  "summary_es": "Dos avalanchas en repartos navideños, en Calabar y Bauchi, dejaron al menos 39 muertos en Nigeria en dos días.",
+  "summary_en": "Two crushes at Christmas handouts in Calabar and Bauchi killed at least 39 people in Nigeria in two days.",
+  "highlight_es": "39 muertos",
+  "highlight_en": "at least 39",
+  "visual_label": "Nigeria",
+  "image_prompt": "Closed metal gate of an official compound at dusk, scattered empty rice sacks and plastic bags on a dusty road, soft warm light, quiet and somber mood, no people, no text",
+  "map": {
+    "focus": ["Nigeria"],
+    "marker": {"lat": 10.31, "lon": 9.84, "label": "Bauchi"},
+    "labels": {"Nigeria": "Nigeria"}
+  },
+  "source_urls": [
+    "https://iol.co.za/news/world/2026-12-27-dozens-killed-in-back-to-back-christmas-food-stampedes-in-nigeria/",
+    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+    "https://www.thecable.ng/just-in-20-killed-many-injured-in-stampede-at-bauchi-government-house/"
+  ],
+  "source_names": ["AFP (IOL)", "AP (ABC News)", "TheCable"],
+  "hashtags": ["#MATRIX24", "#Nigeria", "#Africa", "#Navidad"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
