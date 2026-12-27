@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-serbia-votes-for-new-president",
+  "status": "draft",
+  "created_at": "2026-12-27T07:54:23Z",
+  "category": "World",
+  "headline": "Serbia votes for a new president two weeks after deadly blasts at an explosives factory",
+  "headline_es": "Serbia elige presidente dos semanas después de las explosiones mortales en una fábrica",
+  "caption_en": "More than 6.4 million Serbians can vote on Sunday in a presidential election with three candidates. Student-backed chemistry professor Radomir Saicic is seen as the frontrunner against outgoing interior minister Ivica Dacic and businessman Bogoljub Karic, while Aleksandar Vucic's party fielded no candidate. Campaigning was suspended after blasts at the Prva Iskra factory in Baric on Dec. 12 killed 20 people.",
+  "caption_es": "Más de 6,4 millones de serbios pueden votar este domingo en una elección presidencial con tres candidatos. El profesor de química Radomir Saicic, apoyado por los estudiantes, es visto como favorito frente al ministro del Interior saliente, Ivica Dacic, y el empresario Bogoljub Karic; el partido de Aleksandar Vucic no presentó candidato. La campaña se suspendió tras las explosiones del 12 de diciembre en la fábrica Prva Iskra de Baric, que mataron a 20 personas.",
+  "summary_es": "Tres candidatos compiten por la presidencia de Serbia. El profesor Radomir Saicic, apoyado por el movimiento estudiantil, es el favorito; el partido de Vucic no se presenta.",
+  "summary_en": "Three candidates are running for Serbia's presidency. Student-backed professor Radomir Saicic is the frontrunner; Vucic's party is not taking part.",
+  "highlight_es": "Serbia elige presidente",
+  "highlight_en": "Serbia votes",
+  "visual_label": "Serbia",
+  "image_prompt": "Empty polling station with wooden voting booths and a transparent ballot box on a table, soft winter morning light through tall windows, calm atmosphere, no people, no text",
+  "map": {
+    "focus": ["Serbia"],
+    "marker": {"lat": 44.787, "lon": 20.457, "label": "Belgrado"},
+    "labels": {"Serbia": "Serbia"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué la elección de hoy en Serbia marca el fin de una era?",
+    "context_es": "El partido de Aleksandar Vucic gobernó 14 años. Tras casi dos años de protestas estudiantiles, la lista de los estudiantes ganó las legislativas del 25 de octubre. Vucic no podía optar a un tercer mandato y su partido no presentó candidato.",
+    "why_es": "El presidente serbio tiene un papel mayormente ceremonial, pero propone al primer ministro y comanda las fuerzas armadas, según AFP. La votación llega tras las explosiones del 12 de diciembre en Baric, cuya causa aún se investiga.",
+    "next_es": "Las urnas cierran a las 20:00 hora local. Si ningún candidato supera el 50 %, los dos más votados irán a una segunda vuelta. Según AP, el nuevo gobierno no asumiría antes de mediados de enero.",
+    "share_es": "Envíaselo a alguien que siga la política en Europa"
+  },
+  "source_urls": [
+    "https://www.news4jax.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/",
+    "https://uk.news.yahoo.com/serbia-votes-president-shadow-deadly-015809473.html",
+    "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+  ],
+  "source_names": ["AP (News4JAX)", "AFP (Yahoo News UK)", "Al Jazeera"],
+  "hashtags": ["#MATRIX24", "#Serbia", "#Elecciones", "#Europa"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

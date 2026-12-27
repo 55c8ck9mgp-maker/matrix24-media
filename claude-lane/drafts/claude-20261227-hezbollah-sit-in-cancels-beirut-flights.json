@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261227-hezbollah-sit-in-cancels-beirut-flights",
+  "status": "draft",
+  "created_at": "2026-12-27T07:54:23Z",
+  "category": "Security / Geopolitics",
+  "headline": "Hezbollah's longest sit-in yet blocks Beirut airport road; dozens of flights cancelled",
+  "headline_es": "La protesta más larga de Hezbolá bloquea el acceso al aeropuerto de Beirut; cancelan decenas de vuelos",
+  "caption_en": "Hezbollah supporters blocked the road to Beirut's international airport for hours on Saturday in their longest sit-in yet, after a two-day pause for Christmas. Middle East Airlines cancelled more than 30 flights scheduled for Sunday. The group is protesting to reverse government decisions that ban its military activities.",
+  "caption_es": "Simpatizantes de Hezbolá bloquearon durante horas el sábado la carretera al aeropuerto internacional de Beirut, en su protesta más larga hasta ahora, tras una pausa de dos días por Navidad. Middle East Airlines canceló más de 30 vuelos previstos para el domingo. El grupo protesta para que el gobierno revierta las decisiones que prohíben sus actividades militares.",
+  "summary_es": "Una sentada de Hezbolá cortó durante horas el acceso al aeropuerto de Beirut. Middle East Airlines canceló más de 30 vuelos del domingo.",
+  "summary_en": "A Hezbollah sit-in cut access to Beirut's airport for hours. Middle East Airlines cancelled more than 30 Sunday flights.",
+  "highlight_es": "aeropuerto de Beirut",
+  "highlight_en": "Beirut airport",
+  "visual_label": "Beirut",
+  "image_prompt": "Empty airport departure board area and a parked passenger jet on a quiet tarmac at dawn, Mediterranean coastal city in the background, a road blocked by mounds of sand and rubble in the foreground, wide cinematic view, no people, no text",
+  "map": {
+    "focus": ["Lebanon"],
+    "marker": {"lat": 33.82, "lon": 35.49, "label": "Aeropuerto Beirut"},
+    "labels": {"Lebanon": "Líbano"}
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+    "https://www.jpost.com/middle-east/article-919425"
+  ],
+  "source_names": ["Al Jazeera", "Reuters (The Jerusalem Post)"],
+  "hashtags": ["#MATRIX24", "#Líbano", "#Beirut", "#Hezbolá"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
