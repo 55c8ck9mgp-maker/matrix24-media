@@ -1,0 +1,48 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-28T08:00:21Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261228-leverkusen-building-collapse-leaves-11-missing",
+  "category": "World",
+  "headline": "Apartment building collapses in Germany's Leverkusen, leaving 11 people missing",
+  "headline_es": "Se derrumba un edificio de viviendas en Leverkusen, Alemania, y hay 11 desaparecidos",
+  "caption_en": "A four-storey residential building collapsed early Monday in the Alkenrath area of Leverkusen, in western Germany, and firefighters believe 11 people are missing, the fire brigade said. One person was rescued. The cause is not yet known; broadcaster WDR reported that police received reports of an explosion in the area.",
+  "caption_es": "Un edificio residencial de cuatro plantas se derrumbó la madrugada del lunes en el barrio de Alkenrath, en Leverkusen, al oeste de Alemania, y los bomberos creen que hay 11 personas desaparecidas. Una persona fue rescatada. La causa aún no se conoce; la cadena WDR informó que la policía recibió reportes de una explosión en la zona.",
+  "source_urls": [
+    "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing",
+    "https://bnonews.com/index.php/2026/12/11-missing-after-apartment-building-collapses-in-germany/"
+  ],
+  "source_names": [
+    "South China Morning Post (dpa)",
+    "BNO News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Alemania",
+    "#Leverkusen",
+    "#Germany"
+  ],
+  "summary_es": "Un edificio de cuatro plantas colapsó en Leverkusen. Los bomberos buscan a 11 desaparecidos entre los escombros y rescataron a una persona.",
+  "summary_en": "A four-storey building collapsed in Leverkusen. Firefighters are searching the rubble for 11 missing people; one was rescued.",
+  "highlight_es": "11 desaparecidos",
+  "highlight_en": "11 people missing",
+  "visual_label": "Leverkusen",
+  "image_prompt": "Night scene of rescue vehicles with flashing lights on a quiet European residential street, floodlights illuminating a pile of rubble, rescue equipment, wide view, no recognizable people",
+  "map": {
+    "focus": [
+      "Germany"
+    ],
+    "marker": {
+      "lat": 51.03,
+      "lon": 7.02,
+      "label": "Leverkusen"
+    },
+    "labels": {
+      "Germany": "Alemania"
+    }
+  }
+}

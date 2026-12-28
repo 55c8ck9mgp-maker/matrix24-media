@@ -1,0 +1,57 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-28T08:00:21Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261228-us-strikes-havana-naval-shipyard",
+  "category": "Security / Geopolitics",
+  "headline": "Trump says US struck a military facility and naval shipyard in Cuba's Port of Havana",
+  "headline_es": "Trump dice que EE.UU. atacó una instalación militar y un astillero naval en el puerto de La Habana",
+  "caption_en": "President Trump said on social media early Monday that the US military launched a precision strike on a military facility and naval shipyard in the Port of Havana, which he said built attack drones. There was no immediate confirmation from Cuba and no casualty figures were reported. Trump warned of a much more severe attack if Cuba makes offensive moves against the US.",
+  "caption_es": "El presidente Trump dijo en redes sociales la madrugada del lunes que el ejército de EE.UU. lanzó un ataque de precisión contra una instalación militar y un astillero naval en el puerto de La Habana, donde, según él, se fabricaban drones de ataque. No hubo confirmación inmediata de Cuba ni cifras de víctimas. Trump advirtió de un ataque mucho más severo si Cuba hace movimientos ofensivos contra EE.UU.",
+  "source_urls": [
+    "https://www.yahoo.com/news/us/articles/trump-says-us-launched-strikes-073238072.html",
+    "https://www.jpost.com/international/article-919554"
+  ],
+  "source_names": [
+    "Associated Press (via Yahoo News)",
+    "The Jerusalem Post"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Cuba",
+    "#EstadosUnidos",
+    "#LaHabana"
+  ],
+  "summary_es": "Trump afirma que EE.UU. destruyó en La Habana un sitio donde, según él, se fabricaban drones. Cuba no confirmó el ataque de inmediato.",
+  "summary_en": "Trump says the US destroyed a Havana site he claims built attack drones. Cuba did not immediately confirm an attack.",
+  "highlight_es": "La Habana",
+  "highlight_en": "Port of Havana",
+  "visual_label": "La Habana",
+  "image_prompt": "Wide cinematic view of a Caribbean harbor at dawn, empty cranes and dry docks along the shore, a grey naval vessel far offshore, overcast sky, tense quiet atmosphere",
+  "map": {
+    "focus": [
+      "Cuba",
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 23.14,
+      "lon": -82.35,
+      "label": "La Habana"
+    },
+    "labels": {
+      "Cuba": "Cuba",
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Qué significa que EE.UU. haya atacado territorio cubano?",
+    "context_es": "Trump dice que el objetivo fue un sitio que construía y probaba drones de ataque. Según AP, es la confrontación más directa entre ambos países desde la invasión de Bahía de Cochinos en 1961.",
+    "why_es": "Según AP, el ataque llega el mismo año en que fuerzas especiales de EE.UU. capturaron a Nicolás Maduro. Irán, aliado de Cuba, condenó la acción como agresión militar, según The Jerusalem Post.",
+    "next_es": "Trump advirtió de un ataque más severo si Cuba responde, y el secretario Hegseth dijo que cualquier represalia tendrá fuerza abrumadora. Cuba aún no había confirmado el ataque.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en el Caribe"
+  }
+}

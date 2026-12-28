@@ -1,0 +1,57 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-28T08:00:21Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261228-hasina-heads-to-border-for-return",
+  "category": "World",
+  "headline": "Ousted Bangladesh PM Sheikh Hasina heads to Indian border in a bid to return home",
+  "headline_es": "La ex primera ministra de Bangladés Sheikh Hasina va a la frontera india para intentar volver",
+  "caption_en": "Sheikh Hasina, who fled Bangladesh in August 2024 and was sentenced to death in absentia in November 2025, travelled from Kolkata toward the Petrapole-Benapole border on Monday, her Awami League said. Bangladesh's government says she can return only through legal channels such as extradition and ordered security forces to stop any illegal entry. She rejects the verdict against her.",
+  "caption_es": "Sheikh Hasina, que huyó de Bangladés en agosto de 2024 y fue condenada a muerte en ausencia en noviembre de 2025, viajó el lunes desde Calcuta hacia el paso fronterizo de Petrapole-Benapole, según su partido, la Liga Awami. El gobierno de Bangladés dice que solo puede volver por vías legales, como la extradición, y ordenó a las fuerzas de seguridad impedir cualquier entrada ilegal. Ella rechaza el veredicto.",
+  "source_urls": [
+    "https://gulfnews.com/world/asia/sheikh-hasina-reaches-kolkata-heads-towards-petrapole-border-for-bangladesh-return-says-awami-league-1.500797783",
+    "https://www.indiatvnews.com/news/india/intense-surveillance-barricades-and-more-how-petrapole-border-is-preparing-for-sheikh-hasina-bangladesh-return-2026-12-28-1063007"
+  ],
+  "source_names": [
+    "Gulf News (IANS)",
+    "India TV (ANI, PTI)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Bangladesh",
+    "#India",
+    "#SheikhHasina"
+  ],
+  "summary_es": "Hasina, condenada a muerte en ausencia, se dirige a la frontera para volver. Daca dice que solo puede entrar por vías legales.",
+  "summary_en": "Hasina, sentenced to death in absentia, is heading to the border to return. Dhaka says she can only enter through legal channels.",
+  "highlight_es": "Sheikh Hasina",
+  "highlight_en": "Sheikh Hasina",
+  "visual_label": "Petrapole",
+  "image_prompt": "Land border crossing between two countries at dusk, barricades and checkpoint gates on a rural road lined with trees, floodlights and a hovering surveillance drone, wide view, no people in focus",
+  "map": {
+    "focus": [
+      "Bangladesh",
+      "India"
+    ],
+    "marker": {
+      "lat": 23.04,
+      "lon": 88.89,
+      "label": "Petrapole"
+    },
+    "labels": {
+      "Bangladesh": "Bangladés",
+      "India": "India"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué el regreso de Sheikh Hasina tiene en alerta a dos países?",
+    "context_es": "Hasina gobernó Bangladés 15 años hasta que una revuelta liderada por estudiantes la obligó a huir a India en agosto de 2024. En noviembre de 2025 un tribunal la condenó a muerte en ausencia por la represión de las protestas.",
+    "why_es": "Su partido, la Liga Awami, tiene prohibida la actividad política y ve su regreso como un impulso. Daca reforzó la seguridad con drones y suspendió el comercio por el paso de Benapole el 27 y 28 de diciembre.",
+    "next_es": "El gobierno de Bangladés dice que solo puede volver por vías legales, como la extradición. India no ha confirmado oficialmente su viaje a la frontera.",
+    "share_es": "Envíaselo a alguien que siga la política del sur de Asia"
+  }
+}
