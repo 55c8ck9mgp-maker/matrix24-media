@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261228-cuba-cuts-diplomatic-ties-with-us",
+  "status": "draft",
+  "created_at": "2026-12-28T19:55:35Z",
+  "category": "Colombia / Latin America",
+  "headline": "Cuba cuts diplomatic ties with the US and orders American diplomats out after Havana strikes",
+  "headline_es": "Cuba rompe relaciones con EE. UU. y expulsa a sus diplomáticos tras el ataque en La Habana",
+  "caption_en": "Cuba is cutting diplomatic relations with the United States and expelling all American diplomats, Foreign Minister Bruno Rodríguez said on Monday, hours after overnight US airstrikes on military sites at the Port of Havana. He said Cuba will also stop accepting deportation flights from the US. Havana denied developing offensive weapons and said it would respond forcefully to any further attack.",
+  "caption_es": "Cuba rompe sus relaciones diplomáticas con Estados Unidos y expulsará a todos los diplomáticos estadounidenses, anunció el lunes el canciller Bruno Rodríguez, horas después de los bombardeos nocturnos de EE. UU. contra instalaciones militares del puerto de La Habana. Dijo que Cuba también dejará de aceptar vuelos de deportación desde EE. UU. La Habana negó desarrollar armas ofensivas y afirmó que responderá con fuerza a cualquier nuevo ataque.",
+  "source_urls": [
+    "https://www.wptv.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike",
+    "https://www.yahoo.com/news/politics/articles/cuba-severs-us-diplomatic-ties-152534384.html",
+    "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+  ],
+  "source_names": ["AP via Scripps News (WPTV)", "Investing.com via Yahoo News", "Al Jazeera"],
+  "hashtags": ["#MATRIX24", "#Cuba", "#EstadosUnidos", "#LaHabana", "#Noticias"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Tras los bombardeos de EE. UU. en el puerto de La Habana, Cuba rompe relaciones, expulsa a los diplomáticos estadounidenses y suspende los vuelos de deportación.",
+  "summary_en": "After US strikes on the Port of Havana, Cuba cuts diplomatic ties, expels US diplomats and stops accepting deportation flights.",
+  "highlight_es": "rompe relaciones",
+  "highlight_en": "cuts diplomatic ties",
+  "visual_label": "La Habana",
+  "image_prompt": "Empty colonial-style embassy building on a seaside boulevard at dusk, closed iron gates, palm trees, calm grey sea and a distant harbor with cranes, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["Cuba", "United States of America"],
+    "marker": {"lat": 23.1136, "lon": -82.3666, "label": "La Habana"},
+    "labels": {"Cuba": "Cuba", "United States of America": "Estados Unidos"}
+  },
+  "explainer": {
+    "hook_es": "¿Qué cambia ahora que Cuba rompió relaciones con Estados Unidos?",
+    "context_es": "EE. UU. bombardeó de madrugada instalaciones militares del puerto de La Habana; Trump dijo que buscaba destruir un programa cubano de drones y misiles. Es el ataque más directo contra Cuba desde Bahía de Cochinos (1961). Ambos países habían restablecido relaciones en julio de 2015.",
+    "why_es": "Cuba expulsará a los diplomáticos estadounidenses y dejará de recibir vuelos de deportación desde EE. UU. Según Al Jazeera, las sanciones y restricciones energéticas ya bloqueaban casi todas las importaciones de petróleo de la isla.",
+    "next_es": "Díaz-Canel dijo que evitará una escalada, pero responderá con fuerza a otro ataque. Según Al Jazeera, el Congreso de EE. UU., que cambia de control el 3 de enero, podría votar límites a la acción militar.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Cuba y el Caribe"
+  }
+}

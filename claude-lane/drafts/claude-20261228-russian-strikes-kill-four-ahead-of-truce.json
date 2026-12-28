@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261228-russian-strikes-kill-four-ahead-of-truce",
+  "status": "draft",
+  "created_at": "2026-12-28T19:55:35Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russian strikes kill at least four in Ukraine and cut power in Kyiv before the New Year truce",
+  "headline_es": "Ataques rusos matan al menos a cuatro en Ucrania y dejan a Kiev sin luz antes de la tregua",
+  "caption_en": "Russian overnight attacks killed at least four people in Ukraine's Zaporizhzhia and Zhytomyr regions and caused blackouts in Kyiv, Ukrainian officials and the energy company DTEK said on Monday. President Zelenskyy said Russia is preparing a new massive strike of around 70 missiles this week. A second holiday truce is planned from December 31 to January 2.",
+  "caption_es": "Ataques nocturnos rusos mataron al menos a cuatro personas en las regiones ucranianas de Zaporiyia y Zhitómir y provocaron apagones en Kiev, según autoridades ucranianas y la eléctrica DTEK. El presidente Zelenski dijo que Rusia prepara esta semana un nuevo ataque masivo con unos 70 misiles. Una segunda tregua navideña está prevista del 31 de diciembre al 2 de enero.",
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+    "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+  ],
+  "source_names": ["PBS NewsHour (AP)", "Euronews"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#Kiev", "#Noticias"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Drones y bombardeos rusos dejaron al menos cuatro muertos y nuevos apagones en Kiev. Zelenski advierte de un ataque masivo con unos 70 misiles antes de la tregua de Año Nuevo.",
+  "summary_en": "Russian drones and strikes killed at least four and caused new blackouts in Kyiv. Zelenskyy warns of a massive strike of about 70 missiles before the New Year truce.",
+  "highlight_es": "sin luz",
+  "highlight_en": "cut power in Kyiv",
+  "visual_label": "Kiev",
+  "image_prompt": "Winter city skyline at night with most apartment windows dark, a few lit by candles, snow on rooftops, power lines and an electrical substation in the foreground, cold blue tones, wide cinematic view, no people, no text",
+  "map": {
+    "focus": ["Ukraine"],
+    "marker": {"lat": 50.4501, "lon": 30.5234, "label": "Kiev"},
+    "labels": {"Ukraine": "Ucrania"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Ucrania teme un gran ataque justo entre dos treguas?",
+    "context_es": "Rusia invadió Ucrania en febrero de 2022. Mientras EE. UU. impulsa negociaciones, hay tres pausas festivas previstas. Ambas partes se acusaron de violar la primera, de 48 horas, en Navidad. Esta noche Rusia lanzó casi 200 drones y hubo muertos en Zaporiyia y Zhitómir.",
+    "why_es": "Los ataques apuntan a la energía: Kiev y sus alrededores solo tienen luz parte del día en pleno invierno. Según la ONU, de junio a noviembre murieron al menos 117 civiles en la región de Zaporiyia, más del triple que un año antes.",
+    "next_es": "Hay treguas previstas del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Zelenski dice que Rusia prepara un ataque con unos 70 misiles esta semana; Ucrania pidió a sus aliados convocar a diplomáticos rusos.",
+    "share_es": "Envíaselo a alguien que siga la guerra en Ucrania"
+  }
+}
