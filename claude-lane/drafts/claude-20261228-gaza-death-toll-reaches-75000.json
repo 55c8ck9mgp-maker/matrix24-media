@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261228-gaza-death-toll-reaches-75000",
+  "status": "draft",
+  "created_at": "2026-12-28T13:54:44Z",
+  "category": "World",
+  "headline": "Gaza's death toll from the war reaches 75,000, the territory's Health Ministry says",
+  "headline_es": "Los muertos en Gaza por la guerra llegan a 75.000, según el Ministerio de Salud",
+  "caption_en": "Gaza's Health Ministry said on Monday that the Palestinian death toll since the war began in October 2023 has reached 75,000. Nearly 1,850 Palestinians have been killed since the ceasefire took effect in October 2025, the ministry says, as Israeli strikes continue. Israel says it targets militants and responds to ceasefire violations.",
+  "caption_es": "El Ministerio de Salud de Gaza informó el lunes que el número de palestinos muertos desde el inicio de la guerra, en octubre de 2023, llegó a 75.000. Según el ministerio, casi 1.850 palestinos murieron desde que entró en vigor el alto el fuego en octubre de 2025, mientras continúan los ataques israelíes. Israel afirma que ataca a milicianos y responde a violaciones de la tregua.",
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/gaza-death-toll-reaches-75000-health-ministry-says-3018039",
+    "https://www.trtworld.com/article/00d17b05564a"
+  ],
+  "source_names": ["AP / Arab News", "TRT World / Anadolu"],
+  "hashtags": ["#MATRIX24", "#Gaza", "#OrienteMedio", "#MiddleEast"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "La cifra del ministerio, que no distingue entre civiles y combatientes, incluye casi 1.850 muertos desde el alto el fuego de octubre de 2025.",
+  "summary_en": "The ministry's count, which does not separate civilians from fighters, includes nearly 1,850 killed since the October 2025 ceasefire.",
+  "highlight_es": "75.000",
+  "highlight_en": "75,000",
+  "visual_label": "Gaza",
+  "image_prompt": "Empty coastal city street lined with damaged concrete buildings under a hazy grey sky, Mediterranean sea visible in the distance, quiet and somber, wide cinematic view, no people",
+  "map": {
+    "focus": ["Palestine"],
+    "marker": {"lat": 31.5, "lon": 34.47, "label": "Gaza"},
+    "labels": {"Palestine": "Palestina"}
+  }
+}

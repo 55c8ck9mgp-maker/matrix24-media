@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261228-sudan-recalls-ambassador-to-ethiopia",
+  "status": "draft",
+  "created_at": "2026-12-28T13:54:44Z",
+  "category": "Security / Geopolitics",
+  "headline": "Sudan recalls its ambassador to Ethiopia and declares its neighbour an 'aggressor state'",
+  "headline_es": "Sudán retira a su embajador en Etiopía y declara a su vecino 'Estado agresor'",
+  "caption_en": "Sudan recalled its ambassador to Ethiopia on Sunday after its Security and Defence Council declared Ethiopia an 'aggressor state', accusing it of backing attacks by the paramilitary RSF on Sudan's eastern border. Ethiopia denies the allegations. Sudan's foreign minister said Khartoum is consulting other countries on whether Addis Ababa should keep hosting the African Union headquarters.",
+  "caption_es": "Sudán retiró el domingo a su embajador en Etiopía después de que su Consejo de Seguridad y Defensa declarara a Etiopía 'Estado agresor', al acusarla de respaldar ataques de las paramilitares RSF en la frontera oriental sudanesa. Etiopía niega las acusaciones. El canciller sudanés dijo que Jartum consulta a otros países sobre si Adís Abeba debe seguir albergando la sede de la Unión Africana.",
+  "source_urls": [
+    "https://english.news.cn/africa/20261228/1632b3897b05431180e7c3afff8986d9/c.html",
+    "https://capitalfm.africa/sudan-recalls-its-ambassador-from-addis-after-declaring-ethiopia-an-aggressor-state/"
+  ],
+  "source_names": ["Xinhua", "Capital FM / BBC"],
+  "hashtags": ["#MATRIX24", "#Sudán", "#Etiopía", "#UniónAfricana", "#Sudan"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Jartum acusa a Etiopía de permitir ataques de las RSF desde su territorio contra el este de Sudán. Etiopía lo niega.",
+  "summary_en": "Khartoum accuses Ethiopia of letting the RSF launch attacks from its soil on eastern Sudan. Ethiopia denies it.",
+  "highlight_es": "Estado agresor",
+  "highlight_en": "aggressor state",
+  "visual_label": "Frontera",
+  "image_prompt": "Dusty border road crossing through dry savanna farmland at dusk, closed metal barrier across the road, distant low hills, wide cinematic view, no people",
+  "map": {
+    "focus": ["Sudan", "Ethiopia"],
+    "marker": {"lat": 12.96, "lon": 36.15, "label": "Gallabat"},
+    "labels": {"Sudan": "Sudán", "Ethiopia": "Etiopía"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Sudán acaba de romper con Etiopía, sede de la Unión Africana?",
+    "context_es": "Sudán vive una guerra entre su ejército y las paramilitares RSF. Jartum dice que tiene pruebas de que Etiopía dejó a las RSF atacar el estado de Gedaref desde su suelo. Ambos países comparten unos 750 km de frontera, con tensiones antiguas por las tierras de al-Fashaga.",
+    "why_es": "Según la BBC, los combates en la frontera ya desplazaron a miles: la OIM contó unas 4.975 personas que huyeron de Gallabat solo el viernes. El paso fronterizo está cerrado y Arabia Saudí, Egipto, Catar y Turquía expresaron preocupación.",
+    "next_es": "Según la agencia sudanesa SUNA, citada por Xinhua, el Consejo de Seguridad de la ONU celebra el lunes una reunión de emergencia a pedido de Sudán. La Unión Africana pide diálogo entre ambos países.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en África"
+  }
+}

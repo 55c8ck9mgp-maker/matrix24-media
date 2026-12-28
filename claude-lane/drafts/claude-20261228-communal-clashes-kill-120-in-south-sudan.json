@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261228-communal-clashes-kill-120-in-south-sudan",
+  "status": "draft",
+  "created_at": "2026-12-28T13:54:44Z",
+  "category": "World",
+  "headline": "Four days of communal clashes kill at least 120 in South Sudan's Warrap state, official says",
+  "headline_es": "Cuatro días de choques comunitarios dejan al menos 120 muertos en Warrap, Sudán del Sur",
+  "caption_en": "At least 120 people were killed in four days of communal violence in Tonj North County, in South Sudan's Warrap state, the state's information minister William Wol Mayom said. The fighting hit the Alabek, Akop and Aliek/Kongor areas and was linked to a cattle dispute and a quarrel over an administrative unit. Security forces have been deployed.",
+  "caption_es": "Al menos 120 personas murieron en cuatro días de violencia comunitaria en el condado de Tonj Norte, en el estado de Warrap, Sudán del Sur, dijo el ministro estatal de Información, William Wol Mayom. Los choques afectaron las zonas de Alabek, Akop y Aliek/Kongor y se vinculan a una disputa por ganado y a otra por una unidad administrativa. Se desplegaron fuerzas de seguridad.",
+  "source_urls": [
+    "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704",
+    "https://afreeque.com/en/news/120-killed-in-four-days-of-inter-communal-violence-in-south-sudan"
+  ],
+  "source_names": ["Anadolu Agency", "AFREEQUE / Eye Radio"],
+  "hashtags": ["#MATRIX24", "#SudánDelSur", "#SouthSudan", "#África"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El balance lo dio el gobierno estatal y no ha sido verificado de forma independiente. Desplazados se refugian en Majak, según Eye Radio.",
+  "summary_en": "The toll comes from the state government and has not been independently verified. Displaced people are sheltering in Majak, Eye Radio reports.",
+  "highlight_es": "120 muertos",
+  "highlight_en": "at least 120",
+  "visual_label": "Warrap",
+  "image_prompt": "Wide flat savanna grassland with scattered acacia trees and a distant herd of long-horned cattle under a pale dusty sky, quiet rural landscape, wide cinematic view, no people",
+  "map": {
+    "focus": ["S. Sudan"],
+    "marker": {"lat": 8.3, "lon": 28.6, "label": "Tonj Norte"},
+    "labels": {"S. Sudan": "Sudán del Sur"}
+  }
+}
