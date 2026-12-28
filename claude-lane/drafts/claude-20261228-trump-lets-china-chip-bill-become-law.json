@@ -1,0 +1,38 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261228-trump-lets-china-chip-bill-become-law",
+  "status": "draft",
+  "created_at": "2026-12-28T01:54:19Z",
+  "category": "Technology",
+  "headline": "Trump says he won't sign the China AI chip export bill but will let it become law",
+  "headline_es": "Trump no firmará la ley sobre exportación de chips de IA a China, pero dejará que entre en vigor",
+  "caption_en": "President Trump said on Sunday he will not sign the Export Controls Modernization Act, which tightens limits on advanced AI chip exports to China, but will allow it to become law. Congress passed the bill without opposition last week, and Trump had earlier indicated he would sign it. He called it unnecessary and said it does serious damage to US-China relations; China's Commerce Ministry has vowed countermeasures.",
+  "caption_es": "El presidente Trump dijo el domingo que no firmará la Ley de Modernización de Controles de Exportación, que endurece los límites a la venta de chips avanzados de IA a China, pero que permitirá que se convierta en ley. El Congreso la aprobó sin oposición la semana pasada y Trump había indicado antes que la firmaría. Dijo que es innecesaria y que daña seriamente la relación con China; el Ministerio de Comercio chino prometió contramedidas.",
+  "summary_es": "Trump dejará que la ley se apruebe sin su firma. La norma da al Congreso más control sobre la venta de chips avanzados a China y exige vigilar su destino para evitar el contrabando.",
+  "summary_en": "Trump will let the bill become law without his signature. It gives Congress more control over advanced chip sales to China and requires tracking chips to prevent smuggling.",
+  "highlight_es": "chips de IA",
+  "highlight_en": "AI chip export bill",
+  "visual_label": "Chips de IA",
+  "image_prompt": "Close-up of advanced computer processor chips on a circuit board, blue and amber light, cargo shipping containers blurred in the background, cinematic macro view, no text, no logos",
+  "map": {
+    "focus": ["United States of America", "China"],
+    "labels": {"United States of America": "Estados Unidos", "China": "China"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Trump deja pasar una ley que dice que daña la relación con China?",
+    "context_es": "El Congreso de EE. UU. aprobó sin oposición una ley que le da más control sobre la venta de chips avanzados de IA a China, exige rastrearlos para evitar el contrabando y endurece las restricciones a equipos para fabricar chips.",
+    "why_es": "Los chips de IA son clave en la rivalidad tecnológica entre EE. UU. y China. Según UPI, Pekín advirtió que la ley afectará las cadenas de suministro de semiconductores del mundo, y su Ministerio de Comercio prometió contramedidas.",
+    "next_es": "Según Reuters, una ley entra en vigor sin firma si el presidente no la firma ni la veta en 10 días, sin contar domingos. Queda por ver qué contramedidas anunciará China.",
+    "share_es": "Envíaselo a alguien a quien le interese la tecnología y la IA"
+  },
+  "source_urls": [
+    "https://www.gmanetwork.com/news/topstories/world/1013878/trump-won-t-sign-china-ai-chip-bill-but-will-let-it-become-law/story/",
+    "https://www.yahoo.com/news/politics/articles/trump-allow-export-control-bill-004244528.html"
+  ],
+  "source_names": ["Reuters (GMA News)", "UPI (Yahoo News)"],
+  "hashtags": ["#MATRIX24", "#China", "#EEUU", "#Chips", "#IA"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
