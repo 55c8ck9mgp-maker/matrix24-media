@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-russia-ukraine-agree-1400-pow-swap",
+  "status": "draft",
+  "created_at": "2026-12-29T19:54:31Z",
+  "category": "Security / Geopolitics",
+  "headline": "Russia and Ukraine set to swap 700 prisoners of war each before the New Year truce",
+  "headline_es": "Rusia y Ucrania intercambiarán 700 prisioneros de guerra cada una antes de la tregua de Año Nuevo",
+  "caption_en": "Russia and Ukraine are set to exchange 700 prisoners of war each, 1,400 in total, on Wednesday and Thursday. Ukrainian negotiator Davyd Arakhamia announced the swap and Russian negotiator Vladimir Medinsky confirmed it. The exchange comes as both sides prepare a New Year pause in fighting, after a Christmas truce, while Russian attacks killed three people in Zaporizhzhia on Tuesday.",
+  "caption_es": "Rusia y Ucrania se preparan para intercambiar 700 prisioneros de guerra cada una, 1.400 en total, el miércoles y el jueves. El negociador ucraniano Davyd Arakhamia anunció el canje y el negociador ruso Vladímir Medinski lo confirmó. El intercambio llega mientras ambas partes preparan una pausa en los combates por Año Nuevo, tras una tregua navideña, y ataques rusos mataron a tres personas en Zaporiyia el martes.",
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+    "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+    "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/"
+  ],
+  "source_names": ["PBS NewsHour (AP)", "Al Jazeera", "The Kyiv Independent"],
+  "hashtags": ["#MATRIX24", "#Ucrania", "#Ukraine", "#Rusia", "#Prisioneros"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Rusia y Ucrania canjearán 1.400 prisioneros de guerra, 700 por bando, el miércoles y el jueves, antes de una pausa en los combates por Año Nuevo.",
+  "summary_en": "Russia and Ukraine will swap 1,400 prisoners of war, 700 each, on Wednesday and Thursday, ahead of a New Year pause in fighting.",
+  "highlight_es": "700 prisioneros de guerra",
+  "highlight_en": "700 prisoners of war",
+  "visual_label": "Canje",
+  "image_prompt": "Empty two-lane road crossing a snowy flat landscape at dawn, a row of parked buses with headlights on near a simple checkpoint barrier, birch forest on both sides, soft winter light, wide cinematic view, no people, no text, no flags, no insignia",
+  "map": {
+    "focus": ["Ukraine", "Russia"],
+    "labels": {"Ukraine": "Ucrania", "Russia": "Rusia"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Rusia y Ucrania canjean 1.400 prisioneros justo antes de Año Nuevo?",
+    "context_es": "El canje, de 700 por cada bando, se hará en Bielorrusia el miércoles y el jueves, según Trump. Forma parte de un acuerdo mediado por EE. UU. tras canjes previos a mediados de diciembre, y llega después de una tregua de 48 horas en Navidad.",
+    "why_es": "Cientos de familias recuperarán a soldados capturados. A la vez, Zelenski advirtió que Rusia prepara un gran ataque con misiles, y el martes ataques rusos mataron a tres personas en Zaporiyia, según autoridades ucranianas.",
+    "next_es": "Están previstas pausas en los combates por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa, según AP. Está por ver si ambas partes las cumplen.",
+    "share_es": "Envíaselo a alguien que siga la guerra en Ucrania"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-australia-faces-catastrophic-bushfire-day",
+  "status": "draft",
+  "created_at": "2026-12-29T19:54:31Z",
+  "category": "Climate",
+  "headline": "Victoria and South Australia face catastrophic bushfire danger amid heat and strong winds",
+  "headline_es": "Victoria y Australia Meridional enfrentan un peligro catastrófico de incendios por calor y viento",
+  "caption_en": "Authorities in Australia warned of catastrophic bushfire conditions across parts of Victoria and South Australia on Tuesday, driven by extreme heat and strong winds. Victoria's Country Fire Authority chief Garry Cook said conditions made new fires hard to contain. The Beyond The Valley music festival west of Melbourne called off its first two days.",
+  "caption_es": "Las autoridades de Australia advirtieron de condiciones catastróficas de incendios forestales en partes de Victoria y Australia Meridional el martes, por el calor extremo y los fuertes vientos. El jefe de bomberos rurales de Victoria, Garry Cook, dijo que las condiciones hacían difícil contener nuevos incendios. El festival de música Beyond The Valley, al oeste de Melbourne, suspendió sus dos primeros días.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
+    "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "ABC News (Australia)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Australia",
+    "#Incendios",
+    "#Bushfires",
+    "#Clima"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Calor extremo y vientos fuertes elevaron a catastrófico el riesgo de incendios en partes de Victoria y Australia Meridional, en el sur del país.",
+  "summary_en": "Extreme heat and strong winds pushed bushfire danger to catastrophic in parts of Victoria and South Australia, in the country's south.",
+  "highlight_es": "peligro catastrófico de incendios",
+  "highlight_en": "catastrophic bushfire danger",
+  "visual_label": "Victoria",
+  "image_prompt": "Dry golden grassland and eucalyptus trees bending in strong hot wind under an orange hazy sky, distant smoke plume on the horizon, empty rural road, wide cinematic view, no people, no text, no logos",
+  "map": {
+    "focus": [
+      "Australia"
+    ],
+    "marker": {
+      "lat": -37.81,
+      "lon": 144.96,
+      "label": "Melbourne"
+    },
+    "labels": {
+      "Australia": "Australia"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué el sur de Australia vivió un día de riesgo \"catastrófico\" de incendios?",
+    "context_es": "Temperaturas muy altas y vientos fuertes dispararon el peligro de incendios en partes de Victoria y Australia Meridional el martes. Hubo prohibiciones totales de hacer fuego y se pidió a quienes viven en las zonas de mayor riesgo salir de sus casas.",
+    "why_es": "En esas condiciones, un incendio puede volverse casi imposible de controlar, advirtió el jefe de bomberos rurales de Victoria. Según Al Jazeera, el cambio climático ha duplicado la probabilidad del clima extremo detrás de incendios como los de 2019-2020.",
+    "next_es": "Según la ABC, un cambio de tiempo más fresco empezó a llegar a Victoria, aunque el miércoles seguirá habiendo viento. Al Jazeera señala que El Niño de este año podría intensificar la temporada de incendios.",
+    "share_es": "Envíaselo a alguien que tenga familia o amigos en Australia"
+  }
+}

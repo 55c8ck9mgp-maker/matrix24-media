@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-slovakia-rejects-eu-statement-on-cuba",
+  "status": "draft",
+  "created_at": "2026-12-29T19:54:31Z",
+  "category": "World",
+  "headline": "EU urges restraint after US strikes on Cuba, but Slovakia refuses to back the statement",
+  "headline_es": "La UE pide moderación tras los ataques de EE. UU. a Cuba, pero Eslovaquia no respalda la declaración",
+  "caption_en": "The EU called for restraint and respect for international law after the US military strikes on Cuba on Monday, in a statement backed by 26 of its 27 member states. Slovakia was the only country not to endorse it, saying the text did not identify the US as having breached international law. Slovak Prime Minister Robert Fico met Vladimir Putin in Moscow on Monday.",
+  "caption_es": "La UE pidió moderación y respeto al derecho internacional tras los ataques militares de EE. UU. contra Cuba del lunes, en una declaración respaldada por 26 de sus 27 Estados miembros. Eslovaquia fue el único país que no la apoyó, al afirmar que el texto no señalaba a EE. UU. como responsable de violar el derecho internacional. El primer ministro eslovaco, Robert Fico, se reunió con Vladímir Putin en Moscú el lunes.",
+  "source_urls": [
+    "https://uk.news.yahoo.com/slovakia-says-eu-statement-cuba-104916145.html",
+    "https://www.eureporter.co/world/us/2026/12/29/eu-calls-for-restraint-after-us-strikes-on-cuba-as-slovakia-breaks-ranks/"
+  ],
+  "source_names": ["Reuters (via Yahoo News)", "EU Reporter"],
+  "hashtags": ["#MATRIX24", "#Cuba", "#UE", "#Eslovaquia", "#EU"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "26 de los 27 países de la UE pidieron moderación tras los ataques de EE. UU. a Cuba. Eslovaquia se negó porque el texto no culpaba a EE. UU.",
+  "summary_en": "26 of 27 EU states urged restraint after the US strikes on Cuba. Slovakia refused, saying the text did not blame the US.",
+  "highlight_es": "Eslovaquia",
+  "highlight_en": "Slovakia",
+  "visual_label": "UE y Cuba",
+  "image_prompt": "Long empty conference table with microphones and water glasses in a modern diplomatic meeting hall, rows of chairs, soft daylight through tall windows, wide cinematic view, no people, no text, no flags, no logos",
+  "map": {
+    "focus": ["Cuba", "Slovakia"],
+    "labels": {"Cuba": "Cuba", "Slovakia": "Eslovaquia"}
+  }
+}
