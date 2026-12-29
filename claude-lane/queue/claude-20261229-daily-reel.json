@@ -1,0 +1,76 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-29T21:09:52.660Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-29",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-29",
+  "caption_es": "🔴 La Corte Suprema de Tailandia suspende a 25 senadores por presunto fraude en la elección de 2024 + 3 noticias más 👇\n\nResumen del día:\n1️⃣ La Corte Suprema de Tailandia suspende a 25 senadores por presunto fraude en la elección de 2024\n2️⃣ Rusia y Ucrania intercambiarán 700 prisioneros de guerra cada una antes de la tregua de Año Nuevo\n3️⃣ El rey Felipe VI propone a Feijóo como candidato a presidente del Gobierno de España\n4️⃣ Una tormenta se convierte en ciclón bomba y deja sin luz a cientos de miles en el este de EE. UU.\n\n👉 Sigue a @matrix24global: el mundo en 1 minuto, cada día. ¿Qué noticia te preocupa más? Coméntalo 👇",
+  "caption_en": "🔴 Thailand's Supreme Court suspends 25 senators in a 2024 Senate vote-rigging case + 3 more stories 👇\n\nToday's summary:\n1️⃣ Thailand's Supreme Court suspends 25 senators in a 2024 Senate vote-rigging case\n2️⃣ Russia and Ukraine set to swap 700 prisoners of war each before the New Year truce\n3️⃣ Spain's King Felipe VI nominates conservative Feijóo to seek parliament's backing as PM\n4️⃣ Nor'easter becomes a bomb cyclone, cutting power to hundreds of thousands on the US East Coast",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+    "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+    "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+    "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
+    "https://www.yahoo.com/news/articles/spanish-king-nominates-conservative-feijoo-133456859.html",
+    "https://www.democrata.es/en/politics/congress-and-senate/extension-abascal-guarantees-the-king-vox-s-vote-for-feijoo-but-leaves-open-its-entry-into-the-government/",
+    "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+    "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-with-70-million-facing-high-winds-flooding-and-heavy-snowfall-163556048.html",
+    "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "South China Morning Post (Reuters)",
+    "PBS NewsHour (AP)",
+    "The Kyiv Independent",
+    "Reuters via Yahoo News",
+    "Demócrata",
+    "Yahoo News",
+    "FOX Weather"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Tailandia",
+    "#Thailand",
+    "#Senado",
+    "#Ucrania",
+    "#Ukraine",
+    "#Rusia",
+    "#Prisioneros",
+    "#España",
+    "#Feijóo",
+    "#Investidura",
+    "#EstadosUnidos",
+    "#CiclonBomba"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261229-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261229-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261229-thai-court-suspends-25-senators",
+      "claude-20261229-russia-ukraine-agree-1400-pow-swap",
+      "claude-20261229-king-nominates-feijoo-for-spain-premiership",
+      "claude-20261229-bomb-cyclone-hits-us-east-coast"
+    ],
+    "total_seconds": 79
+  },
+  "publish_attempt_id": "158fdc49-8b24-4497-aa0e-07d1229b553e",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-29T21:10:43.262Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-29T21:10:43.262Z",
+      "event": "reserved",
+      "publish_attempt_id": "158fdc49-8b24-4497-aa0e-07d1229b553e"
+    }
+  ],
+  "reserved_at": "2026-12-29T21:10:43.262Z"
+}
