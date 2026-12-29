@@ -1,0 +1,58 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-king-nominates-feijoo-for-spain-premiership",
+  "status": "draft",
+  "created_at": "2026-12-29T13:55:00Z",
+  "category": "World",
+  "headline": "Spain's King Felipe VI nominates conservative Feijóo to seek parliament's backing as PM",
+  "headline_es": "El rey Felipe VI propone a Feijóo como candidato a presidente del Gobierno de España",
+  "caption_en": "Spain's King Felipe VI on Tuesday nominated People's Party leader Alberto Núñez Feijóo as candidate for prime minister after two days of consultations with parties. Vox leader Santiago Abascal told the king that his party's 52 deputies will back Feijóo, while Vox's possible entry into a government remains under negotiation.",
+  "caption_es": "El rey Felipe VI propuso el martes al líder del Partido Popular, Alberto Núñez Feijóo, como candidato a presidente del Gobierno tras dos días de consultas con los partidos. El líder de Vox, Santiago Abascal, le dijo al rey que los 52 diputados de su partido apoyarán a Feijóo, mientras sigue abierta la negociación sobre una posible entrada de Vox en el Gobierno.",
+  "source_urls": [
+    "https://www.yahoo.com/news/articles/spanish-king-nominates-conservative-feijoo-133456859.html",
+    "https://www.democrata.es/en/politics/congress-and-senate/extension-abascal-guarantees-the-king-vox-s-vote-for-feijoo-but-leaves-open-its-entry-into-the-government/",
+    "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
+  ],
+  "source_names": [
+    "Reuters via Yahoo News",
+    "Demócrata",
+    "Al Jazeera"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#España",
+    "#Feijóo",
+    "#Investidura",
+    "#Noticias"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Tras las consultas con los partidos, el rey encarga a Feijóo buscar la investidura. Vox promete sus 52 votos, pero aún no hay acuerdo de gobierno.",
+  "summary_en": "After consultations with parties, the king tasks Feijóo with seeking parliament's confidence. Vox pledges its 52 votes, but no government deal yet.",
+  "highlight_es": "propone a Feijóo",
+  "highlight_en": "nominates conservative Feijóo",
+  "visual_label": "Madrid",
+  "image_prompt": "Grand neoclassical parliament building with columns and stone lions on a sunny winter morning in a European capital, empty steps, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Spain"
+    ],
+    "marker": {
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "label": "Madrid"
+    },
+    "labels": {
+      "Spain": "España"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Qué falta para que España tenga nuevo gobierno tras las elecciones de noviembre?",
+    "context_es": "En las elecciones anticipadas del 29 de noviembre, el PP fue el partido más votado con 134 escaños, pero lejos de la mayoría absoluta. Vox obtuvo 52. Pedro Sánchez sigue como presidente en funciones.",
+    "why_es": "Según Al Jazeera, PP y Vox suman 186 escaños, por encima de los 176 necesarios en primera votación. Según Reuters, ambos partidos aún negocian un posible acuerdo de coalición; Abascal dijo que todo sigue abierto.",
+    "next_es": "El Congreso debe fijar la fecha del debate de investidura. Feijóo apunta a la semana del 11 de enero y fuentes de Vox no descartan la del 18. Abascal dijo que no hay plazo para un acuerdo.",
+    "share_es": "Envíaselo a alguien que siga la política española"
+  }
+}

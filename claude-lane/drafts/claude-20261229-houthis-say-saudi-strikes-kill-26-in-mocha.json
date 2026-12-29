@@ -1,0 +1,51 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-houthis-say-saudi-strikes-kill-26-in-mocha",
+  "status": "draft",
+  "created_at": "2026-12-29T13:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Yemen's Houthis say Saudi airstrikes killed at least 26 people in Red Sea city of Mocha",
+  "headline_es": "Los hutíes de Yemen dicen que ataques aéreos saudíes mataron al menos a 26 personas en Moca",
+  "caption_en": "Saudi airstrikes on the coast of Yemen's Red Sea city of Mocha on Monday killed at least 26 people, Houthi authorities said. The Houthi-run Saba news agency said the strikes hit workers on the coast and then rescuers. The toll was described as preliminary, and the casualty figures could not be independently verified.",
+  "caption_es": "Ataques aéreos saudíes contra la costa de Moca, ciudad yemení del mar Rojo, mataron el lunes al menos a 26 personas, según las autoridades hutíes. La agencia Saba, controlada por los hutíes, dijo que los ataques alcanzaron a trabajadores en la costa y luego a rescatistas. El balance se describió como preliminar y las cifras no pudieron verificarse de forma independiente.",
+  "source_urls": [
+    "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-airstrike-kills-28-mocha",
+    "https://english.news.cn/20261229/c397960f8b4e4c53b4117e634ccc055b/c.html"
+  ],
+  "source_names": [
+    "Reuters via Al-Monitor",
+    "Xinhua"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Yemen",
+    "#ArabiaSaudita",
+    "#MarRojo",
+    "#Noticias"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según los hutíes, los ataques alcanzaron a trabajadores y rescatistas en la costa de Moca. Las cifras de víctimas no han sido verificadas de forma independiente.",
+  "summary_en": "Houthi authorities say the strikes hit workers and rescuers on Mocha's coast. The casualty figures have not been independently verified.",
+  "highlight_es": "al menos a 26 personas",
+  "highlight_en": "at least 26 people",
+  "visual_label": "Moca",
+  "image_prompt": "Quiet sandy coastline of an old Red Sea port town at dusk, small wooden fishing boats pulled onto the beach, low whitewashed buildings, hazy sky, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": [
+      "Yemen",
+      "Saudi Arabia"
+    ],
+    "marker": {
+      "lat": 13.3203,
+      "lon": 43.2503,
+      "label": "Moca"
+    },
+    "labels": {
+      "Yemen": "Yemen",
+      "Saudi Arabia": "Arabia Saudita"
+    }
+  }
+}
