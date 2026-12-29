@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261229-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-29T21:52:35.746Z",
   "category": "Security / Geopolitics",
   "headline": "Map of the day: Russia and Ukraine set to swap 700 prisoners of war each before the New Year truce",
@@ -52,7 +52,7 @@
     "story_id": "claude-20261229-russia-ukraine-agree-1400-pow-swap"
   },
   "publish_attempt_id": "a6830be7-9f34-4db1-804f-b3a3e8bc0b52",
-  "ig_media_id": null,
+  "ig_media_id": "17931316485201005",
   "history": [
     {
       "at": "2026-12-29T21:52:35.746Z",
@@ -62,7 +62,14 @@
       "at": "2026-12-29T21:52:35.746Z",
       "event": "reserved",
       "publish_attempt_id": "a6830be7-9f34-4db1-804f-b3a3e8bc0b52"
+    },
+    {
+      "at": "2026-12-29T21:58:58.853Z",
+      "event": "published",
+      "publish_attempt_id": "a6830be7-9f34-4db1-804f-b3a3e8bc0b52",
+      "ig_media_id": "17931316485201005"
     }
   ],
-  "reserved_at": "2026-12-29T21:52:35.746Z"
+  "reserved_at": "2026-12-29T21:52:35.746Z",
+  "permalink": "https://www.instagram.com/p/DhjGOPQjagJ/"
 }
