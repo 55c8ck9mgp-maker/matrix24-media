@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-qatari-lng-tanker-struck-in-hormuz",
+  "status": "draft",
+  "created_at": "2026-12-29T07:54:35Z",
+  "category": "Security / Geopolitics",
+  "headline": "Qatari LNG tanker Bu Samra struck by unidentified objects in the Strait of Hormuz",
+  "headline_es": "El metanero catarí Bu Samra es alcanzado por objetos no identificados en el estrecho de Ormuz",
+  "caption_en": "Qatar Gas Transport Company (Nakilat) said its LNG tanker Bu Samra was struck by several unidentified objects while transiting the Strait of Hormuz on Monday. The vessel was damaged but none of its crew was injured, and an assessment of the damage and any environmental impact is under way. Nakilat did not say where the objects came from.",
+  "caption_es": "La Qatar Gas Transport Company (Nakilat) informó que su buque de gas natural licuado Bu Samra fue alcanzado por varios objetos no identificados mientras cruzaba el estrecho de Ormuz el lunes. El barco sufrió daños, pero ningún tripulante resultó herido, y se evalúan los daños y un posible impacto ambiental. Nakilat no dijo de dónde procedían los objetos.",
+  "source_urls": [
+    "https://arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115",
+    "https://english.aaj.tv/news/330486830/qatari-lng-tanker-hit-by-unidentified-objects-in-strait-of-hormuz"
+  ],
+  "source_names": ["Arab News", "Aaj News"],
+  "hashtags": ["#MATRIX24", "#Ormuz", "#Hormuz", "#Qatar", "#GNL"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El metanero Bu Samra sufrió daños al ser alcanzado por objetos no identificados en Ormuz. Nakilat dice que la tripulación está ilesa y evalúa los daños.",
+  "summary_en": "The LNG tanker Bu Samra was damaged by unidentified objects in Hormuz. Nakilat says the crew is unharmed and damage is being assessed.",
+  "highlight_es": "estrecho de Ormuz",
+  "highlight_en": "Strait of Hormuz",
+  "visual_label": "Ormuz",
+  "image_prompt": "Large LNG carrier with spherical gas tanks sailing through a narrow strait between arid rocky coastlines at dusk, calm grey sea, wide cinematic view, no people, no text, no flags",
+  "map": {
+    "focus": ["Oman", "Iran"],
+    "marker": {"lat": 26.57, "lon": 56.25, "label": "Estrecho de Ormuz"},
+    "labels": {"Oman": "Omán", "Iran": "Irán"}
+  }
+}

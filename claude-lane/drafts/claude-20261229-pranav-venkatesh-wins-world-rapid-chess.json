@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261229-pranav-venkatesh-wins-world-rapid-chess",
+  "status": "draft",
+  "created_at": "2026-12-29T07:54:35Z",
+  "category": "Sports",
+  "headline": "India's Pranav Venkatesh, 20, wins the World Rapid Chess title in Istanbul, unbeaten",
+  "headline_es": "El indio Pranav Venkatesh, de 20 años, gana invicto el Mundial de ajedrez rápido en Estambul",
+  "caption_en": "Indian grandmaster Pranav Venkatesh won the FIDE World Rapid Chess Championship in Istanbul on Monday with 10 points from 13 rounds, unbeaten, beating R Praggnanandhaa in the final round. Magnus Carlsen and Alexey Sarana took second and third on tie-breaks with 9.5 points. China's Lei Tingjie won the women's title with 9 points.",
+  "caption_es": "El gran maestro indio Pranav Venkatesh ganó el lunes el Campeonato Mundial de Ajedrez Rápido de la FIDE en Estambul con 10 puntos en 13 rondas, sin perder, tras vencer a R Praggnanandhaa en la última ronda. Magnus Carlsen y Alexey Sarana fueron segundo y tercero por desempate con 9,5 puntos. La china Lei Tingjie ganó el título femenino con 9 puntos.",
+  "source_urls": [
+    "https://www.deccanherald.com/sports/other-sports/a-performance-for-the-ages-pranav-wins-world-rapid-chess-championship-4270626",
+    "https://www.turkiyetoday.com/sports/indias-pranav-venkatesh-wins-world-rapid-chess-championship-in-istanbul-3235460"
+  ],
+  "source_names": ["Deccan Herald", "Türkiye Today"],
+  "hashtags": ["#MATRIX24", "#Ajedrez", "#Chess", "#Estambul"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Con 20 años, Pranav Venkatesh sumó 10 puntos en 13 rondas sin perder. Es el segundo indio campeón mundial de rápidas, tras Viswanathan Anand.",
+  "summary_en": "At 20, Pranav Venkatesh scored 10 points from 13 rounds unbeaten. He is the second Indian World Rapid champion after Viswanathan Anand.",
+  "highlight_es": "Mundial de ajedrez rápido",
+  "highlight_en": "World Rapid Chess title",
+  "visual_label": "Ajedrez",
+  "image_prompt": "Wooden chessboard mid-game under bright tournament lights, a chess clock beside it, rows of empty tournament tables fading into the background, shallow depth of field, no people, no text",
+  "map": {
+    "focus": ["Turkey"],
+    "marker": {"lat": 41.01, "lon": 28.98, "label": "Estambul"},
+    "labels": {"Turkey": "Turquía"}
+  }
+}
