@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-30T13:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261230-turkey-says-russian-s400s-have-left",
+  "category": "Security / Geopolitics",
+  "headline": "Turkey says its Russian S-400 air defence systems have left the country",
+  "headline_es": "Turquía dice que sus sistemas antiaéreos rusos S-400 ya salieron del país",
+  "caption_en": "Turkey's defence ministry said on Wednesday that the Russian-made S-400 air and missile defence systems have been removed from the country, and that the minister sent a letter to the US defence secretary. Turkey bought the systems in 2017, which led the US to expel it from the F-35 fighter programme and impose sanctions in 2020. The ministry did not say where the systems went.",
+  "caption_es": "El Ministerio de Defensa de Turquía dijo el miércoles que los sistemas rusos de defensa aérea y antimisiles S-400 han sido retirados del país, y que el ministro envió una carta al secretario de Defensa de EE.UU. Turquía compró esos sistemas en 2017, lo que llevó a EE.UU. a expulsarla del programa de cazas F-35 y a imponerle sanciones en 2020. El ministerio no dijo adónde fueron los sistemas.",
+  "source_urls": [
+    "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+    "https://www.arabnews.com/world/turkiye-removes-russian-air-defense-systems-from-country-3018271"
+  ],
+  "source_names": [
+    "Euronews",
+    "AFP (via Arab News)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Turquía",
+    "#S400",
+    "#F35",
+    "#Defensa"
+  ],
+  "summary_es": "Turquía confirmó la salida de los S-400 rusos, el sistema que le costó su expulsión del programa F-35 y sanciones de EE.UU.",
+  "summary_en": "Turkey confirmed its Russian S-400s are gone, the purchase that got it expelled from the F-35 programme and sanctioned by the US.",
+  "highlight_es": "S-400",
+  "highlight_en": "S-400",
+  "visual_label": "S-400",
+  "image_prompt": "Empty military launch pads on a dry Anatolian plateau at sunrise, tire tracks leading away, a fighter jet silhouette high in the sky, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": [
+      "Turkey"
+    ],
+    "marker": {
+      "lat": 39.93,
+      "lon": 32.86,
+      "label": "Ankara"
+    },
+    "labels": {
+      "Turkey": "Turquía"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Turquía se deshizo de un sistema de defensa ruso que compró en 2017?",
+    "context_es": "Turquía, miembro de la OTAN, compró los S-400 a Rusia en 2017. EE.UU. respondió expulsándola del programa del caza F-35 y con sanciones en 2020, por el temor a que datos sensibles del F-35 llegaran a Rusia.",
+    "why_es": "Según Euronews y AFP, la retirada despeja un obstáculo clave para que Turquía vuelva al programa F-35. El ministro Yaşar Güler dijo que su prioridad es ese regreso y un pedido inicial de 100 aviones.",
+    "next_es": "Defensa dará más detalles en su rueda de prensa semanal del jueves. Levantar las sanciones requiere al Congreso de EE.UU., que vuelve el 3 de enero. Indonesia niega tener planes de comprar los S-400.",
+    "share_es": "Envíaselo a alguien que siga la OTAN y la defensa"
+  }
+}

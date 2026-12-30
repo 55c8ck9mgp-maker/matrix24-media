@@ -1,0 +1,56 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-30T13:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261230-russia-barrage-hits-ukraine-before-truce",
+  "category": "Security / Geopolitics",
+  "headline": "Russia fires about 55 missiles and 350 drones at Ukraine hours before New Year truce",
+  "headline_es": "Rusia lanza unos 55 misiles y 350 drones contra Ucrania horas antes de la tregua de Año Nuevo",
+  "caption_en": "Russia launched about 55 missiles, including 15 ballistic ones, and nearly 350 drones at Ukraine overnight into Wednesday, mainly targeting energy infrastructure, Ukrainian officials said. The attacks killed at least one person in the Kyiv area, injured others including a 14-year-old girl, cut power and water in several cities and trapped 223 miners in Kryvyi Rih after a blackout. A 48-hour New Year ceasefire is due to begin on Wednesday night.",
+  "caption_es": "Rusia lanzó unos 55 misiles, 15 de ellos balísticos, y casi 350 drones contra Ucrania en la madrugada del miércoles, sobre todo contra la infraestructura energética, según autoridades ucranianas. Los ataques mataron al menos a una persona en la zona de Kiev, hirieron a otras, entre ellas una niña de 14 años, cortaron la luz y el agua en varias ciudades y dejaron atrapados a 223 mineros en Kryvyi Rih tras un apagón. Una tregua de 48 horas por Año Nuevo debe comenzar el miércoles por la noche.",
+  "source_urls": [
+    "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+    "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "Reuters (via ABC News Australia)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Ucrania",
+    "#Rusia",
+    "#Ukraine",
+    "#Tregua"
+  ],
+  "summary_es": "Rusia atacó la red eléctrica de Ucrania con unos 55 misiles y casi 350 drones; hubo cortes de luz y agua y 223 mineros quedaron atrapados en Kryvyi Rih.",
+  "summary_en": "Russia hit Ukraine's power grid with about 55 missiles and nearly 350 drones, cutting power and water and trapping 223 miners in Kryvyi Rih.",
+  "highlight_es": "55 misiles y 350 drones",
+  "highlight_en": "55 missiles and 350 drones",
+  "visual_label": "Red eléctrica",
+  "image_prompt": "Snow-covered city at night with darkened apartment blocks, a damaged high-voltage power substation in the foreground, cold blue light and distant searchlights in the sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 47.91,
+      "lon": 33.39,
+      "label": "Kryvyi Rih"
+    },
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué Rusia golpeó la red eléctrica de Ucrania justo antes de una tregua?",
+    "context_es": "Zelenski había advertido de un gran ataque antes de la tregua de Año Nuevo mediada por EE.UU., la segunda de tres pausas por las fiestas. Esta vez Rusia usó unos 55 misiles y casi 350 drones; la Fuerza Aérea dijo haber derribado o neutralizado 310 drones y 40 misiles.",
+    "why_es": "Los ataques dejaron sin luz, calefacción o agua a varias ciudades en pleno invierno. Según Zelenski, más de 420.000 familias seguían sin electricidad, y dijo que estos ataques le quitan sentido a los resultados de la diplomacia.",
+    "next_es": "La tregua de 48 horas empieza a las 23:01, hora de Kiev, del 30 de diciembre y dura hasta el 1 de enero. Está previsto un nuevo canje de prisioneros y otra tregua del 5 al 7 de enero.",
+    "share_es": "Envíaselo a alguien que siga la guerra en Ucrania"
+  }
+}

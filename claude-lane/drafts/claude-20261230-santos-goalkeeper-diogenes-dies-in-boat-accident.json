@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-30T13:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261230-santos-goalkeeper-diogenes-dies-in-boat-accident",
+  "category": "Sports",
+  "headline": "Santos goalkeeper Diógenes found dead after boat accident in Búzios that also killed his son",
+  "headline_es": "Hallan muerto a Diógenes, portero del Santos, tras un accidente de lancha en Búzios",
+  "caption_en": "Firefighters found the body of Santos goalkeeper Diógenes Vinicius da Silva on Wednesday morning in the sea off Búzios, in Brazil's Rio de Janeiro state. A boat carrying his family capsized on Tuesday near Praia dos Ossos; his mother, his 11-month-old son and the child's nanny also died. Police said the boat's driver was taken to the station and is under investigation.",
+  "caption_es": "Los bomberos hallaron el miércoles por la mañana el cuerpo del portero del Santos Diógenes Vinicius da Silva en el mar de Búzios, en el estado brasileño de Río de Janeiro. Una lancha con su familia volcó el martes cerca de la Praia dos Ossos; también murieron su madre, su hijo de 11 meses y la niñera del bebé. La policía dijo que el conductor de la lancha fue llevado a comisaría y está siendo investigado.",
+  "source_urls": [
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/goleiro-do-santos-e-encontrado-morto-apos-acidente-com-lancha-em-buzios/",
+    "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
+    "https://www.espn.com.br/futebol/santos/artigo/_/id/17686551/diogenes-desaparecido-o-que-se-sabe-sobre-acidente-que-envolveu-goleiro-santos-tres-vitimas-fatais-buzios"
+  ],
+  "source_names": [
+    "CNN Brasil",
+    "Agência Brasil",
+    "ESPN Brasil"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Santos",
+    "#Brasil",
+    "#Fútbol"
+  ],
+  "summary_es": "El portero del Santos murió en un accidente de lancha en Búzios en el que también murieron su madre, su hijo de 11 meses y la niñera.",
+  "summary_en": "Santos goalkeeper Diógenes died in a boat accident in Búzios that also killed his mother, his 11-month-old son and the nanny.",
+  "highlight_es": "Diógenes, portero del Santos",
+  "highlight_en": "Santos goalkeeper Diógenes",
+  "visual_label": "Búzios",
+  "image_prompt": "Calm turquoise bay with rocky headlands at dusk, an empty football goal on a quiet beach and a rescue boat far offshore, sombre muted colours, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Brazil"
+    ],
+    "marker": {
+      "lat": -22.75,
+      "lon": -41.88,
+      "label": "Búzios"
+    },
+    "labels": {
+      "Brazil": "Brasil"
+    }
+  }
+}
