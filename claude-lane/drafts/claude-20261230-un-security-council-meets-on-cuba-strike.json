@@ -1,0 +1,57 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-30T01:56:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261230-un-security-council-meets-on-cuba-strike",
+  "category": "Security / Geopolitics",
+  "headline": "Guterres says US strike on Cuba violates international law at emergency UN Security Council",
+  "headline_es": "Guterres dice ante el Consejo de Seguridad que el ataque de EE.UU. a Cuba viola el derecho internacional",
+  "caption_en": "The UN Security Council held an emergency meeting on Tuesday on the US strike on military facilities in Havana. Secretary-General António Guterres said the strike violates international law, and the UK said it had not seen evidence to justify it. US Ambassador Mike Waltz defended it, citing a drone and missile threat 90 miles from Florida, while Cuba's envoy said his country has no offensive weapons. The council ended without taking action.",
+  "caption_es": "El Consejo de Seguridad de la ONU celebró el martes una reunión de emergencia sobre el ataque de EE.UU. contra instalaciones militares en La Habana. El secretario general, António Guterres, dijo que el ataque viola el derecho internacional, y el Reino Unido afirmó no haber visto pruebas que lo justifiquen. El embajador de EE.UU., Mike Waltz, lo defendió citando una amenaza de drones y misiles a 90 millas de Florida, mientras el enviado cubano dijo que su país no tiene armas ofensivas. El Consejo terminó sin tomar medidas.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+    "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Associated Press (via PBS NewsHour)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Cuba",
+    "#ONU",
+    "#EstadosUnidos"
+  ],
+  "summary_es": "En la ONU, Guterres calificó el ataque como violación del derecho internacional. EE.UU. lo defendió y Cuba negó tener armas ofensivas. No hubo ninguna medida.",
+  "summary_en": "At the UN, Guterres called the strike a breach of international law. The US defended it and Cuba denied having offensive weapons. No action was taken.",
+  "highlight_es": "viola el derecho internacional",
+  "highlight_en": "violates international law",
+  "visual_label": "ONU",
+  "image_prompt": "Empty large circular council chamber with a horseshoe-shaped table, rows of microphones and chairs, soft overhead lighting, wide cinematic view, no people, no text, no logos",
+  "map": {
+    "focus": [
+      "Cuba",
+      "United States of America"
+    ],
+    "marker": {
+      "lat": 23.14,
+      "lon": -82.35,
+      "label": "La Habana"
+    },
+    "labels": {
+      "Cuba": "Cuba",
+      "United States of America": "Estados Unidos"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Qué dijo el mundo en la ONU sobre el ataque de EE.UU. a Cuba?",
+    "context_es": "El 28 de diciembre, EE.UU. atacó instalaciones militares en La Habana. Trump dijo que apuntaba a un programa de drones y misiles que veía como amenaza directa, sin presentar pruebas, según AP. Cuba rompió relaciones diplomáticas con Washington.",
+    "why_es": "Rusia y China condenaron el ataque y el Reino Unido dijo no ver pruebas que lo justifiquen. Panamá advirtió de una escalada con efectos en el comercio y la energía, según Al Jazeera. EE.UU. tiene derecho de veto en el Consejo.",
+    "next_es": "Según AP, los demócratas de la Cámara preparan una resolución de poderes de guerra sobre Cuba y asumen el control de ambas cámaras del Congreso el 3 de enero. Trump no ha descartado más ataques.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Cuba y el Caribe"
+  }
+}
