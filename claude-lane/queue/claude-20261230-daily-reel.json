@@ -1,0 +1,76 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261230-daily-reel",
+  "status": "publishing",
+  "created_at": "2026-12-30T20:41:03.361Z",
+  "category": "Daily summary",
+  "headline": "MATRIX 24 daily news summary — 2026-12-30",
+  "headline_es": "Resumen diario de noticias MATRIX 24 — 2026-12-30",
+  "caption_es": "🔴 Rusia lanza unos 55 misiles y 350 drones contra Ucrania horas antes de la tregua de Año Nuevo + 3 noticias más 👇\n\nResumen del día:\n1️⃣ Rusia lanza unos 55 misiles y 350 drones contra Ucrania horas antes de la tregua de Año Nuevo\n2️⃣ Hallan muerto a Diógenes, portero del Santos, tras un accidente de lancha en Búzios\n3️⃣ Google dice que un atacante robó código de dos modelos de IA Gemini 4 en Navidad\n4️⃣ Guterres dice ante el Consejo de Seguridad que el ataque de EE.UU. a Cuba viola el derecho internacional\n\n👉 Sigue a @matrix24global: el mundo en 1 minuto, cada día. ¿Qué noticia te preocupa más? Coméntalo 👇",
+  "caption_en": "🔴 Russia fires about 55 missiles and 350 drones at Ukraine hours before New Year truce + 3 more stories 👇\n\nToday's summary:\n1️⃣ Russia fires about 55 missiles and 350 drones at Ukraine hours before New Year truce\n2️⃣ Santos goalkeeper Diógenes found dead after boat accident in Búzios that also killed his son\n3️⃣ Google says an attacker stole code from two Gemini 4 AI models over Christmas\n4️⃣ Guterres says US strike on Cuba violates international law at emergency UN Security Council",
+  "source_urls": [
+    "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+    "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/goleiro-do-santos-e-encontrado-morto-apos-acidente-com-lancha-em-buzios/",
+    "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
+    "https://www.espn.com.br/futebol/santos/artigo/_/id/17686551/diogenes-desaparecido-o-que-se-sabe-sobre-acidente-que-envolveu-goleiro-santos-tres-vitimas-fatais-buzios",
+    "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+    "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+    "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+    "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "Reuters (via ABC News Australia)",
+    "CNN Brasil",
+    "Agência Brasil",
+    "ESPN Brasil",
+    "CyberScoop",
+    "The Next Web",
+    "Al Jazeera",
+    "Associated Press (via PBS NewsHour)"
+  ],
+  "hashtags": [
+    "#matrix24",
+    "#worldnews",
+    "#noticias",
+    "#Ucrania",
+    "#Rusia",
+    "#Ukraine",
+    "#Tregua",
+    "#Santos",
+    "#Brasil",
+    "#Fútbol",
+    "#Google",
+    "#Ciberseguridad",
+    "#InteligenciaArtificial",
+    "#Cuba",
+    "#ONU"
+  ],
+  "media_format": "reel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/claude-20261230-daily-reel.jpg",
+  "video_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/reels/claude-20261230-daily-reel.mp4",
+  "daily_reel": {
+    "story_ids": [
+      "claude-20261230-russia-barrage-hits-ukraine-before-truce",
+      "claude-20261230-santos-goalkeeper-diogenes-dies-in-boat-accident",
+      "claude-20261230-hacker-steals-google-gemini-4-code",
+      "claude-20261230-un-security-council-meets-on-cuba-strike"
+    ],
+    "total_seconds": 78
+  },
+  "publish_attempt_id": "8be01d7a-306e-4415-90d3-1cdbc352b5f7",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-30T20:41:57.432Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-30T20:41:57.432Z",
+      "event": "reserved",
+      "publish_attempt_id": "8be01d7a-306e-4415-90d3-1cdbc352b5f7"
+    }
+  ],
+  "reserved_at": "2026-12-30T20:41:57.432Z"
+}
