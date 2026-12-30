@@ -1,0 +1,42 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261230-taiwan-rejects-trump-china-chips-remark",
+  "status": "draft",
+  "created_at": "2026-12-30T07:54:54Z",
+  "category": "Security / Geopolitics",
+  "headline": "Taiwan pushes back after Trump suggests the island is part of China in a post on chips",
+  "headline_es": "Taiwán responde a Trump tras sugerir en un mensaje sobre chips que la isla es parte de China",
+  "caption_en": "Taiwan's Foreign Ministry called Donald Trump's remarks wrongful after he posted that almost all chips are made in \"China (Taiwan!)\". Spokesperson Hsiao Kuang-wei said the comments do not help joint US-Taiwan efforts on the democratic chip supply chain, and President Lai Ching-te stressed that Taiwan is Taiwan. Trump has suggested the island is part of China at least twice in recent days.",
+  "caption_es": "El Ministerio de Exteriores de Taiwán calificó de erróneas las palabras de Donald Trump, después de que publicara que casi todos los chips se fabrican en \"China (¡Taiwán!)\". El portavoz Hsiao Kuang-wei dijo que esos comentarios no ayudan a los esfuerzos conjuntos de EE.UU. y Taiwán en la cadena de suministro de chips democrática, y el presidente Lai Ching-te subrayó que Taiwán es Taiwán. Trump ha sugerido al menos dos veces en los últimos días que la isla es parte de China.",
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+    "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+  ],
+  "source_names": [
+    "Associated Press (via PBS NewsHour)",
+    "Reuters (via ABC News Australia)"
+  ],
+  "hashtags": ["#MATRIX24", "#Taiwán", "#Trump", "#Chips", "#China"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Taiwán rechazó el mensaje de Trump que situaba la fabricación de chips en \"China (¡Taiwán!)\" y dijo que perjudica la cooperación en semiconductores con EE.UU.",
+  "summary_en": "Taiwan rejected Trump's post placing chipmaking in \"China (Taiwan!)\", saying it undercuts US-Taiwan cooperation on semiconductors.",
+  "highlight_es": "Taiwán responde a Trump",
+  "highlight_en": "Taiwan pushes back",
+  "visual_label": "Chips",
+  "image_prompt": "Close-up of a silicon wafer and microchips on a clean-room workbench, cool blue light, an island coastline visible through a large window in soft focus, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Taiwan", "China"],
+    "marker": {"lat": 25.03, "lon": 121.56, "label": "Taipéi"},
+    "labels": {"Taiwan": "Taiwán", "China": "China"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué una frase de Trump sobre chips molestó tanto en Taiwán?",
+    "context_es": "Al anunciar que dejaría convertirse en ley un proyecto que limita la venta de chips avanzados a China, Trump escribió que casi todos se fabrican en \"China (¡Taiwán!)\". EE.UU. reconoce, sin respaldarla, la postura de Pekín de que Taiwán es parte de China, según AP.",
+    "why_es": "Taiwán es clave en la fabricación de chips: según AP, sus exportaciones a EE.UU. subieron un 78% en 2025 por la demanda de IA, sobre todo de TSMC y Foxconn. Según Reuters, la cercanía de Trump con Xi y la congelación de una venta de armas preocupan a Taipéi.",
+    "next_es": "Según Reuters, la oposición taiwanesa (KMT) pide al gobierno de Lai que explique qué sabe y cómo responderá. Ninguna fuente anuncia aún una aclaración de Washington.",
+    "share_es": "Envíaselo a alguien que siga la tecnología y la rivalidad entre EE.UU. y China"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261230-hacker-steals-google-gemini-4-code",
+  "status": "draft",
+  "created_at": "2026-12-30T07:54:54Z",
+  "category": "Technology",
+  "headline": "Google says an attacker stole code from two Gemini 4 AI models over Christmas",
+  "headline_es": "Google dice que un atacante robó código de dos modelos de IA Gemini 4 en Navidad",
+  "caption_en": "Google said an attacker broke into a cloud testing environment on December 24 and 25 and took copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon models, using a vulnerability involving an employee credential. Alphabet reported it to the SEC as a material cybersecurity incident and said there are no signs of access to customer, user or training data. Google is working with law enforcement to identify the attacker.",
+  "caption_es": "Google informó que un atacante entró en un entorno de pruebas en la nube el 24 y 25 de diciembre y se llevó copias del código de sus modelos Gemini 4 Hydrogen y Gemini 4 Carbon, aprovechando una vulnerabilidad relacionada con la credencial de un empleado. Alphabet lo comunicó a la SEC como un incidente de ciberseguridad material y dijo que no hay señales de acceso a datos de clientes, usuarios ni de entrenamiento. Google trabaja con las autoridades para identificar al atacante.",
+  "source_urls": [
+    "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+    "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+  ],
+  "source_names": ["CyberScoop", "The Next Web"],
+  "hashtags": ["#MATRIX24", "#Google", "#Ciberseguridad", "#InteligenciaArtificial"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Un atacante copió código de dos modelos Gemini 4 desde un entorno de pruebas de Google. La empresa dice que no se tocaron datos de usuarios.",
+  "summary_en": "An attacker copied code from two Gemini 4 models out of a Google testing environment. Google says no user data was touched.",
+  "highlight_es": "robó código",
+  "highlight_en": "stole code",
+  "visual_label": "Gemini 4",
+  "image_prompt": "Dark server room with rows of glowing racks, one open rack lit in red warning light, cables and a padlock symbol made of light floating in the air, wide cinematic view, no people, no text, no logos"
+}
