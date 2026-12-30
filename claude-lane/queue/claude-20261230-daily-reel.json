@@ -81,13 +81,22 @@
       "at": "2026-12-30T20:46:18.988Z",
       "event": "facebook_reserved",
       "facebook_attempt_id": "43bfd897-f9e1-4287-bcc6-e5a730d9fc1c"
+    },
+    {
+      "at": "2026-12-30T20:46:27.423Z",
+      "event": "facebook_published",
+      "facebook_attempt_id": "43bfd897-f9e1-4287-bcc6-e5a730d9fc1c",
+      "facebook_post_id": "1231535145875369"
     }
   ],
   "reserved_at": "2026-12-30T20:41:57.432Z",
   "permalink": "https://www.instagram.com/reel/DhliatEii6X/",
   "facebook": {
-    "status": "publishing",
+    "status": "published",
     "attempt_id": "43bfd897-f9e1-4287-bcc6-e5a730d9fc1c",
-    "reserved_at": "2026-12-30T20:46:18.988Z"
+    "reserved_at": "2026-12-30T20:46:18.988Z",
+    "post_id": "1231535145875369",
+    "video_id": "1231535145875369",
+    "published_at": "2026-12-30T20:46:27.423Z"
   }
 }
