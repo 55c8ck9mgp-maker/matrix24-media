@@ -1,0 +1,69 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261230-mapa-del-dia",
+  "status": "publishing",
+  "created_at": "2026-12-30T21:29:02.528Z",
+  "category": "Security / Geopolitics",
+  "headline": "Map of the day: Russia fires about 55 missiles and 350 drones at Ukraine hours before New Year truce",
+  "headline_es": "El mapa del día: Rusia lanza unos 55 misiles y 350 drones contra Ucrania horas antes de la tregua de Año Nuevo",
+  "caption_es": "🗺️ ¿Por qué Rusia golpeó la red eléctrica de Ucrania justo antes de una tregua?\n\nRusia lanza unos 55 misiles y 350 drones contra Ucrania horas antes de la tregua de Año Nuevo. Rusia atacó la red eléctrica de Ucrania con unos 55 misiles y casi 350 drones; hubo cortes de luz y agua y 223 mineros quedaron atrapados en Kryvyi Rih.\n\n🔊 Sube el volumen y desliza: el contexto, por qué importa y qué viene ahora.\n\n📤 Envíaselo a alguien que siga la guerra en Ucrania\n\nSigue a @matrix24global: el mundo explicado, cada día.",
+  "caption_en": "🗺️ Map of the day: Russia fires about 55 missiles and 350 drones at Ukraine hours before New Year truce\nRussia hit Ukraine's power grid with about 55 missiles and nearly 350 drones, cutting power and water and trapping 223 miners in Kryvyi Rih.",
+  "source_urls": [
+    "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+    "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "Reuters (via ABC News Australia)"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ElMapaDelDia",
+    "#geopolitica",
+    "#noticias",
+    "#Ucrania",
+    "#Rusia",
+    "#Ukraine",
+    "#Tregua"
+  ],
+  "media_format": "carousel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-1.jpg",
+  "carousel_urls": [
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-1.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-2.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-3.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-4.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-5.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261230-mapa-del-dia/slide-6.mp4"
+  ],
+  "map": {
+    "focus": [
+      "Ukraine"
+    ],
+    "marker": {
+      "lat": 47.91,
+      "lon": 33.39,
+      "label": "Kryvyi Rih"
+    },
+    "labels": {
+      "Ukraine": "Ucrania"
+    }
+  },
+  "mapa": {
+    "story_id": "claude-20261230-russia-barrage-hits-ukraine-before-truce"
+  },
+  "publish_attempt_id": "71e281d7-7cc9-4fd7-aa8a-3bfd93bf58d5",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-30T21:29:02.528Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-30T21:29:02.528Z",
+      "event": "reserved",
+      "publish_attempt_id": "71e281d7-7cc9-4fd7-aa8a-3bfd93bf58d5"
+    }
+  ],
+  "reserved_at": "2026-12-30T21:29:02.528Z"
+}
