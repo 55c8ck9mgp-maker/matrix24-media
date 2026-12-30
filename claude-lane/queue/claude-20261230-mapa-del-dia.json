@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261230-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2026-12-30T21:29:02.528Z",
   "category": "Security / Geopolitics",
   "headline": "Map of the day: Russia fires about 55 missiles and 350 drones at Ukraine hours before New Year truce",
@@ -53,7 +53,7 @@
     "story_id": "claude-20261230-russia-barrage-hits-ukraine-before-truce"
   },
   "publish_attempt_id": "71e281d7-7cc9-4fd7-aa8a-3bfd93bf58d5",
-  "ig_media_id": null,
+  "ig_media_id": "17937090981161873",
   "history": [
     {
       "at": "2026-12-30T21:29:02.528Z",
@@ -63,7 +63,14 @@
       "at": "2026-12-30T21:29:02.528Z",
       "event": "reserved",
       "publish_attempt_id": "71e281d7-7cc9-4fd7-aa8a-3bfd93bf58d5"
+    },
+    {
+      "at": "2026-12-30T21:35:39.764Z",
+      "event": "published",
+      "publish_attempt_id": "71e281d7-7cc9-4fd7-aa8a-3bfd93bf58d5",
+      "ig_media_id": "17937090981161873"
     }
   ],
-  "reserved_at": "2026-12-30T21:29:02.528Z"
+  "reserved_at": "2026-12-30T21:29:02.528Z",
+  "permalink": "https://www.instagram.com/p/DhloVzSjcfh/"
 }
