@@ -1,0 +1,31 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-oil-jumps-on-report-of-new-iran-strikes",
+  "status": "draft",
+  "created_at": "2026-12-31T13:55:16Z",
+  "category": "Economy",
+  "headline": "Oil jumps about 5% after reports that Trump is weighing new strikes on Iran",
+  "headline_es": "El petróleo sube cerca de un 5% tras informes de que Trump sopesa nuevos ataques contra Irán",
+  "caption_en": "Oil prices rose about 5% on Thursday, with Brent crude above $88 a barrel, after The New York Times reported that President Trump is weighing new strikes on Iran. The Times said no decision had been made. Brent is up about 45% this year, with analysts pointing to thin holiday trading and the unresolved disruption to shipping in the Strait of Hormuz.",
+  "caption_es": "El precio del petróleo subió cerca de un 5% el jueves, con el Brent por encima de 88 dólares por barril, después de que The New York Times informara que el presidente Trump sopesa nuevos ataques contra Irán. Según el diario, aún no hay una decisión. El Brent acumula una subida de alrededor del 45% este año; analistas señalan el bajo volumen de las fiestas y la interrupción sin resolver del tráfico marítimo en el estrecho de Ormuz.",
+  "source_urls": [
+    "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+    "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/"
+  ],
+  "source_names": ["Al Jazeera", "The Irish Times"],
+  "hashtags": ["#MATRIX24", "#Petróleo", "#Oil", "#Irán", "#Brent"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "El Brent superó los 88 dólares tras informes de que Trump evalúa nuevos ataques a Irán. Según The New York Times, aún no hay decisión.",
+  "summary_en": "Brent topped $88 a barrel after reports that Trump is weighing new strikes on Iran. The New York Times said no decision has been made.",
+  "highlight_es": "El petróleo sube",
+  "highlight_en": "Oil jumps",
+  "visual_label": "Brent",
+  "image_prompt": "Offshore oil platform and a large crude tanker at dusk on a calm sea, orange sky reflecting on the water, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Iran"],
+    "labels": {"Iran": "Irán"}
+  }
+}

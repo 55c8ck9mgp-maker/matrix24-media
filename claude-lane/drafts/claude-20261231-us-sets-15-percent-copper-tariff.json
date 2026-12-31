@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-us-sets-15-percent-copper-tariff",
+  "status": "draft",
+  "created_at": "2026-12-31T13:55:16Z",
+  "category": "Economy",
+  "headline": "US sets 15% tariff on refined copper imports from January 1, and copper prices jump",
+  "headline_es": "EE.UU. impone un arancel del 15% al cobre refinado desde el 1 de enero y el precio se dispara",
+  "caption_en": "President Trump signed a proclamation imposing a 15% tariff on imports of refined copper starting January 1, 2027, rising to 30% in 2028. Copper prices jumped on Thursday: London copper rose as much as 9%, according to Reuters. The Commerce Department will propose extending the tariffs to more copper derivative products.",
+  "caption_es": "El presidente Trump firmó una proclamación que impone un arancel del 15% a las importaciones de cobre refinado a partir del 1 de enero de 2027, que subirá al 30% en 2028. El precio del cobre se disparó el jueves: en Londres llegó a subir un 9%, según Reuters. El Departamento de Comercio propondrá extender los aranceles a más productos derivados del cobre.",
+  "source_urls": [
+    "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+    "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126",
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  ],
+  "source_names": ["Reuters (via Yahoo Finance)", "Quartz", "The White House"],
+  "hashtags": ["#MATRIX24", "#Cobre", "#Aranceles", "#Copper", "#Economía"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Desde el 1 de enero, EE.UU. cobrará un 15% al cobre refinado importado y un 30% desde 2028. El cobre llegó a subir un 9% en Londres y alcanzó el límite diario en Shanghái, según Reuters.",
+  "summary_en": "From January 1 the US will charge 15% on imported refined copper, rising to 30% in 2028. London copper rose as much as 9% and Shanghai hit its daily limit, Reuters reported.",
+  "highlight_es": "arancel del 15%",
+  "highlight_en": "15% tariff",
+  "visual_label": "Cobre",
+  "image_prompt": "Stacks of shiny refined copper cathode sheets on pallets in a large industrial port warehouse, cargo cranes and container ships visible through open doors, warm light, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["United States of America", "Chile"],
+    "labels": {"United States of America": "Estados Unidos", "Chile": "Chile"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué un arancel de EE.UU. al cobre importa tanto en Chile y Perú?",
+    "context_es": "EE.UU. importa cerca de la mitad del cobre que usa y solo tiene dos fundiciones operativas, según Reuters. La Casa Blanca dice que el arancel busca proteger su industria de refinado por seguridad nacional, tras un informe del Departamento de Comercio.",
+    "why_es": "Según Reuters, Chile aporta el 46% del cobre refinado que importa EE.UU., seguido de Canadá, Congo, Perú y México. El cobre llegó a subir un 9% en Londres y tocó el límite diario en Shanghái tras el anuncio.",
+    "next_es": "El arancel del 15% empieza el 1 de enero de 2027 y sube al 30% el 1 de enero de 2028. Comercio propondrá sumar más derivados del cobre. Un analista citado por Reuters espera que Chile y otros pidan exenciones.",
+    "share_es": "Envíaselo a alguien que siga la economía de Chile o Perú"
+  }
+}

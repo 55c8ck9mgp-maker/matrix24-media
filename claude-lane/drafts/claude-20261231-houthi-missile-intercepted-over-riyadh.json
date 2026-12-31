@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-houthi-missile-intercepted-over-riyadh",
+  "status": "draft",
+  "created_at": "2026-12-31T13:55:16Z",
+  "category": "Security / Geopolitics",
+  "headline": "Saudi-led coalition says it destroyed a Houthi missile aimed at Riyadh after tower threat",
+  "headline_es": "La coalición saudí dice que destruyó un misil hutí lanzado hacia Riad tras amenazar una torre",
+  "caption_en": "The Saudi-led coalition said on Thursday its air defences destroyed a Houthi ballistic missile fired toward the Riyadh region. The Houthis had told people to leave the Majdoul commercial tower in Riyadh, and Saudi authorities issued a danger alert that was lifted about 10 minutes later. No casualties or damage were reported, and the claims could not be independently verified.",
+  "caption_es": "La coalición liderada por Arabia Saudí dijo el jueves que sus defensas aéreas destruyeron un misil balístico hutí lanzado hacia la región de Riad. Los hutíes habían pedido evacuar la torre comercial Majdoul, en Riad, y las autoridades saudíes emitieron una alerta de peligro que se levantó unos 10 minutos después. No se informó de víctimas ni daños, y las afirmaciones no pudieron verificarse de forma independiente.",
+  "source_urls": [
+    "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
+    "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/"
+  ],
+  "source_names": ["The Defense Post", "Reuters (via The Irish Times)"],
+  "hashtags": ["#MATRIX24", "#Riad", "#Yemen", "#ArabiaSaudí", "#Houthis"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Arabia Saudí activó una alerta en Riad tras una amenaza hutí contra la torre Majdoul. La coalición dice que derribó el misil; no hubo reportes de víctimas.",
+  "summary_en": "Saudi Arabia issued an alert in Riyadh after a Houthi threat against Majdoul tower. The coalition says it downed the missile; no casualties were reported.",
+  "highlight_es": "misil hutí",
+  "highlight_en": "Houthi missile",
+  "visual_label": "Riad",
+  "image_prompt": "Modern desert city skyline of glass skyscrapers at night under a dark sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Saudi Arabia", "Yemen"],
+    "marker": {"lat": 24.71, "lon": 46.68, "label": "Riad"},
+    "labels": {"Saudi Arabia": "Arabia Saudí", "Yemen": "Yemen"}
+  }
+}
