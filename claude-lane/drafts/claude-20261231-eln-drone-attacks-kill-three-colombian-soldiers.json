@@ -1,0 +1,50 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-31T01:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261231-eln-drone-attacks-kill-three-colombian-soldiers",
+  "category": "Colombia / Latin America",
+  "headline": "Drone attacks blamed on the ELN kill three Colombian soldiers in Ocaña and Amalfi",
+  "headline_es": "Ataques con drones atribuidos al ELN matan a tres soldados colombianos en Ocaña y Amalfi",
+  "caption_en": "Three Colombian soldiers were killed in separate drone attacks in Ocaña, Norte de Santander, and Amalfi, Antioquia, which authorities blame on the ELN rebel group. In Ocaña two soldiers died and five were wounded. President Abelardo de la Espriella condemned the attacks and ordered stepped-up ground and air operations to find those responsible.",
+  "caption_es": "Tres soldados colombianos murieron en ataques con drones separados en Ocaña, Norte de Santander, y Amalfi, Antioquia, que las autoridades atribuyen a la guerrilla del ELN. En Ocaña murieron dos soldados y cinco resultaron heridos. El presidente Abelardo de la Espriella condenó los ataques y ordenó intensificar las operaciones por tierra y aire para encontrar a los responsables.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group",
+    "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/tres-soldados-muertos-en-dos-ataques-con-drones-atribuidos-al-eln-en-amalfi-y-ocana",
+    "https://www.vanguardia.com/colombia/2026/12/30/ataque-con-drones-del-eln-en-ocana-dejo-dos-soldados-muertos-y-cinco-heridos/"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Cambio",
+    "Vanguardia"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Colombia",
+    "#ELN",
+    "#Drones"
+  ],
+  "summary_es": "Dos ataques con drones atribuidos al ELN dejaron tres soldados muertos en Ocaña y Amalfi. El Gobierno ordenó reforzar las operaciones.",
+  "summary_en": "Two drone attacks blamed on the ELN left three soldiers dead in Ocaña and Amalfi. The government ordered stepped-up operations.",
+  "highlight_es": "tres soldados colombianos",
+  "highlight_en": "three Colombian soldiers",
+  "visual_label": "Drones",
+  "image_prompt": "Small quadcopter drone silhouette over dense green Andean mountain jungle at dawn, mist in the valleys, a remote rural dirt road and military-style tents far below, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": [
+      "Colombia"
+    ],
+    "marker": {
+      "lat": 8.24,
+      "lon": -73.36,
+      "label": "Ocaña"
+    },
+    "labels": {
+      "Colombia": "Colombia"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "lane": "claude",
+  "status": "draft",
+  "created_at": "2026-12-31T01:58:00Z",
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "content_id": "claude-20261231-israeli-drone-strikes-bus-near-tripoli",
+  "category": "Security / Geopolitics",
+  "headline": "Israeli drone strikes a bus near Lebanon's Tripoli, first attack in the north since June",
+  "headline_es": "Un dron israelí ataca un autobús cerca de Trípoli, el primer ataque en el norte del Líbano desde junio",
+  "caption_en": "An Israeli drone struck a Syrian-registered bus on the Beddawi highway near Tripoli on Wednesday, the first Israeli attack on northern Lebanon since the June ceasefire. Israel said it hit a Hezbollah weapons shipment from Syria; Hezbollah denied it, and the Lebanese army said an initial inspection found no weapons. No injuries were reported, and the army detained two Syrians who had fled the bus.",
+  "caption_es": "Un dron israelí atacó el miércoles un autobús con matrícula siria en la autopista de Beddawi, cerca de Trípoli, el primer ataque israelí en el norte del Líbano desde el alto el fuego de junio. Israel dijo que golpeó un cargamento de armas para Hezbolá procedente de Siria; Hezbolá lo negó y el ejército libanés dijo que una primera inspección no halló armas. No se reportaron heridos y el ejército detuvo a dos sirios que habían huido del autobús.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+    "https://www.arabnews.com/middle-east/israeli-drone-strikes-passenger-bus-in-northern-lebanon-3018303",
+    "https://www.al-monitor.com/originals/2026/12/israel-says-hezbollah-arms-shipment-hit-rare-strike-lebanons-tripoli"
+  ],
+  "source_names": [
+    "Al Jazeera",
+    "Arab News",
+    "Al-Monitor"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Líbano",
+    "#Lebanon",
+    "#Israel",
+    "#Hezbolá"
+  ],
+  "summary_es": "Israel dice que atacó armas de Hezbolá en un autobús sirio cerca de Trípoli; el ejército libanés no halló armas en una primera inspección. No hubo heridos.",
+  "summary_en": "Israel says it hit Hezbollah weapons on a Syrian bus near Tripoli; the Lebanese army found no weapons in an initial check. No one was hurt.",
+  "highlight_es": "Trípoli",
+  "highlight_en": "Tripoli",
+  "visual_label": "Trípoli",
+  "image_prompt": "Empty coastal highway at dusk with a scorched intercity bus stopped on the roadside, firefighting foam on the asphalt, Mediterranean port cranes in the distance, small drone silhouette high in a hazy sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Lebanon"
+    ],
+    "marker": {
+      "lat": 34.45,
+      "lon": 35.86,
+      "label": "Trípoli"
+    },
+    "labels": {
+      "Lebanon": "Líbano"
+    }
+  },
+  "explainer": {
+    "hook_es": "¿Por qué un ataque a un autobús en el norte del Líbano preocupa tanto?",
+    "context_es": "Desde el alto el fuego de junio, Israel había limitado sus ataques al sur del Líbano. El Gobierno libanés intenta frenar el contrabando de armas desde Siria: desde octubre sus fuerzas han incautado al menos cuatro cargamentos de explosivos, según Al-Monitor.",
+    "why_es": "Trípoli es la segunda ciudad del Líbano y está lejos del frente sur. Israel dijo que actuó contra la preparación de Hezbolá para volver a combatir; Hezbolá lo acusó de querer imponer nuevas condiciones. Las versiones sobre las armas se contradicen.",
+    "next_es": "Una unidad militar especializada inspecciona el autobús y los dos sirios detenidos son interrogados bajo la dirección de la justicia libanesa. Israel dijo que seguirá actuando de forma selectiva.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}
