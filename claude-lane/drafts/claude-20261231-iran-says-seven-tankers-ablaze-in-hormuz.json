@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-iran-says-seven-tankers-ablaze-in-hormuz",
+  "status": "draft",
+  "created_at": "2026-12-31T07:55:37Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran says seven tankers caught fire after hitting naval mines in the Strait of Hormuz",
+  "headline_es": "Irán dice que siete petroleros se incendiaron tras chocar con minas en el estrecho de Ormuz",
+  "caption_en": "Iranian state media, citing the army, said on Thursday that seven tankers have caught fire in the Strait of Hormuz after hitting naval mines since late Wednesday. Iran gave no ship names, flags or casualty figures, and the reports have not been independently verified. Earlier this month, US Central Command disputed a similar Iranian claim about tankers hitting mines.",
+  "caption_es": "Medios estatales iraníes, citando al ejército, dijeron el jueves que siete petroleros se incendiaron en el estrecho de Ormuz tras chocar con minas navales desde la noche del miércoles. Irán no dio nombres de los barcos, banderas ni cifras de víctimas, y los informes no han sido verificados de forma independiente. A comienzos de mes, el Comando Central de EE.UU. cuestionó una afirmación iraní similar sobre petroleros alcanzados por minas.",
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz-3018371",
+    "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+    "https://eaworldview.com/2026/12/us-war-on-iran-vance-bessent-seek-talks-with-tehran"
+  ],
+  "source_names": ["Reuters (via Arab News)", "Al Jazeera", "EA WorldView"],
+  "hashtags": ["#MATRIX24", "#Ormuz", "#Hormuz", "#Irán", "#Petróleo"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según el ejército iraní, siete petroleros ardieron en Ormuz tras chocar con minas desde el miércoles por la noche. No hay confirmación independiente ni datos de los barcos.",
+  "summary_en": "Iran's army says seven tankers have burned in Hormuz after hitting mines since Wednesday night. There is no independent confirmation and no ship details.",
+  "highlight_es": "siete petroleros",
+  "highlight_en": "seven tankers",
+  "visual_label": "Ormuz",
+  "image_prompt": "Several oil tankers on a calm grey sea in a narrow strait between arid rocky coastlines, thin columns of dark smoke rising far on the horizon, overcast dusk sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["Iran", "Oman"],
+    "marker": {"lat": 26.57, "lon": 56.25, "label": "Estrecho de Ormuz"},
+    "labels": {"Iran": "Irán", "Oman": "Omán"}
+  },
+  "explainer": {
+    "hook_es": "¿Qué está pasando con los barcos que cruzan el estrecho de Ormuz?",
+    "context_es": "EE.UU. e Irán llevan unos diez meses en guerra, según EA WorldView. Esta semana varios buques fueron alcanzados en la zona, entre ellos el metanero catarí Bu Samra. Irán atribuye casi todos los incidentes a minas; analistas citados por EA WorldView apuntan a misiles y drones.",
+    "why_es": "Por Ormuz salen petroleros y metaneros del Golfo. Según EA WorldView, un barco con 17 marinos indios fue atacado con drones y un tripulante murió. El ejército de EE.UU. dijo el lunes que destruyó un dron marino iraní sospechoso de intentar sembrar minas, según Reuters.",
+    "next_es": "Según EA WorldView, Irán dice que aceptar sus \"siete condiciones\" reabriría el estrecho. EE.UU. pidió conversaciones directas con Teherán, que aún no ha respondido, según fuentes citadas por ese medio.",
+    "share_es": "Envíaselo a alguien que siga el precio del petróleo"
+  }
+}

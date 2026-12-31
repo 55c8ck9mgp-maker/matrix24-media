@@ -1,0 +1,33 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-tour-bus-crash-kills-23-in-turkey",
+  "status": "draft",
+  "created_at": "2026-12-31T07:55:37Z",
+  "category": "World",
+  "headline": "Tour bus plunges about 50 metres off an icy highway in eastern Turkey, killing 23",
+  "headline_es": "Un autobús turístico cae unos 50 metros en una carretera helada del este de Turquía: 23 muertos",
+  "caption_en": "At least 23 people were killed and dozens injured early Thursday when a tour bus carrying 48 people plunged about 50 metres off the Erzurum-Tortum highway in eastern Turkey. The bus was one of seven taking travellers from Diyarbakir to Tbilisi, Georgia. Erzurum governor Aydin Barus said the driving may not have suited the road and weather conditions.",
+  "caption_es": "Al menos 23 personas murieron y decenas resultaron heridas la madrugada del jueves cuando un autobús turístico con 48 personas cayó unos 50 metros desde la carretera Erzurum-Tortum, en el este de Turquía. El autobús era uno de siete que llevaban viajeros de Diyarbakir a Tiflis, Georgia. El gobernador de Erzurum, Aydin Barus, dijo que la conducción pudo no ser adecuada a las condiciones de la vía y del clima.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
+    "https://www.ksl.com/article/51655697/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports",
+    "https://www.thenationalnews.com/news/mena/2026/12/31/turkey-crash-23-killed-and-dozens-injured-as-tour-bus-plunges-off-a-cliff/"
+  ],
+  "source_names": ["Al Jazeera", "AP (via KSL)", "The National"],
+  "hashtags": ["#MATRIX24", "#Turquía", "#Erzurum", "#Accidente"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Un autobús que iba de Diyarbakir a Tiflis cayó a un barranco en Erzurum, en el este de Turquía. Hay al menos 23 muertos y decenas de heridos.",
+  "summary_en": "A bus travelling from Diyarbakir to Tbilisi fell into a ravine in Erzurum, eastern Turkey. At least 23 people died and dozens were injured.",
+  "highlight_es": "23 muertos",
+  "highlight_en": "killing 23",
+  "visual_label": "Erzurum",
+  "image_prompt": "Winding mountain highway covered in snow and ice at night in eastern Anatolia, steep ravine beside the road, emergency vehicle lights glowing faintly in the distance, wide cinematic view, no people, no text, no logos",
+  "map": {
+    "focus": ["Turkey"],
+    "marker": {"lat": 39.9, "lon": 41.27, "label": "Erzurum"},
+    "labels": {"Turkey": "Turquía"}
+  }
+}
