@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-storm-postpones-rose-parade",
+  "status": "draft",
+  "created_at": "2026-12-31T19:56:00Z",
+  "category": "Climate",
+  "headline": "Powerful storm drenches Southern California and pushes back the New Year's Rose Parade",
+  "headline_es": "Una fuerte tormenta empapa el sur de California y obliga a aplazar el Desfile de las Rosas",
+  "caption_en": "A powerful winter storm is hitting Southern California with heavy rain and strong winds, bringing a risk of flooding and mudslides into New Year's Day. Organizers postponed Pasadena's 138th Rose Parade from January 1, saying it was not a safe option, and are aiming for Saturday, January 2. Forecasters expect the storm to peak from New Year's Eve into New Year's Day.",
+  "caption_es": "Una fuerte tormenta invernal azota el sur de California con lluvias intensas y fuertes vientos, con riesgo de inundaciones y deslizamientos de lodo hasta el Año Nuevo. Los organizadores aplazaron el 138.º Desfile de las Rosas de Pasadena, previsto para el 1 de enero, por considerarlo inseguro, y apuntan al sábado 2 de enero. Los meteorólogos prevén que la tormenta alcance su punto máximo entre la Nochevieja y el Año Nuevo.",
+  "source_urls": [
+    "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+    "https://www.foxla.com/news/rose-parade-2027-pasadena-update"
+  ],
+  "source_names": ["AP (via PBS NewsHour)", "FOX 11 Los Angeles"],
+  "hashtags": ["#MATRIX24", "#California", "#RoseParade", "#Tormenta", "#Clima"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Lluvias intensas y fuertes vientos golpean el sur de California, con riesgo de inundaciones y deslaves. El Desfile de las Rosas se aplazó al sábado 2 de enero.",
+  "summary_en": "Heavy rain and strong winds are hitting Southern California, with flood and mudslide risk. The Rose Parade was pushed back, with organizers aiming for January 2.",
+  "highlight_es": "Desfile de las Rosas",
+  "highlight_en": "Rose Parade",
+  "visual_label": "Pasadena",
+  "image_prompt": "Wide palm-lined city boulevard under torrential rain at dusk, flooded gutters, empty grandstands covered with tarps, dark storm clouds over distant mountains, cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["United States of America"],
+    "marker": {"lat": 34.15, "lon": -118.14, "label": "Pasadena"},
+    "labels": {"United States of America": "Estados Unidos"}
+  }
+}

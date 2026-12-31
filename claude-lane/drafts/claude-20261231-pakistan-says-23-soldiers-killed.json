@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-pakistan-says-23-soldiers-killed",
+  "status": "draft",
+  "created_at": "2026-12-31T19:56:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Pakistan's military says 23 soldiers and 45 militants killed in Balochistan and northwest",
+  "headline_es": "El ejército de Pakistán dice que murieron 23 soldados y 45 insurgentes en Baluchistán y el noroeste",
+  "caption_en": "Pakistan's military said 18 soldiers were killed when militants attacked a security post in the Ani area of Noshki, Balochistan, near the Afghan border, and that 23 attackers died in that fighting and related operations. Five more soldiers and 22 militants were killed in operations in Khyber Pakhtunkhwa, it said. The figures come from the military and have not been independently verified.",
+  "caption_es": "El ejército de Pakistán dijo que 18 soldados murieron cuando insurgentes atacaron un puesto de seguridad en la zona de Ani, en Noshki (Baluchistán), cerca de la frontera afgana, y que 23 atacantes murieron en ese combate y en operaciones relacionadas. Otros cinco soldados y 22 insurgentes murieron en operaciones en Khyber Pakhtunkhwa, según el ejército. Las cifras provienen de los militares y no han sido verificadas de forma independiente.",
+  "source_urls": [
+    "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr",
+    "https://www.brecorder.com/news/40456159/23-soldiers-martyred-56-terrorists-killed-in-kp-balochistan-operations"
+  ],
+  "source_names": ["Dawn", "Business Recorder"],
+  "hashtags": ["#MATRIX24", "#Pakistán", "#Pakistan", "#Baluchistán"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Según el ejército paquistaní, 18 soldados murieron en un ataque a un puesto fronterizo en Noshki y otros cinco en el noroeste. Dice haber abatido a 45 insurgentes.",
+  "summary_en": "Pakistan's military says 18 soldiers died in an attack on a border post in Noshki and five more in the northwest. It says 45 militants were killed.",
+  "highlight_es": "23 soldados",
+  "highlight_en": "23 soldiers",
+  "visual_label": "Baluchistán",
+  "image_prompt": "Remote military outpost of sandbags and a watchtower on a barren rocky desert ridge, dusty mountains in the distance, harsh late-afternoon light, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Pakistan", "Afghanistan"],
+    "marker": {"lat": 29.55, "lon": 66.02, "label": "Noshki"},
+    "labels": {"Pakistan": "Pakistán", "Afghanistan": "Afganistán"}
+  }
+}

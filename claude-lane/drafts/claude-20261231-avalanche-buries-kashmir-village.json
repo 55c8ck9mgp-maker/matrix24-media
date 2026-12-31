@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-avalanche-buries-kashmir-village",
+  "status": "draft",
+  "created_at": "2026-12-31T19:56:00Z",
+  "category": "World",
+  "headline": "About 60 feared dead after an avalanche buries a remote village in Kashmir's Gurez valley",
+  "headline_es": "Temen unos 60 muertos tras una avalancha que sepultó una aldea remota en el valle de Gurez, Cachemira",
+  "caption_en": "An avalanche has buried the village of Gund Gul Sheikh in the Gurez valley of Bandipora district, in Indian-administered Kashmir, and Chief Minister Omar Abdullah said the death toll is expected to be around 60. The area has been cut off by the heaviest snowfall in decades, and officials learned of the disaster only on Thursday. Army avalanche teams and national disaster responders are trying to reach the village.",
+  "caption_es": "Una avalancha sepultó la aldea de Gund Gul Sheikh, en el valle de Gurez del distrito de Bandipora, en la Cachemira administrada por India, y el jefe de gobierno regional, Omar Abdullah, dijo que se esperan unos 60 muertos. La zona estaba aislada por la mayor nevada en décadas y las autoridades solo supieron del desastre el jueves. Equipos del ejército especializados en avalanchas y de respuesta a desastres intentan llegar a la aldea.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+    "https://www.arabnews.com/world/dozens-feared-dead-after-avalanche-buries-kashmir-village-amid-heaviest-snowfall-in-decades-3018409"
+  ],
+  "source_names": ["Al Jazeera (Reuters/Anadolu)", "Arab News"],
+  "hashtags": ["#MATRIX24", "#Cachemira", "#Kashmir", "#Avalancha", "#India"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Una avalancha sepultó una aldea aislada del valle de Gurez, en Cachemira. El jefe de gobierno regional calcula unos 60 muertos; los rescatistas aún intentan llegar.",
+  "summary_en": "An avalanche buried a cut-off village in Kashmir's Gurez valley. The region's chief minister expects about 60 dead; rescuers are still trying to reach it.",
+  "highlight_es": "unos 60 muertos",
+  "highlight_en": "About 60 feared dead",
+  "visual_label": "Gurez",
+  "image_prompt": "Remote Himalayan mountain valley buried under deep fresh snow, small wooden houses half covered by a massive avalanche debris field below steep white slopes, grey overcast winter sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": ["India", "Pakistan"],
+    "marker": {"lat": 34.63, "lon": 74.83, "label": "Gurez, Cachemira"},
+    "labels": {"India": "India", "Pakistan": "Pakistán"}
+  },
+  "explainer": {
+    "hook_es": "¿Cómo pudo una aldea entera quedar bajo la nieve sin que nadie lo supiera durante días?",
+    "context_es": "Cachemira sufre la mayor nevada en décadas desde el viernes pasado. La aldea de Gund Gul Sheikh, en la zona de Tulail, quedó aislada: sin carretera, con cortes de luz y comunicaciones. Según un funcionario local, la avalancha cayó probablemente hace días y solo se supo el jueves.",
+    "why_es": "Antes de esta avalancha ya habían muerto al menos 25 personas por el temporal en Cachemira, entre ellas cuatro militares. Más de 1.000 turistas y vecinos fueron evacuados de Sonamarg, y los vuelos a Srinagar estuvieron suspendidos tres días, según Al Jazeera.",
+    "next_es": "Equipos del ejército y de respuesta a desastres intentan llegar a Tulail, que sigue inaccesible; no hay fecha para reabrir la carretera. El servicio meteorológico de India prevé que siga nevando.",
+    "share_es": "Envíaselo a alguien que viva o viaje por zonas de montaña"
+  }
+}
