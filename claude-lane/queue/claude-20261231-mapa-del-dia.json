@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20261231-mapa-del-dia",
-  "status": "publishing",
+  "status": "ready_to_publish",
   "created_at": "2026-12-31T21:27:40.818Z",
   "category": "World",
   "headline": "Map of the day: About 60 feared dead after an avalanche buries a remote village in Kashmir's Gurez valley",
@@ -54,7 +54,7 @@
   "mapa": {
     "story_id": "claude-20261231-avalanche-buries-kashmir-village"
   },
-  "publish_attempt_id": "eba1aa41-b369-4b58-ac33-29ab51b508f6",
+  "publish_attempt_id": null,
   "ig_media_id": null,
   "history": [
     {
@@ -65,7 +65,13 @@
       "at": "2026-12-31T21:27:40.818Z",
       "event": "reserved",
       "publish_attempt_id": "eba1aa41-b369-4b58-ac33-29ab51b508f6"
+    },
+    {
+      "at": "2026-12-31T21:38:34.679Z",
+      "event": "not_invoked",
+      "publish_attempt_id": "eba1aa41-b369-4b58-ac33-29ab51b508f6",
+      "reason": "carousel_child_5_container_not_ready"
     }
   ],
-  "reserved_at": "2026-12-31T21:27:40.818Z"
+  "reserved_at": null
 }
