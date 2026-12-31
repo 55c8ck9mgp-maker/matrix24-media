@@ -1,0 +1,71 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20261231-mapa-del-dia",
+  "status": "publishing",
+  "created_at": "2026-12-31T21:27:40.818Z",
+  "category": "World",
+  "headline": "Map of the day: About 60 feared dead after an avalanche buries a remote village in Kashmir's Gurez valley",
+  "headline_es": "El mapa del día: Temen unos 60 muertos tras una avalancha que sepultó una aldea remota en el valle de Gurez, Cachemira",
+  "caption_es": "🗺️ ¿Cómo pudo una aldea entera quedar bajo la nieve sin que nadie lo supiera durante días?\n\nTemen unos 60 muertos tras una avalancha que sepultó una aldea remota en el valle de Gurez, Cachemira. Una avalancha sepultó una aldea aislada del valle de Gurez, en Cachemira. El jefe de gobierno regional calcula unos 60 muertos; los rescatistas aún intentan llegar.\n\n🔊 Sube el volumen y desliza: el contexto, por qué importa y qué viene ahora.\n\n📤 Envíaselo a alguien que viva o viaje por zonas de montaña\n\nSigue a @matrix24global: el mundo explicado, cada día.",
+  "caption_en": "🗺️ Map of the day: About 60 feared dead after an avalanche buries a remote village in Kashmir's Gurez valley\nAn avalanche buried a cut-off village in Kashmir's Gurez valley. The region's chief minister expects about 60 dead; rescuers are still trying to reach it.",
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+    "https://www.arabnews.com/world/dozens-feared-dead-after-avalanche-buries-kashmir-village-amid-heaviest-snowfall-in-decades-3018409"
+  ],
+  "source_names": [
+    "Al Jazeera (Reuters/Anadolu)",
+    "Arab News"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#ElMapaDelDia",
+    "#geopolitica",
+    "#noticias",
+    "#Cachemira",
+    "#Kashmir",
+    "#Avalancha",
+    "#India"
+  ],
+  "media_format": "carousel",
+  "image_url": "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-1.jpg",
+  "carousel_urls": [
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-1.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-2.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-3.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-4.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-5.mp4",
+    "https://raw.githubusercontent.com/55c8ck9mgp-maker/matrix24-media/main/claude-lane/media/mapa/claude-20261231-mapa-del-dia/slide-6.mp4"
+  ],
+  "map": {
+    "focus": [
+      "India",
+      "Pakistan"
+    ],
+    "marker": {
+      "lat": 34.63,
+      "lon": 74.83,
+      "label": "Gurez, Cachemira"
+    },
+    "labels": {
+      "India": "India",
+      "Pakistan": "Pakistán"
+    }
+  },
+  "mapa": {
+    "story_id": "claude-20261231-avalanche-buries-kashmir-village"
+  },
+  "publish_attempt_id": "eba1aa41-b369-4b58-ac33-29ab51b508f6",
+  "ig_media_id": null,
+  "history": [
+    {
+      "at": "2026-12-31T21:27:40.818Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-12-31T21:27:40.818Z",
+      "event": "reserved",
+      "publish_attempt_id": "eba1aa41-b369-4b58-ac33-29ab51b508f6"
+    }
+  ],
+  "reserved_at": "2026-12-31T21:27:40.818Z"
+}
