@@ -1,7 +1,7 @@
 {
   "lane": "claude",
   "content_id": "claude-20270101-mapa-del-dia",
-  "status": "publishing",
+  "status": "published",
   "created_at": "2027-01-01T21:44:47.295Z",
   "category": "Economy",
   "headline": "Map of the day: Trump raises US tariffs on Canadian cars and auto parts to 35%, and Carney calls it unjustified",
@@ -52,7 +52,7 @@
     "story_id": "claude-20270101-us-raises-canada-auto-tariffs-to-35"
   },
   "publish_attempt_id": "42b4e8b9-58e0-4184-be76-0a2ed5664777",
-  "ig_media_id": null,
+  "ig_media_id": "18107613842552156",
   "history": [
     {
       "at": "2027-01-01T21:44:47.295Z",
@@ -62,7 +62,14 @@
       "at": "2027-01-01T21:44:47.295Z",
       "event": "reserved",
       "publish_attempt_id": "42b4e8b9-58e0-4184-be76-0a2ed5664777"
+    },
+    {
+      "at": "2027-01-01T21:49:00.715Z",
+      "event": "published",
+      "publish_attempt_id": "42b4e8b9-58e0-4184-be76-0a2ed5664777",
+      "ig_media_id": "18107613842552156"
     }
   ],
-  "reserved_at": "2027-01-01T21:44:47.295Z"
+  "reserved_at": "2027-01-01T21:44:47.295Z",
+  "permalink": "https://www.instagram.com/p/Dhqzd25j0hi/"
 }
