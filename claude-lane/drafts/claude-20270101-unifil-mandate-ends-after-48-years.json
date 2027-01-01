@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270101-unifil-mandate-ends-after-48-years",
+  "status": "draft",
+  "created_at": "2027-01-01T01:57:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "UN peacekeeping mission in Lebanon reaches the end of its mandate after 48 years",
+  "headline_es": "La misión de paz de la ONU en el Líbano llega al final de su mandato tras 48 años",
+  "caption_en": "The mandate of UNIFIL, the UN peacekeeping force deployed in southern Lebanon since 1978, expired on December 31, and its roughly 7,500 troops now have about a year to withdraw. UN Secretary-General António Guterres said the force saved countless lives and called for a full cessation of hostilities and the withdrawal of Israeli forces from all areas north of the Blue Line. The Security Council plans to decide on future international support for Lebanon by March 31.",
+  "caption_es": "El mandato de la FINUL, la fuerza de paz de la ONU desplegada en el sur del Líbano desde 1978, venció el 31 de diciembre, y sus cerca de 7.500 efectivos tienen ahora alrededor de un año para retirarse. El secretario general de la ONU, António Guterres, dijo que la fuerza salvó innumerables vidas y pidió el cese total de las hostilidades y la retirada de las fuerzas israelíes de todas las zonas al norte de la Línea Azul. El Consejo de Seguridad prevé decidir antes del 31 de marzo sobre el apoyo internacional futuro al Líbano.",
+  "summary_es": "La FINUL, desplegada en el sur del Líbano desde 1978, terminó su mandato el 31 de diciembre. Sus cerca de 7.500 cascos azules se retirarán durante 2027, sin una fuerza sucesora acordada.",
+  "summary_en": "UNIFIL, deployed in southern Lebanon since 1978, ended its mandate on December 31. Its roughly 7,500 peacekeepers will withdraw during 2027, with no successor force agreed.",
+  "highlight_es": "final de su mandato",
+  "highlight_en": "end of its mandate",
+  "visual_label": "FINUL",
+  "image_prompt": "Convoy of white armored vehicles driving along a winding road through green hills and olive groves toward the sea at dawn, hilltop watchtower in the distance, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Lebanon", "Israel"],
+    "labels": {"Lebanon": "Líbano", "Israel": "Israel"}
+  },
+  "explainer": {
+    "hook_es": "Tras casi medio siglo, los cascos azules de la ONU se van del sur del Líbano. ¿Qué cambia?",
+    "context_es": "La ONU creó la FINUL en marzo de 1978, tras una invasión israelí del sur del Líbano. En agosto de 2025, el Consejo de Seguridad renovó su mandato por última vez, bajo presión de EE. UU., e Israel la acusó de no frenar a Hezbolá. El 18 de diciembre aprobó las reglas de su retirada.",
+    "why_es": "Israel ocupa partes del sur del Líbano desde marzo y siete cascos azules han muerto desde entonces. Según The Defense Post, el Líbano advirtió de un vacío de seguridad y pidió una presencia internacional temporal, y la ONU reconoce que no hay una visión clara de lo que seguirá.",
+    "next_es": "La retirada durará alrededor de un año; mientras tanto, los cascos azules pueden ayudar al ejército libanés a retirar minas. El Consejo de Seguridad prevé decidir antes del 31 de marzo de 2027 qué apoyo internacional recibirá el Líbano.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  },
+  "source_urls": [
+    "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+    "https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/",
+    "https://www.arabnews.com/middle-east/lebanon-peacekeeping-mission-ends-without-clear-vision-of-what-follows-un-official-3018289"
+  ],
+  "source_names": ["Al Jazeera (AFP)", "The Defense Post", "Arab News"],
+  "hashtags": ["#MATRIX24", "#Líbano", "#ONU", "#UNIFIL", "#Lebanon"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
