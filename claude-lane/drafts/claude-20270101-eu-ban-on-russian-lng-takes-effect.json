@@ -1,0 +1,60 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270101-eu-ban-on-russian-lng-takes-effect",
+  "status": "draft",
+  "created_at": "2027-01-01T20:10:00Z",
+  "category": "Economy",
+  "headline": "EU ban on Russian liquefied natural gas imports takes effect on January 1",
+  "headline_es": "Entra en vigor la prohibición de la UE a las importaciones de gas natural licuado ruso",
+  "caption_en": "A European Union ban on imports of Russian liquefied natural gas (LNG) took effect on January 1, cutting Russia off from its largest LNG market. Campaign group Urgewald estimates EU buyers spent more than €10 billion on Russian LNG in 2026. Some Russian pipeline gas still reaches Hungary and Slovakia, which are challenging the ban, until a separate phase-out deadline in autumn 2027.",
+  "caption_es": "El 1 de enero entró en vigor la prohibición de la Unión Europea a las importaciones de gas natural licuado (GNL) ruso, lo que deja a Rusia sin su mayor mercado de GNL. Según estimaciones del grupo Urgewald, los compradores de la UE gastaron más de 10.000 millones de euros en GNL ruso en 2026. Algo de gas ruso por gasoducto sigue llegando a Hungría y Eslovaquia, que impugnan la prohibición, hasta otro plazo de retirada en otoño de 2027.",
+  "summary_es": "Desde el 1 de enero, el gas natural licuado ruso ya no puede entrar en la UE. El gas por gasoducto tiene otro calendario y se retirará a más tardar en otoño de 2027.",
+  "summary_en": "Since January 1, Russian liquefied natural gas can no longer be imported into the EU. Pipeline gas follows a separate timetable, ending by autumn 2027 at the latest.",
+  "highlight_es": "gas natural licuado ruso",
+  "highlight_en": "Russian liquefied natural gas",
+  "visual_label": "GNL ruso",
+  "image_prompt": "Large LNG carrier ship with spherical tanks moored at an empty industrial gas terminal on a cold grey northern coast, pipelines and storage tanks, calm icy water, overcast winter sky, wide cinematic view, no people, no text, no logos, no flags",
+  "map": {
+    "focus": [
+      "Russia",
+      "France"
+    ],
+    "marker": {
+      "lat": 71.27,
+      "lon": 72.05,
+      "label": "Yamal LNG"
+    },
+    "labels": {
+      "Russia": "Rusia",
+      "France": "Francia"
+    }
+  },
+  "explainer": {
+    "hook_es": "Europa deja de comprar gas licuado a Rusia desde hoy. ¿Qué cambia?",
+    "context_es": "Tras la invasión de Ucrania, la UE aprobó un plan para dejar los combustibles rusos. El GNL ruso llegaba sobre todo desde el proyecto Yamal, en el Ártico, a países como Francia, España, Bélgica, Países Bajos y Portugal. Según Euronews, era cerca del 14% del GNL importado por la UE en 2025.",
+    "why_es": "Rusia pierde su mayor cliente de GNL y, según Urgewald, ingresos de más de 10.000 millones de euros al año. Para los hogares, según Euronews, no hay que esperar facturas más baratas. Estados Unidos ya es el principal proveedor de GNL de la UE.",
+    "next_es": "El gas ruso por gasoducto debe dejar de importarse a más tardar en otoño de 2027. Hungría y Eslovaquia impugnan la prohibición ante la justicia europea. Se espera otro paquete de sanciones en febrero.",
+    "share_es": "Envíaselo a alguien que siga el precio de la energía en Europa"
+  },
+  "source_urls": [
+    "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+    "https://uk.news.yahoo.com/eus-russian-lng-ban-marks-055323103.html",
+    "https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/"
+  ],
+  "source_names": [
+    "The Kyiv Independent",
+    "Euronews",
+    "EU Perspectives"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#UniónEuropea",
+    "#Rusia",
+    "#GNL",
+    "#Energy"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
