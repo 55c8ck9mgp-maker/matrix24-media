@@ -200,7 +200,22 @@ test('createMedia: video children use media_type VIDEO and the long wait; images
   };
   const r = await createMedia(ig, { media_format: 'carousel', carousel_urls: ['https://a/1.mp4', 'https://a/2.jpg'] }, 'cap');
   assert.equal(r.ok, true);
-  assert.deepEqual(calls, [['child', 'video'], ['wait', 60], ['child', 'image'], ['wait', 'default'], ['parent', 2]]);
+  assert.deepEqual(calls, [['child', 'video'], ['child', 'image'], ['wait', 60], ['wait', 'default'], ['parent', 2]]);
+});
+
+test('createMedia: every child is created before any wait; a child that never finishes stops before the parent', async () => {
+  const calls = [];
+  const ig = {
+    async createChildContainer(a) { calls.push(`child:${a.videoUrl}`); return { ok: true, containerId: `c${calls.length}` }; },
+    async waitContainer(id) { calls.push(`wait:${id}`); return id === 'c3' ? { ok: false, reason: 'container_not_ready' } : { ok: true }; },
+    async createCarouselContainer() { calls.push('parent'); return { ok: true, containerId: 'p' }; },
+    async publishContainer() { calls.push('publish'); return { outcome: 'published', mediaId: '1' }; },
+  };
+  const r = await createMedia(ig, { media_format: 'carousel', carousel_urls: ['https://a/1.mp4', 'https://a/2.mp4', 'https://a/3.mp4'] }, 'cap');
+  assert.deepEqual(r, { ok: false, reason: 'carousel_child_2_container_not_ready' });
+  assert.deepEqual(calls, ['child:https://a/1.mp4', 'child:https://a/2.mp4', 'child:https://a/3.mp4', 'wait:c1', 'wait:c2', 'wait:c3']);
+  const failing = { ...ig, async createChildContainer(a) { calls.length = 0; return a.videoUrl.endsWith('2.mp4') ? { ok: false, reason: 'http_400' } : { ok: true, containerId: 'c' }; } };
+  assert.deepEqual(await createMedia(failing, { media_format: 'carousel', carousel_urls: ['https://a/1.mp4', 'https://a/2.mp4'] }, 'cap'), { ok: false, reason: 'carousel_child_1_http_400' });
 });
 
 test('createMedia: carousel parent with video children gets the long wait; image-only parent keeps the default', async () => {
