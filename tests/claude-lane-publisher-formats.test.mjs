@@ -36,7 +36,9 @@ test('carousel: every child is created and finished before the parent', async ()
   assert.equal(r.ok, true);
   assert.equal(r.containerId, 'parent');
   const order = ig.calls.map(c => c[0]);
-  assert.deepEqual(order, ['child', 'wait', 'child', 'wait', 'carousel']);
+  // Children are all created first (parallel processing at Meta), then each
+  // is waited on; the parent is only created once every child is FINISHED.
+  assert.deepEqual(order, ['child', 'child', 'wait', 'wait', 'carousel']);
 });
 
 test('carousel: a failing child stops before any parent or publish', async () => {

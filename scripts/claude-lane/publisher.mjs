@@ -40,16 +40,25 @@ export async function createMedia(ig, candidate, caption) {
     return ig.createContainer({ imageUrl: candidate.image_url, caption });
   }
   if (fmt === 'carousel') {
-    const ids = [];
+    // All children are created first, then each is waited on in order, so Meta
+    // processes the videos in parallel: created one by one, the last slide of
+    // the 2026-12-31 mapa got only its own 5 min and was released as
+    // carousel_child_5_container_not_ready. Children are private containers;
+    // nothing is published until every child and the parent are FINISHED.
+    const children = [];
     for (const [i, url] of (candidate.carousel_urls ?? []).entries()) {
       // .mp4 children are narrated video slides (El mapa del día, 2026-12-22);
       // video processing is slower, so they get the Reel wait.
       const isVideo = /\.mp4(\?|$)/i.test(url);
       const c = await ig.createChildContainer(isVideo ? { videoUrl: url } : { imageUrl: url });
       if (!c.ok) return { ok: false, reason: `carousel_child_${i}_${c.reason}` };
-      const w = await ig.waitContainer(c.containerId, isVideo ? { attempts: 60, intervalMs: 5000 } : undefined);
+      children.push({ i, isVideo, containerId: c.containerId });
+    }
+    const ids = [];
+    for (const { i, isVideo, containerId } of children) {
+      const w = await ig.waitContainer(containerId, isVideo ? { attempts: 60, intervalMs: 5000 } : undefined);
       if (!w.ok) return { ok: false, reason: `carousel_child_${i}_${w.reason}` };
-      ids.push(c.containerId);
+      ids.push(containerId);
     }
     const parent = await ig.createCarouselContainer({ childIds: ids, caption });
     // A parent over video children can take minutes to reach FINISHED; the
