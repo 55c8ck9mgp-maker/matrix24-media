@@ -1,0 +1,58 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270101-greece-under-15-social-media-ban-starts",
+  "status": "draft",
+  "created_at": "2027-01-01T14:20:00Z",
+  "category": "Technology",
+  "headline": "Greece's social media ban for children under 15 takes effect on New Year's Day",
+  "headline_es": "Entra en vigor en Grecia la prohibición de redes sociales para menores de 15 años",
+  "caption_en": "A Greek law barring children under 15 from social media platforms such as Facebook, Instagram and TikTok took effect on January 1. The duty to verify ages and close underage accounts falls on the platforms, not on parents, and companies that fail to comply face fines of up to 6% of global revenue. The government says Greece is the first EU country to enforce a national age limit of 15.",
+  "caption_es": "El 1 de enero entró en vigor en Grecia una ley que impide a los menores de 15 años usar redes sociales como Facebook, Instagram y TikTok. La obligación de verificar la edad y cerrar las cuentas de menores recae en las plataformas, no en los padres, y las empresas que no cumplan se exponen a multas de hasta el 6% de sus ingresos mundiales. El Gobierno afirma que Grecia es el primer país de la UE que aplica un límite nacional de 15 años.",
+  "summary_es": "Desde el 1 de enero, las plataformas como Facebook, Instagram y TikTok deben impedir que los menores de 15 años tengan cuenta en Grecia, bajo amenaza de multas de hasta el 6% de sus ingresos mundiales.",
+  "summary_en": "Since January 1, platforms such as Facebook, Instagram and TikTok must keep under-15s off their services in Greece or face fines of up to 6% of global revenue.",
+  "highlight_es": "prohibición de redes sociales",
+  "highlight_en": "social media ban",
+  "visual_label": "Menores de 15",
+  "image_prompt": "Smartphone lying face down on a wooden school desk next to open notebooks and colored pencils, soft morning light through a classroom window, calm and warm atmosphere, shallow depth of field, no people, no text, no logos, no screens showing apps",
+  "map": {
+    "focus": [
+      "Greece"
+    ],
+    "marker": {
+      "lat": 37.98,
+      "lon": 23.73,
+      "label": "Atenas"
+    },
+    "labels": {
+      "Greece": "Grecia"
+    }
+  },
+  "explainer": {
+    "hook_es": "En Grecia, un niño de 14 años ya no puede tener Instagram ni TikTok. ¿Cómo funciona?",
+    "context_es": "El Parlamento griego aprobó la ley en octubre. Sigue el ejemplo de Australia, que prohibió las redes a los menores de 16 años en diciembre de 2025. El Gobierno ofrece una app, Kids Wallet, que confirma la edad mediante un código QR sin entregar datos personales a las plataformas.",
+    "why_es": "La responsabilidad es de las empresas, no de las familias: según AP, se arriesgan a multas de hasta el 6% de sus ingresos mundiales. Otros países, como Reino Unido, Francia, España y Dinamarca, preparan o estudian medidas parecidas, y la UE debate sus propias reglas.",
+    "next_es": "Según To Vima, Meta y TikTok desactivarán las cuentas de menores entre enero y finales de febrero; el primer informe llega el 15 de enero. Si la UE aprueba una norma común, la ley griega dejará de aplicarse.",
+    "share_es": "Envíaselo a alguien con hijos que pasan mucho tiempo en las redes"
+  },
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+    "https://www.tovima.com/society/greeces-social-media-ban-for-under-15s-takes-effect/",
+    "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+  ],
+  "source_names": [
+    "PBS NewsHour (AP)",
+    "To Vima",
+    "Euronews"
+  ],
+  "hashtags": [
+    "#MATRIX24",
+    "#Grecia",
+    "#RedesSociales",
+    "#Greece",
+    "#SocialMedia"
+  ],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}

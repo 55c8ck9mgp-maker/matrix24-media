@@ -1,0 +1,32 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270101-tanker-al-faya-hit-in-hormuz",
+  "status": "draft",
+  "created_at": "2027-01-01T14:20:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Three crew missing, two of them Indian, after projectile hits oil tanker in Strait of Hormuz",
+  "headline_es": "Tres tripulantes desaparecidos, dos de ellos indios, tras el ataque a un petrolero en Ormuz",
+  "caption_en": "The Liberia-flagged crude tanker MT Al Faya was struck by a projectile on December 31 while heading for Fujairah through the Strait of Hormuz. India's shipping minister Sarbananda Sonowal said three crew members remain unaccounted for, including two of the 13 Indian seafarers on board, as firefighting and search-and-rescue work continues. No one has said who fired the projectile.",
+  "caption_es": "El petrolero MT Al Faya, con bandera de Liberia, fue alcanzado por un proyectil el 31 de diciembre mientras se dirigía a Fujairah a través del estrecho de Ormuz. El ministro de Navegación de la India, Sarbananda Sonowal, dijo que tres tripulantes siguen desaparecidos, entre ellos dos de los 13 marinos indios a bordo, mientras continúan las labores de extinción y de búsqueda y rescate. Nadie ha dicho quién disparó el proyectil.",
+  "summary_es": "Un proyectil alcanzó el petrolero MT Al Faya en el estrecho de Ormuz. Tres tripulantes, dos de ellos indios, siguen desaparecidos y continúa la búsqueda.",
+  "summary_en": "A projectile struck the tanker MT Al Faya in the Strait of Hormuz. Three crew members, two of them Indian, are missing as the search continues.",
+  "highlight_es": "petrolero en Ormuz",
+  "highlight_en": "oil tanker",
+  "visual_label": "Ormuz",
+  "image_prompt": "Large crude oil tanker at sea in a narrow strait under a hazy sky, a thin plume of smoke rising from its deck, rescue boat approaching from a distance, rugged coastline on the horizon, wide cinematic view, no people visible, no text, no logos, no flags",
+  "map": {
+    "focus": ["United Arab Emirates", "Iran"],
+    "marker": {"lat": 26.57, "lon": 56.25, "label": "Estrecho de Ormuz"},
+    "labels": {"United Arab Emirates": "Emiratos Árabes Unidos", "Iran": "Irán"}
+  },
+  "source_urls": [
+    "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+    "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+  ],
+  "source_names": ["The National", "The Week"],
+  "hashtags": ["#MATRIX24", "#Ormuz", "#Hormuz", "#India", "#Shipping"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": []
+}
