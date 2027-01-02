@@ -1,0 +1,40 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270102-iranian-missile-debris-kills-12-in-riyadh",
+  "status": "draft",
+  "created_at": "2027-01-02T13:57:01Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iran hits back across the Gulf, and missile debris kills 12 in Riyadh",
+  "headline_es": "Irán responde en el Golfo y restos de misiles matan a 12 personas en Riad",
+  "caption_en": "Debris from two intercepted Iranian ballistic missiles fell on homes in Riyadh, killing 12 people and injuring 13, Saudi civil defence said, as Iran retaliated for the renewed US-Israeli strikes. In Kuwait, falling shrapnel killed three Egyptian nationals, and interception debris killed one person in Dubai. Saudi Arabia's Defence Ministry said two drones from Iran caused minor damage at the US Embassy in Riyadh.",
+  "caption_es": "Restos de dos misiles balísticos iraníes interceptados cayeron sobre viviendas en Riad y mataron a 12 personas e hirieron a 13, según la defensa civil saudí, mientras Irán respondía a los nuevos ataques de EE.UU. e Israel. En Kuwait, la metralla mató a tres ciudadanos egipcios, y restos de una interceptación mataron a una persona en Dubái. El Ministerio de Defensa saudí dijo que dos drones lanzados desde Irán causaron daños menores en la embajada de EE.UU. en Riad.",
+  "source_urls": [
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-12-killed-13-injured-by-falling-missile-debris-in-riyadh-1.500803526",
+    "https://www.arabnews.pk/saudi-arabia/12-killed-in-saudi-arabia-by-iranian-attacks-as-casualties-rise-across-region-3011708",
+    "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  ],
+  "source_names": ["Gulf News", "Arab News", "CBS News"],
+  "hashtags": ["#MATRIX24", "#ArabiaSaudita", "#Irán", "#Golfo", "#Kuwait"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Irán lanzó misiles y drones contra países del Golfo. En Riad, restos de dos misiles interceptados mataron a 12 personas; también hubo muertos en Kuwait y Dubái.",
+  "summary_en": "Iran fired missiles and drones at Gulf states. In Riyadh, debris from two intercepted missiles killed 12 people; deaths were also reported in Kuwait and Dubai.",
+  "highlight_es": "matan a 12",
+  "highlight_en": "kills 12 in Riyadh",
+  "visual_label": "Riad",
+  "image_prompt": "Modern desert city skyline at night under a dark sky, faint streaks of light from air defence interceptions high above, distant haze over low buildings, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Saudi Arabia", "Iran"],
+    "marker": {"lat": 24.71, "lon": 46.68, "label": "Riad"},
+    "labels": {"Saudi Arabia": "Arabia Saudita", "Iran": "Irán"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué la guerra con Irán ahora golpea ciudades del Golfo como Riad, Kuwait y Dubái?",
+    "context_es": "EE.UU. e Israel reanudaron el viernes sus ataques contra Irán. Irán respondió con misiles y drones contra varios países del Golfo. Según Arab News, Arabia Saudita interceptó nueve misiles balísticos dirigidos a Riad y Al Kharj.",
+    "why_es": "Según CBS, también hubo ataques contra la embajada de EE.UU. en Bagdad y se cerraron espacios aéreos en Irán, Irak y Siria, con vuelos cancelados en la región. Según Arab News, los Emiratos pasarán a clases a distancia desde el lunes.",
+    "next_es": "Arabia Saudita condenó los ataques contra Emiratos, Baréin, Catar, Kuwait y Jordania y pidió que cesen de inmediato, según Gulf News. Irán extendió el cierre de su espacio aéreo hasta el domingo a mediodía, según CBS.",
+    "share_es": "Envíaselo a alguien que tenga familia o trabajo en el Golfo"
+  }
+}
