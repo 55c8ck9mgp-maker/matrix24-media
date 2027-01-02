@@ -1,0 +1,39 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270102-us-israel-launch-new-strikes-on-iran",
+  "status": "draft",
+  "created_at": "2027-01-02T01:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "US and Israel launch new strikes on Iran, and Iran fires missiles at Israel",
+  "headline_es": "EE.UU. e Israel lanzan nuevos ataques contra Irán, que responde con misiles contra Israel",
+  "caption_en": "The United States and Israel launched joint strikes on Iran on Friday evening, with President Trump announcing the attacks in a social media post. Iranian state media reported explosions in Tehran, and the Israeli military said Iran fired ballistic missiles toward Israel. The strikes end a months-long lull in a war that began in February 2026.",
+  "caption_es": "Estados Unidos e Israel lanzaron ataques conjuntos contra Irán el viernes por la noche, anunciados por el presidente Trump en una publicación en redes sociales. Medios estatales iraníes informaron de explosiones en Teherán, y el ejército israelí dijo que Irán disparó misiles balísticos hacia Israel. Los ataques ponen fin a meses de relativa calma en una guerra que comenzó en febrero de 2026.",
+  "source_urls": [
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+    "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  ],
+  "source_names": ["AP (via PBS NewsHour)", "Axios"],
+  "hashtags": ["#MATRIX24", "#Irán", "#Iran", "#Israel", "#EEUU"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "EE.UU. e Israel atacaron Irán el viernes por la noche. Medios iraníes reportaron explosiones en Teherán e Irán disparó misiles hacia Israel. No hay cifras de víctimas.",
+  "summary_en": "The US and Israel struck Iran on Friday night. Iranian media reported blasts in Tehran, and Iran fired missiles toward Israel. No casualty figures have been given.",
+  "highlight_es": "nuevos ataques",
+  "highlight_en": "new strikes",
+  "visual_label": "Irán",
+  "image_prompt": "Night sky over a distant mountain-ringed city skyline, long-range bomber aircraft silhouettes high above dark clouds, faint orange glow on the far horizon, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Iran", "Israel"],
+    "marker": {"lat": 35.69, "lon": 51.39, "label": "Teherán"},
+    "labels": {"Iran": "Irán", "Israel": "Israel"}
+  },
+  "explainer": {
+    "hook_es": "¿Por qué EE.UU. e Israel volvieron a atacar Irán tras meses de calma?",
+    "context_es": "La guerra empezó en febrero de 2026, según Axios. Tras seis semanas de combates, un alto el fuego a mediados de junio se rompió pronto. Después hubo choques en el estrecho de Ormuz, un bloqueo naval de EE.UU. y rondas de negociación.",
+    "why_es": "Según AP, Trump citó más ataques contra barcos comerciales en Ormuz y un supuesto desarrollo de armas químicas, sin dar pruebas. Advirtió que si Irán ataca en la región, EE.UU. golpeará su infraestructura. Israel cerró su espacio aéreo y frenó vuelos, según Axios.",
+    "next_es": "Según Axios, el ejército israelí dice que la campaña tendrá varias fases. El Congreso de EE.UU. se reúne en menos de 48 horas y líderes demócratas dicen que presionarán para poner fin a la guerra.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}
