@@ -1,0 +1,38 @@
+{
+  "lane": "claude",
+  "content_id": "claude-20270102-iran-media-say-jalili-killed-in-strikes",
+  "status": "draft",
+  "created_at": "2027-01-02T07:55:00Z",
+  "category": "Security / Geopolitics",
+  "headline": "Iranian media say former nuclear negotiator Saeed Jalili was killed in US-Israeli strikes",
+  "headline_es": "Medios iraníes dicen que el exnegociador nuclear Saeed Jalili murió en ataques de EE.UU. e Israel",
+  "caption_en": "Iranian state media IRNA and the Tasnim agency reported that Saeed Jalili, Iran's former chief nuclear negotiator, was killed along with his wife and child in the renewed US-Israeli strikes. Jalili was the supreme leader's representative on the Supreme National Security Council and lost the 2024 presidential runoff to Masoud Pezeshkian. Al Jazeera said details of the strike remain unclear.",
+  "caption_es": "La agencia estatal iraní IRNA y la agencia Tasnim informaron de que Saeed Jalili, exjefe negociador nuclear de Irán, murió junto a su esposa y su hijo en los nuevos ataques de EE.UU. e Israel. Jalili era el representante del líder supremo en el Consejo Supremo de Seguridad Nacional y perdió la segunda vuelta presidencial de 2024 ante Masud Pezeshkian. Al Jazeera señaló que los detalles del ataque siguen sin estar claros.",
+  "source_urls": [
+    "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547",
+    "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+  ],
+  "source_names": ["AFP (via Arab News)", "Al Jazeera"],
+  "hashtags": ["#MATRIX24", "#Irán", "#Iran", "#Jalili", "#OrienteMedio"],
+  "image_url": null,
+  "publish_attempt_id": null,
+  "ig_media_id": null,
+  "history": [],
+  "summary_es": "Medios estatales iraníes informan de que Saeed Jalili, exjefe negociador nuclear, murió con su esposa y su hijo en los nuevos ataques de EE.UU. e Israel.",
+  "summary_en": "Iranian state media report that Saeed Jalili, Iran's former chief nuclear negotiator, was killed with his wife and child in the renewed US-Israeli strikes.",
+  "highlight_es": "Saeed Jalili",
+  "highlight_en": "Saeed Jalili",
+  "visual_label": "Irán",
+  "image_prompt": "Empty government conference room with a long polished table and rows of leather chairs, dim light through tall windows overlooking a mountain-ringed city at dusk, documents left on the table, wide cinematic view, no people, no text, no logos, no flags, no insignia",
+  "map": {
+    "focus": ["Iran"],
+    "labels": {"Iran": "Irán"}
+  },
+  "explainer": {
+    "hook_es": "¿Quién era Saeed Jalili y por qué su muerte importa en la guerra con Irán?",
+    "context_es": "Jalili fue jefe negociador nuclear de Irán y secretario del Consejo Supremo de Seguridad Nacional, donde representaba al líder supremo. Se presentó tres veces a la presidencia y perdió la segunda vuelta de 2024 ante Masud Pezeshkian, según Al Jazeera.",
+    "why_es": "Según Al Jazeera, es el primer alto cargo confirmado muerto en los nuevos ataques. Los bombardeos apuntan a la cúpula iraní: medios de EE.UU. informan de un ataque contra un búnker vinculado al líder supremo en Mashhad.",
+    "next_es": "Queda abierto el estado del líder supremo, Mojtaba Jamenei, que según Al Jazeera es desconocido, y tampoco se sabe si resultaron heridos otros dirigentes cuyas casas habrían sido atacadas.",
+    "share_es": "Envíaselo a alguien que siga lo que pasa en Oriente Medio"
+  }
+}
